@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""从 data/foods.json 和 data/meta.json 生成 docs/ 下的全部 Markdown 文档。
+
+用法：python3 scripts/build.py
+改数据只改 data/ 里的 JSON，然后重新运行本脚本，不要手改 docs/。
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+DOCS = ROOT / "docs"
+
+foods = json.loads((DATA / "foods.json").read_text(encoding="utf-8"))
+meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
+foods.sort(key=lambda f: f["year"])
+eras = meta["eras"]
+cats = meta["categories"]
+era_slug = {e["name"]: e["slug"] for e in eras}
+cat_slug = {c["name"]: c["slug"] for c in cats}
+
+HEADER = "<!-- 本文件由 scripts/build.py 自动生成，请修改 data/ 下的 JSON 后重新生成 -->\n\n"
+
+
+def cell(s):
+    return str(s).replace("|", "\\|").replace("\n", " ")
+
+
+def origin(f):
+    if f["origin"] == "外来":
+        return f"外来，来自{f['from']}" if f.get("from") else "外来"
+    return "本土"
+
+
+def entry(f, show_era=True, show_cat=True):
+    bits = [f["when"]]
+    if show_era:
+        bits.append(f"[{f['era']}](../eras/{era_slug[f['era']]}.md)")
+    if show_cat:
+        bits.append(f"[{f['cat']}](../categories/{cat_slug[f['cat']]}.md)")
+    bits.append(origin(f))
+    out = f"### {f['name']}\n\n*{' · '.join(bits)}*\n\n{f['text']}\n"
+    if f.get("note"):
+        out += f"\n> 注：{f['note']}\n"
+    return out + "\n"
+
+
+def write(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(HEADER + text.rstrip() + "\n", encoding="utf-8")
+
+
+# 分期
+for i, e in enumerate(eras):
+    items = [f for f in foods if f["era"] == e["name"]]
+    nav = []
+    if i > 0:
+        nav.append(f"← [{eras[i-1]['name']}]({eras[i-1]['slug']}.md)")
+    nav.append("[返回目录](../../README.md)")
+    if i < len(eras) - 1:
+        nav.append(f"[{eras[i+1]['name']}]({eras[i+1]['slug']}.md) →")
+    body = f"# {e['name']}（{e['range']}）\n\n{e['summary']}\n\n{' · '.join(nav)}\n\n"
+    counts = {c["name"]: sum(1 for f in items if f["cat"] == c["name"]) for c in cats}
+    body += "本期条目：" + "，".join(f"{k} {v}" for k, v in counts.items() if v) + f"，共 {len(items)} 条。\n\n"
+    for c in cats:
+        group = [f for f in items if f["cat"] == c["name"]]
+        if not group:
+            continue
+        body += f"## {c['name']}\n\n" + "".join(entry(f, show_era=False, show_cat=False) for f in group)
+    write(DOCS / "eras" / f"{e['slug']}.md", body)
+
+# 分类
+for c in cats:
+    items = [f for f in foods if f["cat"] == c["name"]]
+    body = f"# {c['name']}\n\n{c['intro']}\n\n[返回目录](../../README.md)\n\n"
+    body += "| 年代 | 条目 | 时期 | 来源 |\n| --- | --- | --- | --- |\n"
+    body += "".join(f"| {cell(f['when'])} | {cell(f['name'])} | {f['era']} | {cell(origin(f))} |\n" for f in items)
+    body += "\n"
+    for e in eras:
+        group = [f for f in items if f["era"] == e["name"]]
+        if group:
+            body += f"## {e['name']}\n\n" + "".join(entry(f, show_era=False, show_cat=False) for f in group)
+    write(DOCS / "categories" / f"{c['slug']}.md", body)
+
+# 总时间线
+body = "# 总时间线\n\n所有条目按年代排列。年代多为约数，史前部分以“距今”计。\n\n[返回目录](../README.md)\n\n"
+body += "| 年代 | 条目 | 类别 | 时期 | 来源 | 要点 |\n| --- | --- | --- | --- | --- | --- |\n"
+for f in foods:
+    body += f"| {cell(f['when'])} | {cell(f['name'])} | [{f['cat']}](categories/{cat_slug[f['cat']]}.md) | [{f['era']}](eras/{era_slug[f['era']]}.md) | {cell(origin(f))} | {cell(f['text'])} |\n"
+write(DOCS / "timeline.md", body)
+
+# 外来食物
+ext = [f for f in foods if f["origin"] == "外来"]
+body = "# 外来食物一览\n\n中国餐桌上很多“家常”食物其实是外来的。大致有三次高峰：约4500年前从西方传入麦、牛、羊；汉唐经丝绸之路传入“胡”字头的作物；明清从美洲经海路传入玉米、番薯、辣椒等。\n\n[返回目录](../README.md)\n\n"
+body += "| 年代 | 条目 | 类别 | 来自 |\n| --- | --- | --- | --- |\n"
+body += "".join(f"| {cell(f['when'])} | {cell(f['name'])} | {f['cat']} | {cell(f.get('from', '—'))} |\n" for f in ext)
+write(DOCS / "imports.md", body)
+
+# 误区
+body = "# 常见误区\n\n[返回目录](../README.md)\n\n"
+body += "".join(f"## ✗ {m['claim']}\n\n{m['fact']}\n\n" for m in meta["myths"])
+write(DOCS / "myths.md", body)
+
+# 文献与来源
+body = "# 文献与来源\n\n[返回目录](../README.md)\n\n## 古代文献\n\n"
+body += "".join(f"- **{b['title']}**：{b['note']}\n" for b in meta["books"])
+body += "\n## 核对过的现代资料\n\n"
+body += "".join(f"- [{s['title']}]({s['url']})\n" for s in meta["sources"])
+body += "\n其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。\n"
+write(DOCS / "sources.md", body)
+
+# README 中的目录区块
+readme = ROOT / "README.md"
+text = readme.read_text(encoding="utf-8")
+start, end = "<!-- TOC:START -->", "<!-- TOC:END -->"
+toc = f"{start}\n\n**按时期**\n\n"
+toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{sum(1 for f in foods if f['era']==e['name'])} 条\n" for e in eras)
+toc += "\n**按类别**\n\n"
+toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
+if start in text and end in text:
+    text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
+    readme.write_text(text, encoding="utf-8")
+
+print(f"生成完成：{len(foods)} 条，{len(eras)} 个时期，{len(cats)} 个类别")
