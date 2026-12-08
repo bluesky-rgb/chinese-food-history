@@ -108,6 +108,11 @@ for a in hus:
     body += "".join(f"| {cell(m['when'])} | {cell(m['title'])} | {cell(m['place'])} | {cell(m['text'])} |\n" for m in a["milestones"])
     write(DOCS / "husbandry" / f"{a['slug']}.md", body)
 
+# 菜系
+body = "# 地方菜系\n\n各地风味在明清大体成型，但“菜系”一词1970年代才出现，“八大菜系”的说法最早见于1980年。\n\n[返回目录](../README.md)\n\n| 菜系 | 中心地区 | 成型 | 代表菜 | 说明 |\n| --- | --- | --- | --- | --- |\n"
+body += "".join(f"| {c['name']} | {cell(c['place'])} | {cell(c['formed'])} | {cell(c['dishes'])} | {cell(c['text'])} |\n" for c in meta.get("cuisines", []))
+write(DOCS / "cuisines.md", body)
+
 # 误区
 body = "# 常见误区\n\n[返回目录](../README.md)\n\n"
 body += "".join(f"## ✗ {m['claim']}\n\n{m['fact']}\n\n" for m in meta["myths"])
@@ -130,7 +135,7 @@ toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
 toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
-toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")

@@ -1,6 +1,6 @@
 # 中国饮食史资料库
 
-以**地图和时间**为主线，系统整理中国从史前到今天各类食物的来历和演变：主食、肉食与水产、蔬菜、水果与坚果、调味、饮品、器具与饮食习惯，并专门梳理了**畜牧与养殖**——猪、牛、羊、马、家禽、鱼是怎么驯养的，用过哪些关键技术。
+以**地图和时间**为主线，系统整理中国从史前到今天各类食物的来历和演变：主食、肉食与水产、蔬菜、水果与坚果、调味、饮品、器具与饮食习惯，并专门梳理了**畜牧与养殖**——猪、牛（含牦牛）、羊、马、家禽、鱼、蜜蜂是怎么驯养的，用过哪些关键技术。
 
 ## 一句话脉络
 
@@ -22,36 +22,38 @@
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：14 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：10 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：10 条
-- [宋](docs/eras/06-song.md)（960—1279年）：15 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：11 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：8 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：1 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：4 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：6 条
+- [宋](docs/eras/06-song.md)（960—1279年）：18 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：14 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：10 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：2 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：5 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：7 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：25 条
-- [肉食与水产](docs/categories/meat.md)：16 条
-- [蔬菜](docs/categories/vegetables.md)：17 条
-- [水果与坚果](docs/categories/fruits.md)：9 条
+- [主食](docs/categories/staples.md)：28 条
+- [肉食与水产](docs/categories/meat.md)：19 条
+- [蔬菜](docs/categories/vegetables.md)：18 条
+- [水果与坚果](docs/categories/fruits.md)：10 条
 - [调味](docs/categories/seasonings.md)：18 条
-- [饮品](docs/categories/drinks.md)：8 条
+- [饮品](docs/categories/drinks.md)：11 条
 - [器具与习惯](docs/categories/customs.md)：25 条
 
 **畜牧与养殖**
 
-- [猪](docs/husbandry/pig.md)：12 个节点，5 项技术
-- [牛](docs/husbandry/cattle.md)：7 个节点，4 项技术
+- [猪](docs/husbandry/pig.md)：13 个节点，5 项技术
+- [牛](docs/husbandry/cattle.md)：9 个节点，5 项技术
 - [羊](docs/husbandry/sheep.md)：5 个节点，3 项技术
-- [马](docs/husbandry/horse.md)：5 个节点，4 项技术
-- [家禽](docs/husbandry/poultry.md)：5 个节点，3 项技术
+- [马](docs/husbandry/horse.md)：7 个节点，5 项技术
+- [家禽](docs/husbandry/poultry.md)：6 个节点，4 项技术
 - [鱼](docs/husbandry/fish.md)：7 个节点，4 项技术
+- [蜜蜂](docs/husbandry/bee.md)：4 个节点，4 项技术
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 118 条按年代排列
-- [外来食物一览](docs/imports.md)：35 条
+- [总时间线](docs/timeline.md)：全部 129 条按年代排列
+- [外来食物一览](docs/imports.md)：39 条
+- [地方菜系](docs/cuisines.md)：8 个
 - [常见误区](docs/myths.md)
 - [文献与来源](docs/sources.md)
 
@@ -62,8 +64,9 @@
 ```
 data/foods.json     全部食物条目（含地点坐标、传入路线）
 data/husbandry.json 畜牧与养殖：每种动物的关键技术和发展节点
-data/meta.json      时期、类别、传入路线、误区、书目、来源
+data/meta.json      时期、类别、传入路线、地方菜系、误区、书目、来源
 scripts/places.py   给条目补坐标的一次性脚本（备查）
+scripts/expand3.py  第三轮扩充脚本（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
