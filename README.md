@@ -1,14 +1,14 @@
 # 中国饮食史资料库
 
-系统整理中国从史前到清代各类食物的来历和演变：主食、肉食与水产、蔬菜、水果与坚果、调味、饮品，以及器具与饮食习惯。
+以**地图和时间**为主线，系统整理中国从史前到今天各类食物的来历和演变：主食、肉食与水产、蔬菜、水果与坚果、调味、饮品、器具与饮食习惯，并专门梳理了**畜牧与养殖**——猪、牛、羊、马、家禽、鱼是怎么驯养的，用过哪些关键技术。
 
 ## 一句话脉络
 
-约1万年前，南方种稻、北方种粟黍；约9000年前开始养猪；约4500年前小麦、牛、羊从西方传入。汉代石磨普及，带来面食；汉唐时期，丝绸之路带来“胡”字头的蔬果。宋代铁锅炒菜、高桌合餐、一日三餐定型，这就是今天中餐的雏形。明清时，美洲来的玉米、番薯、辣椒改变了人口规模和地方口味。
+约1万年前，南方种稻、北方种粟黍；约9000年前开始养猪；约4500年前小麦、牛、羊从西方传入。汉代石磨普及，带来面食；汉唐时期，丝绸之路带来“胡”字头的蔬果。宋代铁锅炒菜、高桌合餐、一日三餐定型，这就是今天中餐的雏形。明清时，美洲来的玉米、番薯、辣椒改变了人口规模和地方口味。20世纪经历了票证定量供应，杂交水稻和包产到户带来增产，蔬菜大棚、洋快餐、外卖相继改变了餐桌；2025年全国肉类产量首次超过1亿吨。
 
 ## 浏览方式
 
-- **网页**：打开 [`index.html`](index.html)，可以看时间轴，也可以按时期、类别筛选和搜索。网页需要读取 `data/` 下的 JSON，所以要通过 GitHub Pages 或本地服务器打开（`python3 -m http.server`），不能直接双击文件。
+- **网页**：打开 [`index.html`](index.html)。主体是一张中国地图加一条时间轴：选一个时期（或按播放），地图上就会标出那时出现的食物、畜牧养殖事件，以及外来作物的传入路线。下面有畜牧专题和可搜索的条目库。网页需要读取 `data/` 下的 JSON，所以要通过 GitHub Pages 或本地服务器打开（`python3 -m http.server`），不能直接双击文件。
 - **文档**：直接在 GitHub 上看下面的 Markdown 目录。
 
 ## 目录
@@ -24,22 +24,34 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：10 条
 - [宋](docs/eras/06-song.md)（960—1279年）：15 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：11 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：7 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：8 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：1 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：4 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：6 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：23 条
-- [肉食与水产](docs/categories/meat.md)：15 条
-- [蔬菜](docs/categories/vegetables.md)：16 条
+- [主食](docs/categories/staples.md)：25 条
+- [肉食与水产](docs/categories/meat.md)：16 条
+- [蔬菜](docs/categories/vegetables.md)：17 条
 - [水果与坚果](docs/categories/fruits.md)：9 条
-- [调味](docs/categories/seasonings.md)：17 条
+- [调味](docs/categories/seasonings.md)：18 条
 - [饮品](docs/categories/drinks.md)：8 条
-- [器具与习惯](docs/categories/customs.md)：18 条
+- [器具与习惯](docs/categories/customs.md)：25 条
+
+**畜牧与养殖**
+
+- [猪](docs/husbandry/pig.md)：12 个节点，5 项技术
+- [牛](docs/husbandry/cattle.md)：7 个节点，4 项技术
+- [羊](docs/husbandry/sheep.md)：5 个节点，3 项技术
+- [马](docs/husbandry/horse.md)：5 个节点，4 项技术
+- [家禽](docs/husbandry/poultry.md)：5 个节点，3 项技术
+- [鱼](docs/husbandry/fish.md)：7 个节点，4 项技术
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 106 条按年代排列
-- [外来食物一览](docs/imports.md)：33 条
+- [总时间线](docs/timeline.md)：全部 118 条按年代排列
+- [外来食物一览](docs/imports.md)：35 条
 - [常见误区](docs/myths.md)
 - [文献与来源](docs/sources.md)
 
@@ -48,8 +60,10 @@
 ## 仓库结构
 
 ```
-data/foods.json     全部条目（唯一数据源）
-data/meta.json      时期、类别、误区、书目、来源
+data/foods.json     全部食物条目（含地点坐标、传入路线）
+data/husbandry.json 畜牧与养殖：每种动物的关键技术和发展节点
+data/meta.json      时期、类别、传入路线、误区、书目、来源
+scripts/places.py   给条目补坐标的一次性脚本（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
@@ -60,12 +74,16 @@ index.html          网页版
 1. 在 `data/foods.json` 里加一条，字段如下：
 
    ```json
-   {"name":"名称","cat":"类别","era":"时期","year":1200,"when":"显示用的年代","origin":"本土或外来","from":"外来时填来源地","text":"说明","note":"可选备注"}
+   {"name":"名称","cat":"类别","era":"时期","year":1200,"when":"显示用的年代","origin":"本土或外来","from":"外来时填来源地","route":"外来时填传入路线（见 meta.json 的 routes）","place":"地点说明","lng":120.2,"lat":30.25,"text":"说明","note":"可选备注"}
    ```
 
    `cat` 和 `era` 必须与 `data/meta.json` 里的名称一致；`year` 只用于排序，公元前写负数。
 2. 运行 `python3 scripts/build.py`，重新生成文档。
 3. 提交。
+
+## 开启网页版（GitHub Pages）
+
+仓库 Settings → Pages → Source 选 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`。几分钟后即可通过 `https://bluesky-rgb.github.io/chinese-food-history/` 访问。地图底图从 jsDelivr 加载 ECharts 及其中国地图数据，没有网络时会自动换成经纬度示意图。
 
 ## 说明
 

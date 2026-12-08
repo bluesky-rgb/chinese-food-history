@@ -4,90 +4,176 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>中国饮食史资料库</title>
-<meta name="claude:search" content="一个关于中国古代饮食发展史的网页资料库。可以按时期和类别筛选、搜索条目，查看主食、肉食与水产、蔬菜、水果、调味、饮品和器具习惯从史前到清代的演变。页面采用青花瓷般的钴蓝与白色，顶部是一条可点击的饮食史时间轴，也收录常见误区和参考来源。">
+<meta name="claude:search" content="以中国地图和时间轴为主线的饮食史资料库，从史前一直讲到今天。拖动时期就能在地图上看到各个时期出现了哪些食物、外来作物从哪条路传入，还能查看猪、牛、羊、马、家禽和鱼的驯养技术与发展。页面采用青花瓷般的钴蓝与白色，另有可搜索的条目库、常见误区和参考来源。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday reference: a study library, calm and exact
-   IDEA a blue-and-white porcelain catalogue: cobalt on white, the food entries as labelled specimens
-   PICTURE a true-order timeline band where every food lands as a coloured dot, eras as cobalt bands
+/* VOICE everyday reference: a museum-grade atlas of what China ate, calm and exact
+   IDEA a blue-and-white porcelain atlas: cobalt map, foods as glazed dots, eras as a ruled timeline
+   PICTURE the China map with dots for every food of the chosen era and arrows for imports, beside a ledger of that era
    COLOUR porcelain white, cobalt #1d3f8f dominant, chili red #d2361f accent, category tints
    TYPE Noto Serif SC 900 display + Noto Sans SC text
-   LAYOUT laptop: cobalt band with title + full-width timeline; then filters + card grid. phone: title, timeline, chips, single column */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1322);--ink:light-dark(#121a2c,#e8ecf5);--mute:light-dark(#4d5873,#a8b2c8);--co:light-dark(#1d3f8f,#7f9fe6);--band:light-dark(#1d3f8f,#14244d);--soft:light-dark(#eef2fb,#16203a);--line:light-dark(#d5dcec,#2a3656);--red:light-dark(#d2361f,#ff6a52)}
+   LAYOUT laptop: map 2/3 + era ledger 1/3, timeline under; phone: map, timeline, ledger stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1322);--ink:light-dark(#121a2c,#e8ecf5);--mute:light-dark(#4d5873,#a8b2c8);--co:light-dark(#1d3f8f,#8fa9ee);--band:light-dark(#1d3f8f,#14244d);--soft:light-dark(#eef2fb,#121c33);--line:light-dark(#d5dcec,#2a3656);--red:light-dark(#d2361f,#ff6a52);--land:light-dark(#e3eaf8,#1b2747);--edge:light-dark(#9fb2d9,#3d4f80)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Noto Serif SC","Songti SC",serif;line-height:1.15;letter-spacing:-.01em;margin:0;text-wrap:balance}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:900}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
+.sub{color:var(--mute);margin:8px 0 18px;max-width:72ch}
 a{color:var(--co)}
+button{font-family:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:var(--band);color:#fff}
+.top{background:var(--band);color:#fff;padding-bottom:28px}
 .top h1{font-size:clamp(32px,5vw,52px);font-weight:900}
-.lead{max-width:62ch;margin:12px 0 0;color:#dbe4fb;font-size:17px}
-.nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px}
+.lead{max-width:66ch;margin:12px 0 0;color:#dbe4fb;font-size:17px}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px}
 .nav a{color:#fff;text-decoration:none;border-bottom:1px solid #ffffff66;font-size:15px}
-.tl{margin-top:28px;background:#ffffff10;border:1px solid #ffffff2a;border-radius:14px;padding:14px 14px 8px}
-.fig{position:relative;height:250px}
-.fig svg{position:absolute;inset:0;width:100%;height:100%}
-.fig svg text{font:13px "Noto Sans SC",sans-serif;fill:#dbe4fb}
-.fig .dot{cursor:pointer;stroke:#fff;stroke-width:1.5}
-.fig .dot:hover,.fig .dot.on{stroke-width:3.5}
-.tlnote{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#dbe4fb;padding:6px 4px 4px}
-.key{display:inline-flex;align-items:center;gap:6px}
-.key i{width:11px;height:11px;border-radius:50%;display:inline-block;border:1.5px solid #fff}
-.tip{min-height:1.6em;font-size:14px;color:#fff;padding:4px 4px 2px}
 </style>
 <header class="top band">
 <div class="wrap">
 <h1>中国饮食史资料库</h1>
-<p class="lead">中国人的餐桌是一步步攒出来的：一万年前种下粟和稻，九千年前养上家猪，汉代有了石磨面食，宋代有了铁锅炒菜和围桌合餐，明清又迎来了番薯、玉米和辣椒。下面的时间轴按年代收录了每一样东西，点圆点可以跳到对应条目。</p>
-<nav class="nav"><a href="#library">条目库</a><a href="#eras">分期概览</a><a href="#myths">常见误区</a><a href="#sources">文献与来源</a></nav>
-<div class="tl">
-<div class="fig" id="fig" role="img" aria-label="中国饮食史时间轴"></div>
-<div class="tip" id="tip">把手指或鼠标移到圆点上看名称；时间轴分三段压缩，史前段比例最小。</div>
-<div class="tlnote" id="keys"></div>
-</div>
+<p class="lead">从一万年前南方种稻、北方种粟，到今天一年吃掉一亿吨肉，中国人的餐桌是一步步攒出来的。在地图上选一个时期，就能看到那时出现了哪些食物、谁从哪条路传进来，以及人们怎样养猪、养牛、养鱼。</p>
+<nav class="nav"><a href="#atlas">地图与时间</a><a href="#husbandry">畜牧与养殖</a><a href="#library">条目库</a><a href="#myths">常见误区</a><a href="#sources">文献与来源</a></nav>
 </div>
 </header>
 
 <style>
-.lib h2,.eras h2,.myths h2,.src h2{font-size:clamp(26px,3.4vw,36px);font-weight:900}
-.sub{color:var(--mute);margin:8px 0 18px;max-width:70ch}
+.atlas{padding-top:24px}
+.agrid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.mapbox{position:relative;border:1px solid var(--line);border-radius:14px;background:var(--soft);overflow:hidden;min-height:560px}
+#map{position:absolute;inset:0}
+#map svg text{font:12px "Noto Sans SC",sans-serif;fill:var(--mute)}
+.mapnote{position:absolute;left:12px;bottom:10px;right:12px;font-size:12.5px;color:var(--mute);pointer-events:none;text-shadow:0 0 4px var(--soft)}
+.maptools{position:absolute;top:10px;left:10px;display:flex;flex-wrap:wrap;gap:6px;z-index:2}
+.tg{font-size:13.5px;min-height:36px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tg[aria-pressed=true]{background:var(--co);border-color:var(--co);color:var(--bg)}
+.tg:focus-visible,.era:focus-visible,.chip:focus-visible,.tab:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.ledger{border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;max-height:560px;background:var(--bg)}
+.ledger h3{font-size:30px;font-weight:900;color:var(--co)}
+.lrange{font-size:14px;color:var(--mute);margin-top:2px}
+.lsum{margin:10px 0 8px;font-size:15.5px}
+.lstat{font-size:13.5px;color:var(--mute);margin-bottom:8px}
+.llist{list-style:none;margin:0;padding:0;overflow-y:auto;border-top:1px solid var(--line);flex:1}
+.llist li button{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 2px;color:var(--ink);cursor:pointer;font-size:15px;min-height:44px}
+.llist li button:hover,.llist li button.on{background:var(--soft)}
+.llist i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.llist i.d{border-radius:2px;transform:rotate(45deg)}
+.llist small{color:var(--mute);font-size:12.5px;white-space:nowrap}
+.detail{border-left:4px solid var(--dc,var(--co));background:var(--soft);padding:10px 12px;border-radius:0 10px 10px 0;margin-bottom:10px}
+.detail h4{margin:0;font:700 18px "Noto Serif SC",serif}
+.detail .m{font-size:13px;color:var(--mute);margin:3px 0 5px}
+.detail p{margin:0;font-size:15px}
+.detail .x{float:right;background:none;border:0;color:var(--mute);font-size:20px;cursor:pointer;min-width:36px;min-height:32px;line-height:1}
+.tline{margin-top:16px;display:flex;gap:10px;align-items:center}
+.play{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--co);color:var(--bg);font-size:18px;cursor:pointer}
+.eras{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;padding:6px 2px 8px;position:relative;flex:1}
+.era{flex:1 0 auto;scroll-snap-align:start;position:relative;background:none;border:0;padding:22px 10px 4px;color:var(--mute);font-size:14px;cursor:pointer;min-height:48px;white-space:nowrap}
+.era::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:var(--line)}
+.era::after{content:"";position:absolute;left:50%;top:4px;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:var(--bg);border:2.5px solid var(--edge)}
+.era[aria-current=true]{color:var(--ink);font-weight:700}
+.era[aria-current=true]::after{background:var(--red);border-color:var(--red)}
+.era.done::before{background:var(--co)}
+.era small{display:block;font-size:11.5px;font-weight:400;color:var(--mute)}
+@media(max-width:860px){.atlas .wrap{display:flex;flex-direction:column}.agrid{display:contents}.mapbox{min-height:420px;order:1}.tline{order:2;margin-bottom:14px}.ledger{order:3;max-height:none}.llist{max-height:340px}}
+</style>
+<section class="atlas band" id="atlas">
+<div class="wrap">
+<h2>地图与时间</h2>
+<p class="sub">点下面的时期，或者按播放键让地图自己走一遍。圆点是食物，菱形是畜牧养殖事件，箭头是外来作物的传入方向；点任何一个都能看详情。</p>
+<div class="agrid">
+<div class="mapbox">
+<div class="maptools" role="group" aria-label="地图图层">
+<button class="tg" id="tgFood" aria-pressed="true" type="button">食物</button>
+<button class="tg" id="tgHus" aria-pressed="true" type="button">畜牧</button>
+<button class="tg" id="tgRoute" aria-pressed="true" type="button">传入路线</button>
+<button class="tg" id="tgCum" aria-pressed="true" type="button">保留更早时期</button>
+</div>
+<div id="map" role="img" aria-label="中国饮食史地图"></div>
+<div class="mapnote" id="mapnote">正在加载地图……</div>
+</div>
+<aside class="ledger" aria-live="polite">
+<div id="detail"></div>
+<h3 id="lname">史前</h3>
+<div class="lrange" id="lrange"></div>
+<p class="lsum" id="lsum"></p>
+<div class="lstat" id="lstat"></div>
+<ul class="llist" id="llist"></ul>
+</aside>
+</div>
+<div class="tline">
+<button class="play" id="play" type="button" aria-label="按时期自动播放">▶</button>
+<div class="eras" id="eras" role="tablist" aria-label="选择时期"></div>
+</div>
+</div>
+</section>
+
+<style>
+.hus{background:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tab{font-size:16px;min-height:44px;padding:6px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tab[aria-selected=true]{background:var(--tc,var(--co));border-color:var(--tc,var(--co));color:#fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px}
+.hlead{font-size:17px;margin:0 0 16px}
+.tech{display:grid;gap:10px}
+.tech div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;border-top:4px solid var(--tc)}
+.tech b{display:block;font-family:"Noto Serif SC",serif;font-size:17px;margin-bottom:2px}
+.tech p{margin:0;font-size:15px}
+.mile{list-style:none;margin:0;padding:0;position:relative}
+.mile::before{content:"";position:absolute;left:96px;top:8px;bottom:8px;width:3px;background:var(--tc);opacity:.35}
+.mile li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:34px;padding:8px 0;position:relative}
+.mile li::before{content:"";position:absolute;left:91px;top:15px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--tc)}
+.mile .w{font-size:13.5px;color:var(--mute);text-align:right;padding-top:2px}
+.mile h4{margin:0;font:700 17px "Noto Serif SC",serif}
+.mile p{margin:2px 0 0;font-size:15px}
+.mile .pl{font-size:12.5px;color:var(--mute)}
+.mile button{background:none;border:0;color:var(--co);text-decoration:underline;cursor:pointer;font-size:13px;padding:0;min-height:28px}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.mile::before{left:72px}.mile li{grid-template-columns:62px minmax(0,1fr);gap:34px}.mile li::before{left:67px}}
+</style>
+<section class="hus band" id="husbandry">
+<div class="wrap">
+<h2>畜牧与养殖</h2>
+<p class="sub">吃什么，离不开怎么养。下面按动物梳理驯化来源、关键技术和发展节点，每个节点都能在地图上找到位置。</p>
+<div class="tabs" id="htabs" role="tablist" aria-label="选择动物"></div>
+<div id="hbody"></div>
+</div>
+</section>
+
+<style>
 .ctrl{display:grid;gap:12px;margin-bottom:18px}
 .ctrl input{font-size:16px;font-family:inherit;width:100%;max-width:520px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
 .ctrl input:focus{outline:2px solid var(--co);outline-offset:1px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:15px;font-family:inherit;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip{font-size:15px;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--co);border-color:var(--co);color:var(--bg)}
-.chip:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .chip i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 .count{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.count button{font-size:14px;font-family:inherit;background:none;border:0;color:var(--co);text-decoration:underline;cursor:pointer;min-height:36px}
+.count button{font-size:14px;background:none;border:0;color:var(--co);text-decoration:underline;cursor:pointer;min-height:36px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
-.card{border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;background:var(--bg);border-top:5px solid var(--cc);scroll-margin-top:80px}
-.card.hit{box-shadow:0 0 0 3px var(--red)}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;background:var(--bg);border-top:5px solid var(--cc);scroll-margin-top:20px}
 .card h3{font-size:21px;font-weight:900}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--mute);margin:6px 0 8px}
 .meta b{color:var(--cc);font-weight:700}
 .meta .ext{color:var(--red)}
 .card p{margin:0;font-size:15.5px}
 .card .note{margin-top:8px;font-size:13px;color:var(--mute)}
+.card .onmap{margin-top:8px;background:none;border:0;padding:0;color:var(--co);text-decoration:underline;cursor:pointer;font-size:13.5px;min-height:32px}
 .empty{padding:28px;border:1px dashed var(--line);border-radius:12px;color:var(--mute)}
 </style>
-<section class="lib band" id="library">
+<section class="band" id="library">
 <div class="wrap">
 <h2>条目库</h2>
-<p class="sub">每个条目注明大致年代、类别以及是本土产生还是外来传入。年代取考古和史学界的通行说法，史前部分都是约数。</p>
+<p class="sub">全部食物条目，可以按时期和类别筛选或搜索。每条注明年代、地点，以及是本土产生还是外来传入。</p>
 <div class="ctrl">
-<input id="q" type="search" placeholder="搜索：猪、辣椒、茶、宋代、齐民要术……" aria-label="搜索条目">
+<input id="q" type="search" placeholder="搜索：猪、辣椒、茶、宋代、粮票……" aria-label="搜索条目">
 <div class="chips" id="eraChips" aria-label="按时期筛选"></div>
 <div class="chips" id="catChips" aria-label="按类别筛选"></div>
 <div class="count" id="count"></div>
@@ -97,133 +183,191 @@ a{color:var(--co)}
 </section>
 
 <style>
-.eras{background:var(--soft)}
-.erow{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:8px 28px;padding:18px 0;border-top:1px solid var(--line)}
-.erow h3{font-size:24px;font-weight:900;color:var(--co)}
-.erow .yr{font-size:14px;color:var(--mute);margin-top:4px;white-space:nowrap}
-.erow p{margin:0 0 8px}
-.erow ul{margin:0;padding-left:1.2em}
-.erow li{margin:2px 0}
-.erow .go{font-size:14px;font-family:inherit;background:none;border:0;color:var(--co);text-decoration:underline;cursor:pointer;padding:6px 0;min-height:36px}
-@media(max-width:600px){.erow{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="eras band" id="eras">
-<div class="wrap">
-<h2>分期概览</h2>
-<p class="sub">三次大转折：新石器时代开始种地养畜，汉代石磨带来面食，宋代铁锅、高桌椅和饭馆奠定了今天中餐的样子。明清的美洲作物则改变了吃饭的人口规模和口味。</p>
-<div id="eraList"></div>
-</div>
-</section>
-
-<style>
+.myths{background:var(--soft)}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
 .myth{border-left:5px solid var(--red);padding:12px 16px;background:var(--bg)}
 .myth h3{font-size:19px;font-weight:900}
 .myth h3 s{color:var(--mute);text-decoration-color:var(--red);text-decoration-thickness:2px}
 .myth p{margin:6px 0 0;font-size:15.5px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
+.src h3{font-size:20px;font-weight:900;margin-bottom:8px}
+.src ul{margin:0;padding-left:1.2em}
+.src li{margin:6px 0;font-size:15px}
+.foot{padding:22px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 </style>
 <section class="myths band" id="myths">
 <div class="wrap">
 <h2>常见误区</h2>
-<p class="sub">网上流传很广，但跟考古发现或文献对不上的几种说法。</p>
+<p class="sub">网上流传很广，但和考古发现或文献对不上的说法。</p>
 <div class="mgrid" id="mythList"></div>
 </div>
 </section>
-
-<style>
-.src{background:var(--soft)}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
-.src h3{font-size:20px;font-weight:900;margin-bottom:8px}
-.src ul{margin:0;padding-left:1.2em}
-.src li{margin:6px 0;font-size:15.5px}
-.foot{padding:22px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
-</style>
 <section class="src band" id="sources">
 <div class="wrap">
 <h2>文献与来源</h2>
 <div class="cols">
-<div>
-<h3>值得读的古代文献</h3>
-<ul id="books"></ul>
-</div>
-<div>
-<h3>本库核对过的资料</h3>
-<ul id="srcs"></ul>
-<p class="sub" style="margin-top:12px">其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自己再核实一遍。</p>
-</div>
+<div><h3>值得读的古代文献</h3><ul id="books"></ul></div>
+<div><h3>核对过的现代资料</h3><ul id="srcs"></ul>
+<p class="sub" style="margin-top:12px">其余条目依据通行史料整理，没有逐条查对原始文献，引用前请自行核实。地图上的地点是起源地、首次记载地或代表性地区，不代表唯一产地。</p></div>
 </div>
 </div>
 </section>
-<footer class="foot">中国饮食史资料库 · 数据见仓库 data/ 目录，文档见 docs/ 目录</footer>
+<footer class="foot">中国饮食史资料库 · 数据在仓库 data/ 目录，Markdown 文档在 docs/ 目录 · 地图底图来自 ECharts 中国地图数据</footer>
 
 <script>
 {
 const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const $=id=>document.getElementById(id);
-const st={q:"",era:"全部",cat:"全部"};
-let items=[],CATS=[],ERAS=[];
-const color=c=>(CATS.find(x=>x.name===c)||{}).color||"#888";
+const S={era:0,cum:true,food:true,hus:true,route:true,sel:null,animal:0,q:"",fera:"全部",fcat:"全部",timer:null};
+let F=[],META={},H=[],HM=[],ERAS=[],CATS=[],ROUTES={},chart=null,mode="none";
+const ccol=c=>(CATS.find(x=>x.name===c)||{}).color||"#888";
+const eraOf=y=>{let i=ERAS.findIndex(e=>y>=e.start&&y<e.end);return i<0?ERAS.length-1:i};
+const byId=id=>F.find(x=>x.id===id)||HM.find(x=>x.id===id);
 
-function render(){
-  const q=st.q.trim().toLowerCase();
-  const list=items.filter(it=>(st.era==="全部"||it.era===st.era)&&(st.cat==="全部"||it.cat===st.cat)&&(!q||[it.name,it.text,it.era,it.cat,it.origin,it.from,it.note,it.when].join(" ").toLowerCase().includes(q)));
-  const filtered=st.q||st.era!=="全部"||st.cat!=="全部";
-  $("count").innerHTML=`<span>共 ${list.length} 条（全库 ${items.length} 条）</span>`+(filtered?`<button id="reset" type="button">清除筛选</button>`:"");
-  $("grid").innerHTML=list.length?list.map(it=>`<article class="card" id="${it.id}" style="--cc:${color(it.cat)}"><h3>${esc(it.name)}</h3><div class="meta"><b>${esc(it.cat)}</b><span>${esc(it.era)}</span><span>${esc(it.when)}</span><span class="${it.origin==="外来"?"ext":""}">${esc(it.origin)}${it.from?"·"+esc(it.from):""}</span></div><p>${esc(it.text)}</p>${it.note?`<div class="note">注：${esc(it.note)}</div>`:""}</article>`).join(""):`<div class="empty">没有符合条件的条目。换个关键词，或点“清除筛选”。</div>`;
-  document.querySelectorAll("#eraChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.era===st.era));
-  document.querySelectorAll("#catChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cat===st.cat));
-  const r=$("reset");if(r)r.onclick=()=>{st.q="";st.era="全部";st.cat="全部";$("q").value="";render()};
+/* ---------- ledger ---------- */
+function ledger(){
+  const e=ERAS[S.era];
+  $("lname").textContent=e.name;$("lrange").textContent=e.range;$("lsum").textContent=e.summary;
+  const fs=F.filter(f=>f.ei===S.era),hs=HM.filter(h=>h.ei===S.era);
+  const ext=fs.filter(f=>f.origin==="外来").length;
+  $("lstat").textContent=`本期 ${fs.length} 样食物（外来 ${ext} 样）· ${hs.length} 个畜牧养殖节点`;
+  const rows=[...fs.map(f=>({id:f.id,y:f.year,name:f.name,c:ccol(f.cat),d:false,w:f.when})),...hs.map(h=>({id:h.id,y:h.year,name:`${h.animal}：${h.title}`,c:h.color,d:true,w:h.when}))].sort((a,b)=>a.y-b.y);
+  $("llist").innerHTML=rows.map(r=>`<li><button type="button" data-id="${r.id}" class="${S.sel===r.id?"on":""}"><i class="${r.d?"d":""}" style="background:${r.c}"></i><span>${esc(r.name)}</span><small>${esc(r.w)}</small></button></li>`).join("");
+  document.querySelectorAll(".era").forEach((b,i)=>{b.setAttribute("aria-current",i===S.era);b.classList.toggle("done",i<S.era)});
+  const cur=document.querySelector(".era[aria-current=true]");if(cur)cur.scrollIntoView({block:"nearest",inline:"center"});
 }
-function clear(){st.q="";st.era="全部";st.cat="全部";$("q").value=""}
-function jump(id){
-  if(!$(id)){clear();render()}
-  const el=$(id);if(!el)return;
-  document.querySelectorAll(".card.hit").forEach(c=>c.classList.remove("hit"));
-  el.classList.add("hit");el.scrollIntoView({behavior:"smooth",block:"center"});
+function detail(){
+  const it=S.sel&&byId(S.sel);
+  if(!it){$("detail").innerHTML="";return}
+  const food=!!it.cat;
+  const meta=food?`${it.cat} · ${it.when} · ${it.origin}${it.from?"，来自"+it.from:""}`:`${it.animal} · ${it.when}`;
+  $("detail").innerHTML=`<div class="detail" style="--dc:${food?ccol(it.cat):it.color}"><button class="x" type="button" aria-label="关闭" id="dx">×</button><h4>${esc(food?it.name:it.title)}</h4><div class="m">${esc(meta)} · 地点：${esc(it.place)}</div><p>${esc(it.text)}</p></div>`;
+  $("dx").onclick=()=>{S.sel=null;detail();ledger();draw()};
+}
+function pick(id){const it=byId(id);if(!it)return;S.sel=id;if(it.ei!==S.era){S.era=it.ei}detail();ledger();draw()}
+$("llist").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b)pick(b.dataset.id)});
+
+/* ---------- map data ---------- */
+function visible(){
+  const inRange=x=>S.cum?x.ei<=S.era:x.ei===S.era;
+  return{fs:S.food?F.filter(inRange):[],hs:S.hus?HM.filter(inRange):[]};
+}
+function draw(){if(mode==="echarts")drawE();else if(mode==="svg")drawS()}
+
+function drawE(){
+  const {fs,hs}=visible();
+  const now=x=>x.ei===S.era;
+  const pt=(x,c)=>({name:x.cat?x.name:`${x.animal}：${x.title}`,value:[x.plng,x.plat],id:x.id,itemStyle:{color:c,opacity:now(x)?1:.38,borderColor:S.sel===x.id?"#d2361f":"#fff",borderWidth:S.sel===x.id?3:1}});
+  const lines=S.route?fs.filter(f=>f.route&&ROUTES[f.route]).map(f=>({coords:[ROUTES[f.route].from,[f.plng,f.plat]],lineStyle:{color:ccol(f.cat),opacity:now(f)?.85:.15,width:now(f)?2:1}})):[];
+  const gates=S.route?[...new Set(fs.filter(f=>f.route&&now(f)).map(f=>f.route))].map(r=>({name:ROUTES[r].label,value:ROUTES[r].from})):[];
+  chart.setOption({series:[
+    {id:"past",type:"scatter",coordinateSystem:"geo",symbolSize:8,data:fs.filter(f=>!now(f)).map(f=>pt(f,ccol(f.cat))),z:2},
+    {id:"now",type:"effectScatter",coordinateSystem:"geo",symbolSize:13,rippleEffect:{scale:2.6,brushType:"stroke"},data:fs.filter(now).map(f=>pt(f,ccol(f.cat))),z:4},
+    {id:"hus",type:"scatter",coordinateSystem:"geo",symbol:"diamond",symbolSize:x=>16,data:hs.map(h=>pt(h,h.color)),z:5},
+    {id:"routes",type:"lines",coordinateSystem:"geo",zlevel:1,effect:{show:true,period:5,symbol:"arrow",symbolSize:7,trailLength:0},lineStyle:{curveness:.25},data:lines},
+    {id:"gates",type:"scatter",coordinateSystem:"geo",symbolSize:6,itemStyle:{color:"#d2361f"},label:{show:true,formatter:"{b}",position:"right",fontSize:12,color:getComputedStyle(document.body).color},data:gates,z:6}
+  ]});
 }
 
-/* timeline: three compressed segments */
-const SEG=[[-20000,-2000,0,.24],[-2000,600,.24,.56],[600,1912,.56,1]];
-const X=(y,L,R)=>{for(const s of SEG){if(y<=s[1]){const t=(Math.max(y,s[0])-s[0])/(s[1]-s[0]);return L+(s[2]+t*(s[3]-s[2]))*(R-L)}}return R};
-const fig=$("fig"),tip=$("tip");
-function draw(){
-  if(!items.length)return;
-  const W=fig.clientWidth,H=fig.clientHeight,L=10,R=W-10,base=H-58,narrow=W<520;
-  const bands=ERAS.map((e,i)=>{const x1=X(e.start,L,R),x2=X(e.end,L,R);return `<rect x="${x1}" y="${base}" width="${Math.max(1,x2-x1-2)}" height="14" rx="3" fill="${i%2?"#ffffff":"#9fb6ee"}" opacity=".88"/>`+(x2-x1>(narrow?40:34)?`<text x="${(x1+x2)/2}" y="${base+36}" text-anchor="middle">${narrow&&e.name==="魏晋南北朝"?"魏晋":esc(e.name)}</text>`:"")}).join("");
-  const r=narrow?4.5:6,step=r*2+2.5,used={},dots=[];
-  let top=base;
-  [...items].sort((a,b)=>a.year-b.year).forEach(it=>{const x=X(it.year,L,R),k=Math.round(x/step);let l=0;while(used[k+"_"+l]||used[(k-1)+"_"+l]||used[(k+1)+"_"+l])l++;used[k+"_"+l]=1;const cy=base-10-l*step;top=Math.min(top,cy);dots.push(`<circle class="dot" data-id="${it.id}" cx="${x}" cy="${cy}" r="${r}" fill="${color(it.cat)}"><title>${esc(it.name)}</title></circle>`)});
-  const ticks=[[-20000,"2万年前"],[-8000,"1万年前"],[-2000,"前2000"],[0,"公元元年"],[1000,"1000"],[1912,"1912"]].filter((t,i)=>!narrow||i>=2&&i!==3);
-  const tk=ticks.map(t=>{const x=X(t[0],L,R);return `<line x1="${x}" x2="${x}" y1="${base+16}" y2="${base+22}" stroke="#ffffff99"/><text x="${Math.min(Math.max(x,L+30),R-30)}" y="${base+54}" text-anchor="middle" opacity=".8">${t[1]}</text>`}).join("");
-  const brk=[SEG[0][3],SEG[1][3]].map(f=>{const x=L+f*(R-L);return `<line x1="${x}" x2="${x}" y1="8" y2="${base-2}" stroke="#ffffff40" stroke-dasharray="3 4"/>`}).join("");
-  const shift=top<10?10-top:0;
-  fig.innerHTML=`<svg viewBox="0 ${-shift} ${W} ${H+shift}" aria-hidden="true">${brk}${bands}${tk}${dots.join("")}</svg>`;
+/* fallback: plain projected SVG when the map library cannot load */
+const BOX={w0:72,w1:136,s0:15,s1:54};
+const REF=[["北京",116.4,39.9],["上海",121.5,31.2],["广州",113.3,23.1],["西安",108.9,34.3],["成都",104.1,30.7],["乌鲁木齐",87.6,43.8],["拉萨",91.1,29.65],["哈尔滨",126.6,45.75],["昆明",102.7,25.0]];
+function drawS(){
+  const el=$("map"),W=el.clientWidth,H0=el.clientHeight,pad=24;
+  const sx=(W-2*pad)/(BOX.w1-BOX.w0),sy=(H0-2*pad)/(BOX.s1-BOX.s0),k=Math.min(sx,sy*1.2);
+  const ox=(W-(BOX.w1-BOX.w0)*k)/2,oy=(H0-(BOX.s1-BOX.s0)*k/1.2)/2;
+  const P=(lng,lat)=>[ox+(lng-BOX.w0)*k,oy+(BOX.s1-lat)*k/1.2];
+  const {fs,hs}=visible(),now=x=>x.ei===S.era;
+  let g="";
+  for(let lng=80;lng<=130;lng+=10){const[a]=P(lng,0);g+=`<line x1="${a}" x2="${a}" y1="${oy}" y2="${P(0,BOX.s0)[1]}" style="stroke:var(--line)"/><text x="${a+3}" y="${P(0,BOX.s0)[1]-4}">${lng}°E</text>`}
+  for(let lat=20;lat<=50;lat+=10){const[,b]=P(0,lat);g+=`<line x1="${ox}" x2="${P(BOX.w1,0)[0]}" y1="${b}" y2="${b}" style="stroke:var(--line)"/><text x="${ox+3}" y="${b-4}">${lat}°N</text>`}
+  const ref=REF.map(r=>{const[x,y]=P(r[1],r[2]);return `<circle cx="${x}" cy="${y}" r="2.5" style="fill:var(--mute)"/><text x="${x+5}" y="${y+4}">${r[0]}</text>`}).join("");
+  const rt=S.route?fs.filter(f=>f.route&&ROUTES[f.route]).map(f=>{const[a,b]=P(...ROUTES[f.route].from),[c,d]=P(f.plng,f.plat);const mx=(a+c)/2+(d-b)*.15,my=(b+d)/2-(c-a)*.15;return `<path d="M${a},${b} Q${mx},${my} ${c},${d}" fill="none" stroke="${ccol(f.cat)}" stroke-opacity="${now(f)?.8:.15}" stroke-width="${now(f)?2:1}" marker-end="url(#ah)"/>`}).join(""):"";
+  const dot=(x,c,d)=>{const[a,b]=P(x.plng,x.plat),on=S.sel===x.id,r=now(x)?7:4.5;return d?`<rect data-id="${x.id}" x="${a-r}" y="${b-r}" width="${2*r}" height="${2*r}" transform="rotate(45 ${a} ${b})" fill="${c}" fill-opacity="${now(x)?1:.4}" stroke="${on?"#d2361f":"#fff"}" stroke-width="${on?3:1}" style="cursor:pointer"><title>${esc(x.animal+"："+x.title)}</title></rect>`:`<circle data-id="${x.id}" cx="${a}" cy="${b}" r="${r}" fill="${c}" fill-opacity="${now(x)?1:.4}" stroke="${on?"#d2361f":"#fff"}" stroke-width="${on?3:1}" style="cursor:pointer"><title>${esc(x.name)}</title></circle>`};
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H0}" width="${W}" height="${H0}"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" style="fill:var(--mute)"/></marker></defs>${g}${ref}${rt}${fs.map(f=>dot(f,ccol(f.cat))).join("")}${hs.map(h=>dot(h,h.color,1)).join("")}</svg>`;
 }
-const ro=new ResizeObserver(draw);ro.observe(fig);
-const show=id=>{const it=items.find(x=>x.id===id);if(it)tip.textContent=`${it.name} · ${it.cat} · ${it.when} · ${it.origin}`};
-fig.addEventListener("pointerover",e=>{const d=e.target.closest(".dot");if(d)show(d.dataset.id)});
-fig.addEventListener("click",e=>{const d=e.target.closest(".dot");if(d){show(d.dataset.id);jump(d.dataset.id)}});
+$("map").addEventListener("click",e=>{const d=e.target.closest("[data-id]");if(d)pick(d.dataset.id)});
+const mro=new ResizeObserver(()=>{if(mode==="svg")drawS();if(chart)chart.resize()});mro.observe($("map"));
 
-function boot(foods,meta){
-  CATS=meta.categories;ERAS=meta.eras;
-  items=foods.map((d,i)=>({...d,id:"e"+i})).sort((a,b)=>a.year-b.year);
-  $("eraChips").innerHTML=["全部",...ERAS.map(e=>e.name)].map(e=>`<button class="chip" data-era="${esc(e)}" aria-pressed="false">${esc(e)}</button>`).join("");
-  $("catChips").innerHTML=["全部",...CATS.map(c=>c.name)].map(c=>`<button class="chip" data-cat="${esc(c)}" aria-pressed="false">${c!=="全部"?`<i style="background:${color(c)}"></i>`:""}${esc(c)}</button>`).join("");
-  $("keys").innerHTML=CATS.map(c=>`<span class="key"><i style="background:${c.color}"></i>${esc(c.name)}</span>`).join("");
-  $("eraList").innerHTML=ERAS.map(e=>{const n=items.filter(f=>f.era===e.name);const hl=n.filter(f=>f.origin==="外来").length;return `<div class="erow"><div><h3>${esc(e.name)}</h3><div class="yr">${esc(e.range)}</div></div><div><p>${esc(e.summary)}</p><p class="yr">收录 ${n.length} 条，其中外来 ${hl} 条：${n.slice(0,8).map(f=>esc(f.name)).join("、")}${n.length>8?"……":""}</p><button class="go" type="button" data-era="${esc(e.name)}">看${esc(e.name)}的全部条目</button></div></div>`}).join("");
+function loadScript(src){return new Promise((ok,no)=>{const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+const timeout=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no(new Error("timeout")),ms))]);
+async function initMap(){
+  try{
+    await timeout(loadScript("https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"),10000);
+    const geo=await timeout(fetch("https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/json/china.json").then(r=>{if(!r.ok)throw 0;return r.json()}),10000);
+    echarts.registerMap("china",geo);
+    const cs=getComputedStyle(document.documentElement);
+    chart=echarts.init($("map"),null,{renderer:"canvas"});
+    chart.setOption({
+      tooltip:{trigger:"item",formatter:p=>{const it=p.data&&p.data.id&&byId(p.data.id);if(!it)return esc(p.name||"");return `<b>${esc(it.cat?it.name:it.animal+"："+it.title)}</b><br>${esc(it.when)} · ${esc(it.place)}`}},
+      geo:{map:"china",roam:true,center:[104,35.5],zoom:1.15,scaleLimit:{min:.8,max:8},silent:true,itemStyle:{areaColor:cs.getPropertyValue("--land").trim()||"#e3eaf8",borderColor:cs.getPropertyValue("--edge").trim()||"#9fb2d9",borderWidth:.8},label:{show:false}},
+      series:[]
+    });
+    chart.on("click",p=>{if(p.data&&p.data.id)pick(p.data.id)});
+    mode="echarts";$("mapnote").textContent="可拖动、缩放地图。地点为起源地、首次记载地或代表性地区。";
+  }catch(err){
+    mode="svg";$("map").innerHTML="";$("mapnote").textContent="地图底图没能加载（需要联网），先用经纬度示意图代替。";
+  }
+  draw();
+}
+
+/* ---------- era controls ---------- */
+function setEra(i){S.era=(i+ERAS.length)%ERAS.length;S.sel=null;detail();ledger();draw()}
+$("eras").addEventListener("click",e=>{const b=e.target.closest(".era");if(b){stop();setEra(+b.dataset.i)}});
+$("eras").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){stop();setEra(S.era+1);document.querySelector(".era[aria-current=true]")?.focus()}if(e.key==="ArrowLeft"){stop();setEra(S.era-1);document.querySelector(".era[aria-current=true]")?.focus()}});
+function stop(){clearInterval(S.timer);S.timer=null;$("play").textContent="▶";$("play").setAttribute("aria-label","按时期自动播放")}
+$("play").onclick=()=>{if(S.timer){stop();return}if(S.era===ERAS.length-1)setEra(0);$("play").textContent="❚❚";$("play").setAttribute("aria-label","暂停");S.timer=setInterval(()=>{if(S.era>=ERAS.length-1){stop();return}setEra(S.era+1)},2800)};
+[["tgFood","food"],["tgHus","hus"],["tgRoute","route"],["tgCum","cum"]].forEach(([id,k])=>{$(id).onclick=()=>{S[k]=!S[k];$(id).setAttribute("aria-pressed",S[k]);draw()}});
+
+/* ---------- husbandry ---------- */
+function husRender(){
+  const a=H[S.animal];
+  document.querySelectorAll(".tab").forEach((b,i)=>b.setAttribute("aria-selected",i===S.animal));
+  $("hbody").style.setProperty("--tc",a.color);
+  $("hbody").innerHTML=`<p class="hlead">${esc(a.lead)}</p><div class="hgrid"><div><h3 style="font-size:22px;margin-bottom:10px">关键技术</h3><div class="tech">${a.techniques.map(t=>`<div><b>${esc(t.title)}</b><p>${esc(t.text)}</p></div>`).join("")}</div></div><div><h3 style="font-size:22px;margin-bottom:10px">发展时间线</h3><ol class="mile">${a.milestones.map((m,j)=>`<li><div class="w">${esc(m.when)}</div><div><h4>${esc(m.title)}</h4><p>${esc(m.text)}</p><div class="pl">${esc(m.place)} · <button type="button" data-id="h${S.animal}_${j}">在地图上看</button></div></div></li>`).join("")}</ol></div></div>`;
+}
+$("htabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){S.animal=+b.dataset.i;husRender()}});
+$("hbody").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b){if(!S.hus){S.hus=true;$("tgHus").setAttribute("aria-pressed","true")}pick(b.dataset.id);$("atlas").scrollIntoView({behavior:"smooth"})}});
+
+/* ---------- library ---------- */
+function lib(){
+  const q=S.q.trim().toLowerCase();
+  const list=F.filter(f=>(S.fera==="全部"||f.era===S.fera)&&(S.fcat==="全部"||f.cat===S.fcat)&&(!q||[f.name,f.text,f.era,f.cat,f.origin,f.from,f.note,f.when,f.place].join(" ").toLowerCase().includes(q)));
+  const filtered=S.q||S.fera!=="全部"||S.fcat!=="全部";
+  $("count").innerHTML=`<span>共 ${list.length} 条（全库 ${F.length} 条）</span>`+(filtered?`<button id="reset" type="button">清除筛选</button>`:"");
+  $("grid").innerHTML=list.length?list.map(f=>`<article class="card" style="--cc:${ccol(f.cat)}"><h3>${esc(f.name)}</h3><div class="meta"><b>${esc(f.cat)}</b><span>${esc(f.era)}</span><span>${esc(f.when)}</span><span class="${f.origin==="外来"?"ext":""}">${esc(f.origin)}${f.from?"·"+esc(f.from):""}</span></div><p>${esc(f.text)}</p>${f.note?`<div class="note">注：${esc(f.note)}</div>`:""}<button class="onmap" type="button" data-id="${f.id}">在地图上看 · ${esc(f.place)}</button></article>`).join(""):`<div class="empty">没有符合条件的条目。换个关键词，或点“清除筛选”。</div>`;
+  document.querySelectorAll("#eraChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fera));
+  document.querySelectorAll("#catChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fcat));
+  const r=$("reset");if(r)r.onclick=()=>{S.q="";S.fera="全部";S.fcat="全部";$("q").value="";lib()};
+}
+$("eraChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.fera=b.dataset.v;lib()}});
+$("catChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.fcat=b.dataset.v;lib()}});
+$("q").addEventListener("input",e=>{S.q=e.target.value;lib()});
+$("grid").addEventListener("click",e=>{const b=e.target.closest(".onmap");if(b){if(!S.food){S.food=true;$("tgFood").setAttribute("aria-pressed","true")}pick(b.dataset.id);$("atlas").scrollIntoView({behavior:"smooth"})}});
+
+/* ---------- boot ---------- */
+function jitter(list){
+  const seen={};
+  list.forEach(x=>{const k=x.lng+","+x.lat,n=seen[k]=(seen[k]||0)+1;const a=n*2.4,r=n>1?.32*Math.sqrt(n-1):0;x.plng=x.lng+r*Math.cos(a);x.plat=x.lat+r*Math.sin(a)});
+}
+function boot(foods,meta,hus){
+  META=meta;CATS=meta.categories;ERAS=meta.eras;ROUTES=meta.routes||{};H=hus;
+  F=foods.map((d,i)=>({...d,id:"f"+i})).sort((a,b)=>a.year-b.year);
+  F.forEach(f=>{f.ei=Math.max(0,ERAS.findIndex(e=>e.name===f.era))});
+  HM=hus.flatMap((a,i)=>a.milestones.map((m,j)=>({...m,id:`h${i}_${j}`,animal:a.animal,color:a.color,ei:eraOf(m.year)})));
+  jitter([...F,...HM].sort((a,b)=>a.year-b.year));
+  $("eras").innerHTML=ERAS.map((e,i)=>`<button class="era" role="tab" type="button" data-i="${i}" aria-current="false">${esc(e.name)}<small>${esc(e.range)}</small></button>`).join("");
+  $("htabs").innerHTML=H.map((a,i)=>`<button class="tab" role="tab" type="button" data-i="${i}" style="--tc:${a.color}" aria-selected="false">${esc(a.animal)}</button>`).join("");
+  $("eraChips").innerHTML=["全部",...ERAS.map(e=>e.name)].map(v=>`<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="false">${esc(v)}</button>`).join("");
+  $("catChips").innerHTML=["全部",...CATS.map(c=>c.name)].map(v=>`<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="false">${v!=="全部"?`<i style="background:${ccol(v)}"></i>`:""}${esc(v)}</button>`).join("");
   $("mythList").innerHTML=meta.myths.map(m=>`<div class="myth"><h3><s>${esc(m.claim)}</s></h3><p>${esc(m.fact)}</p></div>`).join("");
   $("books").innerHTML=meta.books.map(b=>`<li><b>${esc(b.title)}</b>：${esc(b.note)}</li>`).join("");
   $("srcs").innerHTML=meta.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join("");
-  render();draw();
+  ledger();husRender();lib();initMap();
 }
-$("eraChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){st.era=b.dataset.era;render()}});
-$("catChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){st.cat=b.dataset.cat;render()}});
-$("q").addEventListener("input",e=>{st.q=e.target.value;render()});
-$("eraList").addEventListener("click",e=>{const b=e.target.closest(".go");if(b){clear();st.era=b.dataset.era;render();$("library").scrollIntoView({behavior:"smooth"})}});
-
-Promise.all(["data/foods.json","data/meta.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
-  .then(([f,m])=>boot(f,m))
-  .catch(()=>{$("grid").innerHTML=`<div class="empty">读不到 data/ 下的数据。请通过 GitHub Pages 打开，或在仓库根目录运行 python3 -m http.server 后访问 http://localhost:8000。</div>`});
+Promise.all(["data/foods.json","data/meta.json","data/husbandry.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
+  .then(([f,m,h])=>boot(f,m,h))
+  .catch(()=>{$("grid").innerHTML=`<div class="empty">读不到 data/ 下的数据。请通过 GitHub Pages 打开，或在仓库根目录运行 python3 -m http.server 后访问 http://localhost:8000。</div>`;$("mapnote").textContent="读不到数据。"});
 }
 </script>
 </body>

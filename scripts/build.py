@@ -13,6 +13,7 @@ DOCS = ROOT / "docs"
 
 foods = json.loads((DATA / "foods.json").read_text(encoding="utf-8"))
 meta = json.loads((DATA / "meta.json").read_text(encoding="utf-8"))
+hus = json.loads((DATA / "husbandry.json").read_text(encoding="utf-8"))
 foods.sort(key=lambda f: f["year"])
 eras = meta["eras"]
 cats = meta["categories"]
@@ -39,6 +40,8 @@ def entry(f, show_era=True, show_cat=True):
     if show_cat:
         bits.append(f"[{f['cat']}](../categories/{cat_slug[f['cat']]}.md)")
     bits.append(origin(f))
+    if f.get("place"):
+        bits.append(f"地点：{f['place']}")
     out = f"### {f['name']}\n\n*{' · '.join(bits)}*\n\n{f['text']}\n"
     if f.get("note"):
         out += f"\n> 注：{f['note']}\n"
@@ -96,6 +99,15 @@ body += "| 年代 | 条目 | 类别 | 来自 |\n| --- | --- | --- | --- |\n"
 body += "".join(f"| {cell(f['when'])} | {cell(f['name'])} | {f['cat']} | {cell(f.get('from', '—'))} |\n" for f in ext)
 write(DOCS / "imports.md", body)
 
+
+# 畜牧与养殖
+for a in hus:
+    body = f"# {a['animal']}：驯养与技术\n\n{a['lead']}\n\n[返回目录](../../README.md)\n\n## 关键技术\n\n"
+    body += "".join(f"- **{t['title']}**：{t['text']}\n" for t in a["techniques"])
+    body += "\n## 发展时间线\n\n| 年代 | 事件 | 地点 | 说明 |\n| --- | --- | --- | --- |\n"
+    body += "".join(f"| {cell(m['when'])} | {cell(m['title'])} | {cell(m['place'])} | {cell(m['text'])} |\n" for m in a["milestones"])
+    write(DOCS / "husbandry" / f"{a['slug']}.md", body)
+
 # 误区
 body = "# 常见误区\n\n[返回目录](../README.md)\n\n"
 body += "".join(f"## ✗ {m['claim']}\n\n{m['fact']}\n\n" for m in meta["myths"])
@@ -117,9 +129,10 @@ toc = f"{start}\n\n**按时期**\n\n"
 toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{sum(1 for f in foods if f['era']==e['name'])} 条\n" for e in eras)
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
+toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
 toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")
 
-print(f"生成完成：{len(foods)} 条，{len(eras)} 个时期，{len(cats)} 个类别")
+print(f"生成完成：{len(foods)} 条，{len(eras)} 个时期，{len(cats)} 个类别，{len(hus)} 种畜牧专题")
