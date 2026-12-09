@@ -147,6 +147,11 @@ body += f"## {f['name']}\n\n| 年份 | 占比 |\n| --- | --- |\n" + "".join(f"| 
 body += f"\n来源：{f['source']}\n\n**口径说明**：{stats['note']}\n"
 write(DOCS / "stats.md", body)
 
+body = "# 考古遗址\n\n出土早期食物证据的遗址，网页地图上可打开“考古遗址”图层查看。\n\n| 遗址 | 地点 | 年代 | 出土 | 出处 |\n|---|---|---|---|---|\n"
+for t in meta.get("sites", []):
+    body += f"| {t['name']} | {t['place']} | {t['age']} | {t['finds']} | " + "；".join(f"[{x['title']}]({x['url']})" for x in t["src"]) + " |\n"
+write(DOCS / "sites.md", body)
+
 # README 中的目录区块
 readme = ROOT / "README.md"
 text = readme.read_text(encoding="utf-8")
@@ -156,7 +161,7 @@ toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
 toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
-toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")

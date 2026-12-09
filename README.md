@@ -56,6 +56,7 @@
 - [外来食物一览](docs/imports.md)：47 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
+- [考古遗址](docs/sites.md)：12 处
 - [常见误区](docs/myths.md)
 - [文献与来源](docs/sources.md)
 
@@ -92,6 +93,7 @@ scripts/review13.py 复查第十三轮：人工孵化、北京填鸭、西方蜜
 scripts/review14.py 复查第十四轮：鸬鹚、猪种西传、家鱼繁殖、桑基鱼塘（备查）
 scripts/review15.py 复查第十五轮：畜牧栏剩余节点（备查）
 scripts/review16.py 复查第十六轮：最后5条补出处（备查）
+scripts/sites.py       考古遗址图层数据（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
