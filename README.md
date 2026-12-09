@@ -82,6 +82,7 @@ scripts/review6.py  复查第六轮：给古籍条目标原书篇目（备查）
 scripts/review7.py  复查第七轮：剩余条目补出处（备查）
 scripts/review8.py  复查第八轮：外来作物（备查）
 scripts/review9.py  复查第九轮：剩余条目（备查）
+scripts/review10.py 复查第十轮：油条、金华火腿、菠萝、公共食堂等（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
