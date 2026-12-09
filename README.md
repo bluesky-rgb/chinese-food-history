@@ -66,7 +66,7 @@
 ```
 data/foods.json     全部食物条目（含地点坐标、传入路线）
 data/husbandry.json 畜牧与养殖：每种动物的关键技术和发展节点
-data/stats.json 当代数据：1949年以来粮食、肉类、水产产量
+data/stats.json     当代数据：1949年以来粮食、肉类、水产产量
 data/meta.json      时期、类别、传入路线、地方菜系、误区、书目、来源
 scripts/places.py   给条目补坐标的一次性脚本（备查）
 scripts/expand3.py  第三轮扩充脚本（备查）
