@@ -33,6 +33,12 @@ def origin(f):
     return "本土"
 
 
+def srcs(m):
+    if not m.get("src"):
+        return ""
+    return "（出处：" + "；".join(f"[{x['title']}]({x['url']})" if x.get("url") else x["title"] for x in m["src"]).replace("|", "\\|") + "）"
+
+
 def entry(f, show_era=True, show_cat=True):
     bits = [f["when"]]
     if show_era:
@@ -107,7 +113,7 @@ for a in hus:
     body = f"# {a['animal']}：驯养与技术\n\n{a['lead']}\n\n[返回目录](../../README.md)\n\n## 关键技术\n\n"
     body += "".join(f"- **{t['title']}**：{t['text']}\n" for t in a["techniques"])
     body += "\n## 发展时间线\n\n| 年代 | 事件 | 地点 | 说明 |\n| --- | --- | --- | --- |\n"
-    body += "".join(f"| {cell(m['when'])} | {cell(m['title'])} | {cell(m['place'])} | {cell(m['text'])} |\n" for m in a["milestones"])
+    body += "".join(f"| {cell(m['when'])} | {cell(m['title'])} | {cell(m['place'])} | {cell(m['text'])}{srcs(m)} |\n" for m in a["milestones"])
     write(DOCS / "husbandry" / f"{a['slug']}.md", body)
 
 # 菜系
