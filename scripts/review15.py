@@ -25,6 +25,12 @@ fix = {
  ("牛", "牛耕推广全国"): dict(src=[S("北京科技大学：铁犁铧首先出现于春秋，两汉普遍推广", "https://bkds.ustb.edu.cn/article/id/7c0892c5-db7a-470d-a91c-4cd3672a7cf8"), NW]),
  ("牛", "一牛一犁"): dict(src=[S("新华社：魏晋时期牛耕从“二牛抬杠”到“一犁一牛”", "https://m.huanqiu.com/article/9CaKrnK3w99")]),
  ("马", "马车与厩"): dict(src=[NW]),
+
+ ("家禽", "稻田养鸭"): dict(text="在稻田里放鸭，鸭子吃虫除草，粪便肥田。这种稻鸭共养约600年前已见于中国记载，苏南、珠三角等稻区一直延续；今天的“稻鸭共作”就是在此基础上发展起来的。",
+     src=[S("National Geographic：稻鸭共养约600年前已见于中国记载", "https://www.nationalgeographic.com/culture/article/want-cleaner-rice-paddies--consider-ducks")]),
+ ("鱼与水产", "捕鱼为生"): dict(text="河姆渡文化（约7000—6000年前）的先民“饭稻羹鱼”。田螺山遗址出土大量鱼骨，乌鳢等多捕自村旁湿地；更早的余姚井头山遗址（约8300—7800年前）有成筐的海贝和海鱼骨，还有木桨和芦苇编的鱼罩，是中国沿海最早的渔民。",
+     src=[S("第四纪研究2021：田螺山遗址的动物资源利用", "https://html.rhhz.net/DSJYJ/20210127.htm"),
+          S("新华网：走进余姚井头山遗址", "https://www.news.cn/culture/20251225/d1193960febb43a595a0956d18ba33b0/c.html")]),
 }
 n = 0
 for a in H:
