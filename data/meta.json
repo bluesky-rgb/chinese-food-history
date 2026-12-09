@@ -41,6 +41,12 @@
    "slug": "customs",
    "color": "#5b6fd6",
    "intro": "从陶器、甑、鼎到铁锅；从席地分餐到高桌合餐；从一日两餐到一日三餐，再到饭馆、夜市和地方菜系。"
+  },
+  {
+   "name": "名菜与小吃",
+   "slug": "dishes",
+   "color": "#a0336b",
+   "intro": "有名有姓、能追到出处的菜和小吃：从宋代的东坡肉、涮锅、油条，到清代的麻婆豆腐、宫保鸡丁，再到民国的兰州牛肉面和当代的螺蛳粉。"
   }
  ],
  "eras": [
@@ -173,6 +179,14 @@
   {
    "claim": "清代人口暴涨全靠番薯和玉米",
    "fact": "这个说法流传很广，但有研究认为，美洲粮食作物在清代传播很慢，大规模推广主要发生在近代以后，与清中期的人口增长关系有限。"
+  },
+  {
+   "claim": "小龙虾是日军引进来处理尸体的",
+   "fact": "这是流传很广的谣言。小龙虾约在1928—1929年被日本人当作宠物或鱼饵带到南京附近，后来在野外扩散。"
+  },
+  {
+   "claim": "宫保鸡丁是丁宝桢在四川发明的",
+   "fact": "宫保鸡丁的名字来自丁宝桢“太子少保”的官衔，这一点没有争议；但这道菜起源于山东、四川还是贵州，各地说法不一。"
   }
  ],
  "books": [
@@ -397,6 +411,54 @@
   {
    "title": "Yuan Heng Liao Ma Ji（元亨疗马集，1608）",
    "url": "https://purplecloudinstitute.com/?p=1114"
+  },
+  {
+   "title": "澎湃新闻：麻婆豆腐的来历（1862年）",
+   "url": "https://www.thepaper.cn/newsDetail_forward_10845810"
+  },
+  {
+   "title": "北京晚报：宫保鸡丁的前身“丁家鸡”",
+   "url": "https://www.visitbeijing.com.cn/article/47QriSr5I9l"
+  },
+  {
+   "title": "中新网：兰州牛肉面与马保子",
+   "url": "https://www.chinanews.com.cn/m/sh/2019/06-21/8870885.shtml"
+  },
+  {
+   "title": "人民日报：螺蛳粉“三个百亿”产业",
+   "url": "https://www.chinanews.com.cn/cj/2021/06-18/9501855.shtml"
+  },
+  {
+   "title": "凤凰网：小龙虾从日本到中国",
+   "url": "https://finance.ifeng.com/a/20170824/15602933_0.shtml"
+  },
+  {
+   "title": "现代食品科技：2018年小龙虾养殖数据",
+   "url": "https://xdspkj.ijournals.cn/xdspkj/article/pdf/20200341"
+  },
+  {
+   "title": "20世纪50年代中国海带养殖技术体系的建立",
+   "url": "https://search.napstic.cn/literature/periodical/010gjny202402001"
+  },
+  {
+   "title": "FAO：中国海带人工养殖产量（1946—1958）",
+   "url": "https://www.fao.org/4/ab724e/AB724E01.htm"
+  },
+  {
+   "title": "FAO：中国罗非鱼产业（1957年引进）",
+   "url": "https://www.fao.org/fi/static-media/MeetingDocuments/TiLV/p3.pdf"
+  },
+  {
+   "title": "刘瑞玉等：我国对虾养殖的现状与问题",
+   "url": "https://core.ac.uk/download/71567278.pdf"
+  },
+  {
+   "title": "新京报：猕猴桃的百年之旅",
+   "url": "https://www.bjnews.com.cn/detail/1788995908019885.html"
+  },
+  {
+   "title": "澎湃新闻：丝绸之路带来的食物（胡萝卜等）",
+   "url": "https://www.thepaper.cn/newsDetail_forward_1862656"
   }
  ],
  "routes": {

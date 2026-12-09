@@ -64,5 +64,17 @@
 - [科学通报：牦牛驯化研究进展](https://www.sciengine.com/doi/pdf/E58E86FD0DBB4E9F911019CA3622197C)
 - [科学网：邦嘎遗址牦牛、黄牛、犏牛](https://www.iikx.com/news/progress/26740.html)
 - [Yuan Heng Liao Ma Ji（元亨疗马集，1608）](https://purplecloudinstitute.com/?p=1114)
+- [澎湃新闻：麻婆豆腐的来历（1862年）](https://www.thepaper.cn/newsDetail_forward_10845810)
+- [北京晚报：宫保鸡丁的前身“丁家鸡”](https://www.visitbeijing.com.cn/article/47QriSr5I9l)
+- [中新网：兰州牛肉面与马保子](https://www.chinanews.com.cn/m/sh/2019/06-21/8870885.shtml)
+- [人民日报：螺蛳粉“三个百亿”产业](https://www.chinanews.com.cn/cj/2021/06-18/9501855.shtml)
+- [凤凰网：小龙虾从日本到中国](https://finance.ifeng.com/a/20170824/15602933_0.shtml)
+- [现代食品科技：2018年小龙虾养殖数据](https://xdspkj.ijournals.cn/xdspkj/article/pdf/20200341)
+- [20世纪50年代中国海带养殖技术体系的建立](https://search.napstic.cn/literature/periodical/010gjny202402001)
+- [FAO：中国海带人工养殖产量（1946—1958）](https://www.fao.org/4/ab724e/AB724E01.htm)
+- [FAO：中国罗非鱼产业（1957年引进）](https://www.fao.org/fi/static-media/MeetingDocuments/TiLV/p3.pdf)
+- [刘瑞玉等：我国对虾养殖的现状与问题](https://core.ac.uk/download/71567278.pdf)
+- [新京报：猕猴桃的百年之旅](https://www.bjnews.com.cn/detail/1788995908019885.html)
+- [澎湃新闻：丝绸之路带来的食物（胡萝卜等）](https://www.thepaper.cn/newsDetail_forward_1862656)
 
 其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。
