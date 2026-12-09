@@ -17,8 +17,8 @@
 
 **按时期**
 
-- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：15 条
-- [先秦](docs/eras/02-pre-qin.md)（夏商周）：25 条
+- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
+- [先秦](docs/eras/02-pre-qin.md)（夏商周）：26 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：15 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：10 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：11 条
@@ -101,6 +101,7 @@ scripts/review14.py 复查第十四轮：鸬鹚、猪种西传、家鱼繁殖、
 scripts/review15.py 复查第十五轮：畜牧栏剩余节点（备查）
 scripts/review16.py 复查第十六轮：最后5条补出处（备查）
 scripts/review17.py 第十七轮：畜牧专题补节点（备查）
+scripts/review18.py 第十八轮：全站复查，修失效链接与时期（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录

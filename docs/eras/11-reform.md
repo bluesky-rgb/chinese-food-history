@@ -26,7 +26,7 @@
 
 > 注：起源年代没有可靠文献，年份只用于在时间轴上排序。
 
-出处：[澎湃新闻：别再说“新疆手抓饭”了](https://m.thepaper.cn/newsDetail_forward_32313366)；[维基百科：抓饭](https://zh.wikipedia-on-ipfs.org/wiki/%E6%8A%93%E9%A5%AD)
+出处：[澎湃新闻：别再说“新疆手抓饭”了](https://m.thepaper.cn/newsDetail_forward_32313366)；[维基百科：抓饭](https://zh.wikipedia.org/wiki/%E6%8A%93%E9%A5%AD)
 
 ### 速冻汤圆与水饺
 
@@ -94,7 +94,7 @@
 
 > 注：“400多年养殖历史”“榕树籽喂养”等说法流传很广，但没有找到文献依据。
 
-出处：[团体标准编制说明：“海南鲜品”文昌鸡](https://www.ttbz.org.cn/upload/file/20260310/6390875456513049796949826.pdf)；[Wikipedia：Wenchang chicken](https://en.wikipedia-on-ipfs.org/wiki/Wenchang_chicken)
+出处：[团体标准编制说明：“海南鲜品”文昌鸡](https://www.ttbz.org.cn/upload/file/20260310/6390875456513049796949826.pdf)；[Wikipedia：Wenchang chicken](https://en.wikipedia.org/wiki/Wenchang_chicken)
 
 ### 彝族坨坨肉
 

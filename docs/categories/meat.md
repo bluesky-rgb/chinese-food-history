@@ -145,7 +145,7 @@
 
 > 注：起源年代说法不一，一般认为唐代出现、宋代兴盛。
 
-出处：[中国非物质文化遗产网：火腿制作技艺（金华火腿腌制技艺）](https://www.ihchina.cn/project_details/14654.html)；[Wikipedia：Jinhua ham（1915年巴拿马博览会）](https://en.wikipedia.com/wiki/Jinhua_ham)
+出处：[中国非物质文化遗产网：火腿制作技艺（金华火腿腌制技艺）](https://www.ihchina.cn/project_details/14654.html)；[Wikipedia：Jinhua ham（1915年巴拿马博览会）](https://en.wikipedia.org/wiki/Jinhua_ham)
 
 ## 元明
 
@@ -201,7 +201,7 @@
 
 > 注：“400多年养殖历史”“榕树籽喂养”等说法流传很广，但没有找到文献依据。
 
-出处：[团体标准编制说明：“海南鲜品”文昌鸡](https://www.ttbz.org.cn/upload/file/20260310/6390875456513049796949826.pdf)；[Wikipedia：Wenchang chicken](https://en.wikipedia-on-ipfs.org/wiki/Wenchang_chicken)
+出处：[团体标准编制说明：“海南鲜品”文昌鸡](https://www.ttbz.org.cn/upload/file/20260310/6390875456513049796949826.pdf)；[Wikipedia：Wenchang chicken](https://en.wikipedia.org/wiki/Wenchang_chicken)
 
 ### 彝族坨坨肉
 

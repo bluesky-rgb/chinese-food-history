@@ -28,7 +28,7 @@
 
 古代中国有本土的林檎、柰（绵苹果），果小、口感绵软。今天常见的脆甜大苹果是1871年美国传教士倪维思（John Nevius）引种到山东烟台的，烟台此后成为中国最大的苹果产区之一。
 
-出处：[中国日报：烟台苹果1871年由美国传教士引入](https://covid-19.chinadaily.com.cn/m/shandong/yantai/2015-03/09/content_19791007.htm)；[China Christian Daily：《烟台苹果》一书](https://www.chinachristiandaily.com/news/culture/2021-09-30/new-book-famous-yantai-apple-introduced-by-western-missionaries--10638)
+出处：[中新社东西问：姜中武谈1871年倪维思在烟台毓璜顶建果园](https://www.chinanews.com.cn/gn/2022/12-28/9923203.shtml)；[China Christian Daily：《烟台苹果》一书](https://www.chinachristiandaily.com/news/culture/2021-09-30/new-book-famous-yantai-apple-introduced-by-western-missionaries--10638)
 
 ### 猕猴桃
 

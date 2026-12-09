@@ -242,7 +242,7 @@
 
 > 注：彭长贵自述为1952年，但美国外交档案记雷德福访台在1953年6月；纽约彭园和顺利园（T. T. Wang，1972年）也有“谁先在美国推出”之争。
 
-出处：[光明网：美媒揭秘“左宗棠鸡”](https://m.gmw.cn/toutiao/2024-08/16/content_1303823286.htm)；[关键评论网：彭园与左宗棠鸡](https://www.thenewslens.com/article/111757)；[Wikipedia：General Tso's chicken](https://en.wikipedia.com/wiki/General_Tso%27s_Chicken)
+出处：[光明网：美媒揭秘“左宗棠鸡”](https://m.gmw.cn/toutiao/2024-08/16/content_1303823286.htm)；[关键评论网：彭园与左宗棠鸡](https://www.thenewslens.com/article/111757)；[Wikipedia：General Tso's chicken](https://en.wikipedia.org/wiki/General_Tso%27s_chicken)
 
 ### 丝娃娃
 

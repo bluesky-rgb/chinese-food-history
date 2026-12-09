@@ -62,7 +62,7 @@
 
 > 注：起源年代说法不一，一般认为唐代出现、宋代兴盛。
 
-出处：[中国非物质文化遗产网：火腿制作技艺（金华火腿腌制技艺）](https://www.ihchina.cn/project_details/14654.html)；[Wikipedia：Jinhua ham（1915年巴拿马博览会）](https://en.wikipedia.com/wiki/Jinhua_ham)
+出处：[中国非物质文化遗产网：火腿制作技艺（金华火腿腌制技艺）](https://www.ihchina.cn/project_details/14654.html)；[Wikipedia：Jinhua ham（1915年巴拿马博览会）](https://en.wikipedia.org/wiki/Jinhua_ham)
 
 ## 蔬菜
 
