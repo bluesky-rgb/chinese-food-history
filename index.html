@@ -42,7 +42,7 @@ button{font-family:inherit}
 <div class="wrap">
 <h1>中国饮食史资料库</h1>
 <p class="lead">从一万年前南方种稻、北方种粟，到今天一年吃掉一亿吨肉，中国人的餐桌是一步步攒出来的。在地图上选一个时期，就能看到那时出现了哪些食物、谁从哪条路传进来、各地风味在哪里成型，以及人们怎样养猪、养牛、养鱼、养蜂。</p>
-<nav class="nav"><a href="#atlas">地图与时间</a><a href="#husbandry">畜牧与养殖</a><a href="#library">条目库</a><a href="#myths">常见误区</a><a href="#sources">文献与来源</a></nav>
+<nav class="nav"><a href="#atlas">地图与时间</a><a href="#husbandry">畜牧与养殖</a><a href="#stats">当代数据</a><a href="#library">条目库</a><a href="#myths">常见误区</a><a href="#sources">文献与来源</a></nav>
 </div>
 </header>
 
@@ -147,6 +147,64 @@ button{font-family:inherit}
 <div id="hbody"></div>
 </div>
 </section>
+
+<style>
+.stats{background:var(--bg)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.scard{border:1px solid var(--line);border-radius:12px;padding:16px;border-top:5px solid var(--sc)}
+.scard h3{font-size:19px;font-weight:900;line-height:1.35}
+.scard .big{font-size:13.5px;color:var(--mute);margin:4px 0 8px}
+.scard svg{width:100%;height:auto;display:block;overflow:visible}
+.scard svg text{font-size:11px;fill:var(--mute);font-family:inherit}
+.scard svg .lab{fill:var(--ink);font-weight:700}
+.scard ul{margin:8px 0 0;padding-left:18px;font-size:13.5px;color:var(--mute)}
+.scard details{margin-top:8px;font-size:13px;color:var(--mute)}
+.scard details a{color:var(--co)}
+.snote{margin-top:16px;font-size:13.5px;color:var(--mute)}
+</style>
+<section class="band stats" id="stats">
+<div class="wrap">
+<h2>当代餐桌：数字里的变化</h2>
+<p class="sub">1949年以后，吃得饱、吃上肉、吃上鱼，都能在统计数字里看到。数据来自国家统计局年鉴和公报，单位万吨。</p>
+<div class="sgrid" id="sgrid"><div class="empty">正在读取数据……</div></div>
+<p class="snote" id="snote"></p>
+</div>
+</section>
+<script>
+(function(){
+const fmt=v=>v>=10000?(v/10000).toFixed(2).replace(/\.?0+$/,"")+"亿吨":Math.round(v)+"万吨";
+const e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function chart(pts,color,unit,x0,x1){
+  const W=340,H=170,L=40,R=14,T=16,B=24;
+  const ymax=Math.max(...pts.map(p=>p[1]))*1.12;
+  const raw=ymax/4,mag=Math.pow(10,Math.floor(Math.log10(raw))),step=unit==="%"?25:[1,2,2.5,5,10].map(k=>k*mag).find(k=>k>=raw);
+  const X=y=>L+(y-x0)/(x1-x0)*(W-L-R),Y=v=>H-B-v/ymax*(H-T-B);
+  let g="";
+  for(let v=0;v<=ymax;v+=step)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" style="stroke:var(--line)" stroke-width="1"/><text x="${L-5}" y="${Y(v)+4}" text-anchor="end">${unit==="%"?v+"%":v>=10000?+(v/10000).toFixed(1)+"亿":v}</text>`;
+  [1950,1970,1990,2010,2025].filter(y=>y>=x0&&y<=x1).forEach(y=>g+=`<text x="${X(y)}" y="${H-6}" text-anchor="middle">${y}</text>`);
+  const d=pts.map((p,i)=>(i?"L":"M")+X(p[0]).toFixed(1)+","+Y(p[1]).toFixed(1)).join("");
+  g+=`<path d="${d}" fill="none" stroke="${color}" stroke-width="2.5" stroke-linejoin="round"/>`;
+  g+=pts.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="3.2" fill="${color}"><title>${p[0]}年：${unit==="%"?p[1]+"%":fmt(p[1])}</title></circle>`).join("");
+  const a=pts[0],z=pts[pts.length-1];
+  g+=`<text class="lab" x="${X(a[0])+4}" y="${Y(a[1])+16}">${unit==="%"?a[1]+"%":fmt(a[1])}</text>`;
+  g+=`<text class="lab" x="${X(z[0])}" y="${Y(z[1])-9}" text-anchor="end">${unit==="%"?z[1]+"%":fmt(z[1])}</text>`;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img">${g}</svg>`;
+}
+const head={grain:(a,z)=>`粮食从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`,
+ meat:(a,z)=>`肉类产量${z[0]}年首次突破1亿吨`,
+ aquatic:(a,z)=>`水产品从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`};
+fetch("data/stats.json").then(r=>r.json()).then(d=>{
+  const card=(s,h,svg)=>`<div class="scard" style="--sc:${s.color}"><h3>${h}</h3><div class="big">${e(s.name)}，单位${e(s.unit)}</div>${svg}`+
+   (s.notes?`<ul>${Object.entries(s.notes).map(([y,t])=>`<li>${y}年：${e(t)}</li>`).join("")}</ul>`:"")+
+   (s.sources?`<details><summary>数据来源</summary><ul>${s.sources.map(x=>`<li><a href="${e(x.url)}">${e(x.title)}</a></li>`).join("")}</ul></details>`:"")+`</div>`;
+  let html=d.series.map(s=>{const p=s.points;return card(s,head[s.id]?head[s.id](p[0],p[p.length-1]):e(s.name),chart(p,s.color,s.unit,s.id==="grain"?1949:1975,2025))}).join("");
+  const f=d.farmShare,fp=f.points;
+  html+=`<div class="scard" style="--sc:#2a7f8a"><h3>养殖鱼虾占比从${fp[0][1]}%升到${fp[fp.length-1][1]}%</h3><div class="big">${e(f.name)}：现在吃的鱼大多是养的，不是捕的</div>${chart(fp,"#2a7f8a","%",1975,2025)}<details><summary>数据来源</summary><p>${e(f.source)}</p></details></div>`;
+  document.getElementById("sgrid").innerHTML=html;
+  document.getElementById("snote").textContent="口径说明："+d.note;
+}).catch(()=>{document.getElementById("sgrid").innerHTML='<div class="empty">读不到 data/stats.json。</div>'});
+})();
+</script>
 
 <style>
 .ctrl{display:grid;gap:12px;margin-bottom:18px}

@@ -126,6 +126,19 @@ body += "".join(f"- [{s['title']}]({s['url']})\n" for s in meta["sources"])
 body += "\n其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。\n"
 write(DOCS / "sources.md", body)
 
+
+# 当代数据
+stats = json.loads((DATA / "stats.json").read_text(encoding="utf-8"))
+body = "# 当代餐桌：数字里的变化\n\n1949年以来粮食、肉类、水产品产量的长期变化。单位万吨。\n\n[返回目录](../README.md)\n\n"
+for s in stats["series"]:
+    body += f"## {s['name']}\n\n| 年份 | 产量（{s['unit']}） | 说明 |\n| --- | --- | --- |\n"
+    body += "".join(f"| {y} | {v} | {cell(s.get('notes', {}).get(str(y), ''))} |\n" for y, v in s["points"])
+    body += "\n来源：\n\n" + "".join(f"- [{x['title']}]({x['url']})\n" for x in s["sources"]) + "\n"
+f = stats["farmShare"]
+body += f"## {f['name']}\n\n| 年份 | 占比 |\n| --- | --- |\n" + "".join(f"| {y} | {v}% |\n" for y, v in f["points"])
+body += f"\n来源：{f['source']}\n\n**口径说明**：{stats['note']}\n"
+write(DOCS / "stats.md", body)
+
 # README 中的目录区块
 readme = ROOT / "README.md"
 text = readme.read_text(encoding="utf-8")
@@ -135,7 +148,7 @@ toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
 toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
-toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")
