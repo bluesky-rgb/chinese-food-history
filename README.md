@@ -100,6 +100,7 @@ scripts/review15.py 复查第十五轮：畜牧栏剩余节点（备查）
 scripts/review16.py 复查第十六轮：最后5条补出处（备查）
 scripts/review17.py 第十七轮：畜牧专题补节点（备查）
 scripts/sites.py       考古遗址图层数据（备查）
+scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版

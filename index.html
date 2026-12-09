@@ -193,7 +193,9 @@ function chart(pts,color,unit,x0,x1){
 }
 const head={grain:(a,z)=>`粮食从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`,
  meat:(a,z)=>`肉类产量${z[0]}年首次突破1亿吨`,
- aquatic:(a,z)=>`水产品从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`};
+ aquatic:(a,z)=>`水产品从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`,
+ milk:(a,z)=>`牛奶从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`,
+ egg:(a,z)=>`禽蛋从${a[0]}年的${fmt(a[1])}增到${z[0]}年的${fmt(z[1])}`};
 fetch("data/stats.json").then(r=>r.json()).then(d=>{
   const card=(s,h,svg)=>`<div class="scard" style="--sc:${s.color}"><h3>${h}</h3><div class="big">${e(s.name)}，单位${e(s.unit)}</div>${svg}`+
    (s.notes?`<ul>${Object.entries(s.notes).map(([y,t])=>`<li>${y}年：${e(t)}</li>`).join("")}</ul>`:"")+
