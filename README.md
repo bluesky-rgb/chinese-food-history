@@ -79,6 +79,7 @@ scripts/review3.py  复查第三轮：宋到清的条目（备查）
 scripts/review4.py  复查第四轮：民国到当代的条目（备查）
 scripts/review5.py  复查第五轮：计划经济与改革开放时期（备查）
 scripts/review6.py  复查第六轮：给古籍条目标原书篇目（备查）
+scripts/review7.py  复查第七轮：剩余条目补出处（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
