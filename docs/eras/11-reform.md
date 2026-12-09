@@ -6,7 +6,7 @@
 
 ← [计划经济时期](10-planned.md) · [返回目录](../../README.md)
 
-本期条目：主食 6，肉食与水产 6，蔬菜 1，饮品 1，器具与习惯 4，名菜与小吃 8，共 26 条。
+本期条目：主食 6，肉食与水产 6，蔬菜 1，饮品 1，器具与习惯 4，名菜与小吃 9，共 27 条。
 
 ## 主食
 
@@ -231,6 +231,16 @@
 > 注：“清代云南饼师创制、乾隆喜爱”的说法流传很广，但没有找到原始文献；《燕京岁时记》所记是北京的玫瑰饼。
 
 出处：[昆明日报（人民日报客户端）：滇派甜点与鲜花饼](https://www.peopleapp.com/rmharticle/30026668975)；[China Daily：Yunnan flower cake](https://govt.chinadaily.com.cn/a/201906/26/WS5d12d506498e12256565e8f3.html)
+
+### 葡式蛋挞
+
+*1989年澳门路环，2004年随快餐进入内地 · 外来，来自葡萄牙蛋挞经英国人改良 · 地点：澳门路环*
+
+1989年英国药剂师安德鲁（Andrew Stow）在澳门路环开饼店，参考葡萄牙的pastel de nata，用英式奶黄馅加酥皮做出表面焦糖的蛋挞。澳门人为与茶楼里的港式蛋挞区分，叫它“葡挞”。他的前妻玛嘉烈另开蛋挞店，把配方卖给肯德基，2004年葡挞随肯德基走进内地，成了全国人熟悉的甜点。
+
+> 注：安德鲁开店之前，澳门凯悦酒店的葡籍厨师已做过正宗葡式蛋挞。
+
+出处：[中时新闻网：澳门路环安德鲁饼店与葡挞](https://www.chinatimes.com/cn/opinion/20260723001780-262110)；[Macao News：澳门葡挞与葡国pastel de nata有何不同](https://macaonews.org/partner-features/zh-bites-of-heritage-how-do-macaos-egg-tarts-differ-from-portuguese-pastel-de-nata/)
 
 ### 沙县小吃
 

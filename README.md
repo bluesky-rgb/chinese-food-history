@@ -24,21 +24,21 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：11 条
 - [宋](docs/eras/06-song.md)（960—1279年）：21 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：19 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：25 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：26 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：4 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：8 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：26 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：10 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：27 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：35 条
+- [主食](docs/categories/staples.md)：36 条
 - [肉食与水产](docs/categories/meat.md)：22 条
 - [蔬菜](docs/categories/vegetables.md)：21 条
 - [水果与坚果](docs/categories/fruits.md)：11 条
 - [调味](docs/categories/seasonings.md)：19 条
 - [饮品](docs/categories/drinks.md)：16 条
 - [器具与习惯](docs/categories/customs.md)：27 条
-- [名菜与小吃](docs/categories/dishes.md)：28 条
+- [名菜与小吃](docs/categories/dishes.md)：31 条
 
 **畜牧与养殖**
 
@@ -52,8 +52,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 179 条按年代排列
-- [外来食物一览](docs/imports.md)：47 条
+- [总时间线](docs/timeline.md)：全部 183 条按年代排列
+- [外来食物一览](docs/imports.md)：48 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -83,6 +83,7 @@ scripts/expand12.py  第十二次扩充：热干面、煎饼馃子（备查）
 scripts/expand13.py  第十三次扩充：山西与湖南名食（备查）
 scripts/expand14.py  第十四次扩充：福建、江西、贵州名食（备查）
 scripts/expand15.py  第十五次扩充：广西、云南、内蒙古名食（备查）
+scripts/expand16.py  第十六次扩充：港澳台与海外华人饮食（备查）
 scripts/review1.py  复查第一轮：核对史前条目、加出处（备查）
 scripts/review2.py  复查第二轮：青稞、葵和汉唐条目（备查）
 scripts/review3.py  复查第三轮：宋到清的条目（备查）
