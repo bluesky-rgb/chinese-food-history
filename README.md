@@ -76,6 +76,7 @@ scripts/expand6.py  第六轮：东北与朝鲜族饮食（备查）
 scripts/review1.py  复查第一轮：核对史前条目、加出处（备查）
 scripts/review2.py  复查第二轮：青稞、葵和汉唐条目（备查）
 scripts/review3.py  复查第三轮：宋到清的条目（备查）
+scripts/review4.py  复查第四轮：民国到当代的条目（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
