@@ -17,4 +17,7 @@
 | 山台寺 | 河南柘城 | 约4500年前 | 中原最早的家养黄牛 | [贵阳日报：中国动物资源标本库](https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf) |
 | 喇家 | 青海民和 | 约4000年前 | 一碗小米面条、家养绵羊 | [Lu et al. 2005，Nature](https://www.nature.com/articles/437967a.pdf) |
 | 格布赛鲁 | 西藏阿里 | 约3500年前 | 西藏最早的青稞 | [Tang et al. 2025，Antiquity](https://discovery.ucl.ac.uk/id/eprint/10206464) |
+| 小高 | 山东淄博 | 约9000年前 | 炭化小豆（赤豆） | [齐鲁晚报（环球网）：小高遗址9000年前炭化小豆](https://china.huanqiu.com/article/4OgPGTYBE6x) |
+| 唐户 | 河南新郑 | 约7800年前 | 粟、黍与水稻同时种植 | [Zhang et al. 2012，PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC3524165)；[第四纪研究2015：唐户遗址石器淀粉粒分析](https://html.rhhz.net/DSJYJ/20150122.htm) |
+| 二里头 | 河南偃师 | 约3800—3500年前 | 粟、稻、小麦、大豆；役用黄牛 | [第四纪研究2018：二里头陶器残留物稳定同位素分析](https://html.rhhz.net/DSJYJ/20180609.htm)；[人民日报：科技考古助力中华文明探源](https://paper.people.com.cn/rmrbwap/html/2023-01/07/nw.D110000renmrb_20230107_1-07.htm) |
 | 殷墟 | 河南安阳 | 约3300年前 | 中国最早可确认的家鸡、铜箸 | [Peters et al. 2022，PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC9214543)；[澎湃：筷子文化圈](https://www.thepaper.cn/newsDetail_forward_2729666) |
