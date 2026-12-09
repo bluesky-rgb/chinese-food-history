@@ -22,11 +22,11 @@
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：15 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：10 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：11 条
-- [宋](docs/eras/06-song.md)（960—1279年）：20 条
+- [宋](docs/eras/06-song.md)（960—1279年）：21 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：18 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：23 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：24 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：4 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：7 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：8 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：24 条
 
 **按类别**
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：19 条
 - [饮品](docs/categories/drinks.md)：16 条
 - [器具与习惯](docs/categories/customs.md)：27 条
-- [名菜与小吃](docs/categories/dishes.md)：23 条
+- [名菜与小吃](docs/categories/dishes.md)：26 条
 
 **畜牧与养殖**
 
@@ -47,12 +47,12 @@
 - [羊](docs/husbandry/sheep.md)：7 个节点，3 项技术
 - [马](docs/husbandry/horse.md)：7 个节点，5 项技术
 - [家禽](docs/husbandry/poultry.md)：9 个节点，4 项技术
-- [鱼与水产](docs/husbandry/fish.md)：12 个节点，5 项技术
+- [鱼与水产](docs/husbandry/fish.md)：13 个节点，5 项技术
 - [蜜蜂](docs/husbandry/bee.md)：5 个节点，4 项技术
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 172 条按年代排列
+- [总时间线](docs/timeline.md)：全部 175 条按年代排列
 - [外来食物一览](docs/imports.md)：47 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -81,6 +81,7 @@ scripts/expand10.py  第十次扩充：东北、海南、西藏饮食（备查�
 scripts/expand11.py  第十一次扩充：江浙与西北名食（备查）
 scripts/expand12.py  第十二次扩充：热干面、煎饼馃子（备查）
 scripts/expand13.py  第十三次扩充：山西与湖南名食（备查）
+scripts/expand14.py  第十四次扩充：福建、江西、贵州名食（备查）
 scripts/review1.py  复查第一轮：核对史前条目、加出处（备查）
 scripts/review2.py  复查第二轮：青稞、葵和汉唐条目（备查）
 scripts/review3.py  复查第三轮：宋到清的条目（备查）
