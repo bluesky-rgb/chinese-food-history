@@ -113,7 +113,7 @@ for a in hus:
     body = f"# {a['animal']}：驯养与技术\n\n{a['lead']}\n\n[返回目录](../../README.md)\n\n## 关键技术\n\n"
     body += "".join(f"- **{t['title']}**：{t['text']}\n" for t in a["techniques"])
     body += "\n## 发展时间线\n\n| 年代 | 事件 | 地点 | 说明 |\n| --- | --- | --- | --- |\n"
-    body += "".join(f"| {cell(m['when'])} | {cell(m['title'])} | {cell(m['place'])} | {cell(m['text'])}{srcs(m)} |\n" for m in a["milestones"])
+    body += "".join(f"| {cell(m['when'])} | {cell(m['title'])} | {cell(m['place'])} | {cell(m['text'] + ('（注：' + m['note'] + '）' if m.get('note') else ''))}{srcs(m)} |\n" for m in a["milestones"])
     write(DOCS / "husbandry" / f"{a['slug']}.md", body)
 
 # 菜系
