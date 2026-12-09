@@ -26,6 +26,20 @@ n = sum(fix_src(f.get("src")) for f in F)
 for f in F:
     if f["name"] == "喇家面条": f["year"] = -2100          # 约4000年前，归入史前（夏以前）
     if f["name"] == "青稞与糌粑": f["era"] = "先秦"         # 约3500年前，按时间轴归入先秦段
+    if f["name"] == "番薯":
+        f["text"] = f["text"].replace("四个月就收成", "当年就有收成")
+        extra = [{"title": "人民政协网：陈振龙、金学曾与先薯亭", "url": "https://www.rmzxw.com.cn/c/2016-11-17/1152307.shtml"},
+                 {"title": "新京报：《金薯传习录》载金学曾批“所呈地瓜，剖煮而食”", "url": "https://www.bjnews.com.cn/detail/1794539716169153.html"}]
+        have = {x.get("url") for x in f["src"]}
+        f["src"] += [x for x in extra if x["url"] not in have]
+    if f["name"] == "马铃薯":
+        f["when"] = "17世纪末至18世纪"
+        f["text"] = "原产南美安第斯山区，经海路传入。英国人坎宁安1700年前后在浙江舟山的通信中提到过它；可靠的中文记载以乾隆五十三年（1788）湖北《房县志》的“洋芋”为最早。清代在缺粮的山区和北方逐渐推广，叫洋芋、山药蛋、土豆等。吴其濬1848年《植物名实图考》称“阳芋”，并记山西、陕西、云贵都有种植。"
+        f["note"] = "常说的“马铃薯一词最早见于1700年福建《松溪县志》”有争议：有学者考证那里指的是本土的黄独，日本学者误认为马铃薯后引入日语，清末黄遵宪又把这个词从日语借回汉语。"
+        extra = [{"title": "新京报：劳费尔论中国马铃薯（坎宁安、吴其濬《植物名实图考》）", "url": "https://www.bjnews.com.cn/detail/1779527473169840.html"},
+                 {"title": "汉斯出版社：中国马铃薯历史的语文学考察（“马铃薯”是来自日语的回归借词）", "url": "https://www.hanspub.org/journal/paperinformation?paperid=25248"}]
+        have = {x.get("url") for x in f["src"]}
+        f["src"] += [x for x in extra if x["url"] not in have]
     if f["name"] == "烧酒":
         f["note"] = "蒸馏酒的起源争论很大：有东汉、唐、宋、元多种说法。2024年郑州大学团队和江西考古研究院先后用海昏侯墓出土的西汉青铜蒸馏器仿制品做实验，都蒸出了酒，认为西汉已可能有蒸馏酒，但还不能说明当时普遍饮用。可以确定的是元代以后烧酒才普及。"
 F.sort(key=lambda f: f["year"])
