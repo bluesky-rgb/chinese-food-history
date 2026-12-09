@@ -90,5 +90,8 @@
 - [腾讯新闻：延吉冷面与朝鲜族移民](https://news.qq.com/rain/a/20260424A05BFB00)
 - [36氪：秋林洋行1900年、灌肠庄1909年](https://www.36kr.com/p/2619545418391426)
 - [澎湃新闻：哈尔滨为什么是“中国西餐之都”](https://m.thepaper.cn/newsDetail_forward_31929499)
+- [Eda et al. 2022，PNAS：田螺山遗址7000年前已驯化鹅](https://pmc.ncbi.nlm.nih.gov/articles/PMC8944903)
+- [吕厚远等 2009，PNAS：磁山窖穴早期只有黍](https://pmc.ncbi.nlm.nih.gov/articles/PMC2678631)
+- [贵阳日报：中国动物资源标本库（南庄头家犬、喇家绵羊、山台寺黄牛）](https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf)
 
 其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。

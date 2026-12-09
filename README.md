@@ -17,8 +17,8 @@
 
 **按时期**
 
-- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
-- [先秦](docs/eras/02-pre-qin.md)（夏商周）：26 条
+- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：15 条
+- [先秦](docs/eras/02-pre-qin.md)（夏商周）：25 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：15 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：10 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：11 条
@@ -46,7 +46,7 @@
 - [牛](docs/husbandry/cattle.md)：9 个节点，5 项技术
 - [羊](docs/husbandry/sheep.md)：5 个节点，3 项技术
 - [马](docs/husbandry/horse.md)：7 个节点，5 项技术
-- [家禽](docs/husbandry/poultry.md)：6 个节点，4 项技术
+- [家禽](docs/husbandry/poultry.md)：7 个节点，4 项技术
 - [鱼与水产](docs/husbandry/fish.md)：12 个节点，5 项技术
 - [蜜蜂](docs/husbandry/bee.md)：4 个节点，4 项技术
 
@@ -73,6 +73,7 @@ scripts/expand3.py  第三轮扩充脚本（备查）
 scripts/expand4.py  第四轮扩充脚本（备查）
 scripts/expand5.py  第五轮：各地各民族饮食（备查）
 scripts/expand6.py  第六轮：东北与朝鲜族饮食（备查）
+scripts/review1.py  复查第一轮：核对史前条目、加出处（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
@@ -83,7 +84,7 @@ index.html          网页版
 1. 在 `data/foods.json` 里加一条，字段如下：
 
    ```json
-   {"name":"名称","cat":"类别","era":"时期","year":1200,"when":"显示用的年代","origin":"本土或外来","from":"外来时填来源地","route":"外来时填传入路线（见 meta.json 的 routes）","place":"地点说明","lng":120.2,"lat":30.25,"text":"说明","note":"可选备注"}
+   {"name":"名称","cat":"类别","era":"时期","year":1200,"when":"显示用的年代","origin":"本土或外来","from":"外来时填来源地","route":"外来时填传入路线（见 meta.json 的 routes）","place":"地点说明","lng":120.2,"lat":30.25,"text":"说明","note":"可选备注","src":[{"title":"可选，出处标题","url":"链接"}]}
    ```
 
    `cat` 和 `era` 必须与 `data/meta.json` 里的名称一致；`year` 只用于排序，公元前写负数。
