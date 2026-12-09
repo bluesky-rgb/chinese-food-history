@@ -88,7 +88,7 @@ button{font-family:inherit}
 <section class="atlas band" id="atlas">
 <div class="wrap">
 <h2>地图与时间</h2>
-<p class="sub">点下面的时期，或者按播放键让地图自己走一遍。圆点是食物，菱形是畜牧养殖事件，箭头是外来作物的传入方向；打开“菜系”能看到八大地方风味的位置，打开“考古遗址”能看到出土早期食物证据的遗址（三角形）。点任何一个都能看详情。</p>
+<p class="sub">点下面的时期，或者按播放键让地图自己走一遍。圆点是食物，菱形是畜牧养殖事件，箭头是外来作物的传入方向；打开“菜系”能看到八大地方风味的位置，打开“考古遗址”能看到出土早期食物证据的遗址（三角形），当前时期的遗址会高亮并列进右侧清单。点任何一个都能看详情。</p>
 <div class="agrid">
 <div class="mapbox">
 <div class="maptools" role="group" aria-label="地图图层">
@@ -289,10 +289,10 @@ const byId=id=>F.find(x=>x.id===id)||HM.find(x=>x.id===id)||CU.find(x=>x.id===id
 function ledger(){
   const e=ERAS[S.era];
   $("lname").textContent=e.name;$("lrange").textContent=e.range;$("lsum").textContent=e.summary;
-  const fs=F.filter(f=>f.ei===S.era),hs=HM.filter(h=>h.ei===S.era);
+  const fs=F.filter(f=>f.ei===S.era),hs=HM.filter(h=>h.ei===S.era),ss=S.site?ST.filter(t=>t.ei===S.era):[];
   const ext=fs.filter(f=>f.origin==="外来").length;
   $("lstat").textContent=`本期 ${fs.length} 样食物（外来 ${ext} 样）· ${hs.length} 个畜牧养殖节点`;
-  const rows=[...fs.map(f=>({id:f.id,y:f.year,name:f.name,c:ccol(f.cat),d:false,w:f.when})),...hs.map(h=>({id:h.id,y:h.year,name:`${h.animal}：${h.title}`,c:h.color,d:true,w:h.when}))].sort((a,b)=>a.y-b.y);
+  const rows=[...fs.map(f=>({id:f.id,y:f.year,name:f.name,c:ccol(f.cat),d:false,w:f.when})),...hs.map(h=>({id:h.id,y:h.year,name:`${h.animal}：${h.title}`,c:h.color,d:true,w:h.when})),...ss.map(t=>({id:t.id,y:t.year,name:`遗址：${t.name}`,c:"#8a5a2b",d:true,w:t.age}))].sort((a,b)=>a.y-b.y);
   $("llist").innerHTML=rows.map(r=>`<li><button type="button" data-id="${r.id}" class="${S.sel===r.id?"on":""}"><i class="${r.d?"d":""}" style="background:${r.c}"></i><span>${esc(r.name)}</span><small>${esc(r.w)}</small></button></li>`).join("");
   document.querySelectorAll(".era").forEach((b,i)=>{b.setAttribute("aria-current",i===S.era);b.classList.toggle("done",i<S.era)});
   const cur=document.querySelector(".era[aria-current=true]");if(cur)cur.scrollIntoView({block:"nearest",inline:"center"});
@@ -329,7 +329,7 @@ function drawE(){
     {id:"hus",type:"scatter",coordinateSystem:"geo",symbol:"diamond",symbolSize:x=>16,data:hs.map(h=>pt(h,h.color)),z:5},
     {id:"routes",type:"lines",coordinateSystem:"geo",zlevel:1,effect:{show:true,period:5,symbol:"arrow",symbolSize:7,trailLength:0},lineStyle:{curveness:.25},data:lines},
     {id:"cuis",type:"scatter",coordinateSystem:"geo",symbol:"pin",symbolSize:34,itemStyle:{color:"#d2361f"},label:{show:true,formatter:"{b}",position:"top",fontSize:12,fontWeight:"bold",color:getComputedStyle(document.body).color},data:S.cuis?CU.map(c=>({name:c.name,value:[c.lng,c.lat],id:c.id,itemStyle:{opacity:S.sel===c.id?1:.85}})):[],z:7},
-    {id:"site",type:"scatter",coordinateSystem:"geo",symbol:"triangle",symbolSize:15,itemStyle:{color:"#8a5a2b",borderColor:"#fff",borderWidth:1},label:{show:true,formatter:"{b}",position:"right",fontSize:11,color:getComputedStyle(document.body).color},data:S.site?ST.map(c=>({name:c.name,value:[c.lng,c.lat],id:c.id,itemStyle:{borderColor:S.sel===c.id?"#d2361f":"#fff",borderWidth:S.sel===c.id?3:1}})):[],z:6},
+    {id:"site",type:"scatter",coordinateSystem:"geo",symbol:"triangle",symbolSize:15,itemStyle:{color:"#8a5a2b",borderColor:"#fff",borderWidth:1},label:{show:true,formatter:"{b}",position:"right",fontSize:11,color:getComputedStyle(document.body).color},data:S.site?ST.map(c=>({name:c.name,value:[c.lng,c.lat],id:c.id,itemStyle:{opacity:c.ei===S.era?1:.35,borderColor:S.sel===c.id?"#d2361f":"#fff",borderWidth:S.sel===c.id?3:1},label:{show:c.ei===S.era||S.sel===c.id}})):[],z:6},
     {id:"gates",type:"scatter",coordinateSystem:"geo",symbolSize:6,itemStyle:{color:"#d2361f"},label:{show:true,formatter:"{b}",position:"right",fontSize:12,color:getComputedStyle(document.body).color},data:gates,z:6}
   ]});
 }
@@ -350,7 +350,7 @@ function drawS(){
   const rt=S.route?fs.filter(f=>f.route&&ROUTES[f.route]).map(f=>{const[a,b]=P(...ROUTES[f.route].from),[c,d]=P(f.plng,f.plat);const mx=(a+c)/2+(d-b)*.15,my=(b+d)/2-(c-a)*.15;return `<path d="M${a},${b} Q${mx},${my} ${c},${d}" fill="none" stroke="${ccol(f.cat)}" stroke-opacity="${now(f)?.8:.15}" stroke-width="${now(f)?2:1}" marker-end="url(#ah)"/>`}).join(""):"";
   const dot=(x,c,d)=>{const[a,b]=P(x.plng,x.plat),on=S.sel===x.id,r=now(x)?7:4.5;return d?`<rect data-id="${x.id}" x="${a-r}" y="${b-r}" width="${2*r}" height="${2*r}" transform="rotate(45 ${a} ${b})" fill="${c}" fill-opacity="${now(x)?1:.4}" stroke="${on?"#d2361f":"#fff"}" stroke-width="${on?3:1}" style="cursor:pointer"><title>${esc(x.animal+"："+x.title)}</title></rect>`:`<circle data-id="${x.id}" cx="${a}" cy="${b}" r="${r}" fill="${c}" fill-opacity="${now(x)?1:.4}" stroke="${on?"#d2361f":"#fff"}" stroke-width="${on?3:1}" style="cursor:pointer"><title>${esc(x.name)}</title></circle>`};
   const cu=S.cuis?CU.map(c=>{const[a,b]=P(c.lng,c.lat);return `<g data-id="${c.id}" style="cursor:pointer"><path d="M${a},${b} l-7,-14 a8,8 0 1 1 14,0 z" fill="#d2361f"/><text x="${a}" y="${b-24}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${esc(c.name)}</text></g>`}).join(""):"";
-  const st=S.site?ST.map(c=>{const[a,b]=P(c.lng,c.lat),on=S.sel===c.id;return `<g data-id="${c.id}" style="cursor:pointer"><path d="M${a},${b-8} L${a+7},${b+5} L${a-7},${b+5} z" fill="#8a5a2b" stroke="${on?"#d2361f":"#fff"}" stroke-width="${on?3:1}"/><text x="${a+9}" y="${b+4}">${esc(c.name)}</text></g>`}).join(""):"";
+  const st=S.site?ST.map(c=>{const[a,b]=P(c.lng,c.lat),on=S.sel===c.id;return `<g data-id="${c.id}" style="cursor:pointer"><path d="M${a},${b-8} L${a+7},${b+5} L${a-7},${b+5} z" fill="#8a5a2b" fill-opacity="${c.ei===S.era?1:.35}" stroke="${on?"#d2361f":"#fff"}" stroke-width="${on?3:1}"/>${c.ei===S.era||on?`<text x="${a+9}" y="${b+4}">${esc(c.name)}</text>`:""}</g>`}).join(""):"";
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H0}" width="${W}" height="${H0}"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" style="fill:var(--mute)"/></marker></defs>${g}${ref}${rt}${fs.map(f=>dot(f,ccol(f.cat))).join("")}${hs.map(h=>dot(h,h.color,1)).join("")}${st}${cu}</svg>`;
 }
 $("map").addEventListener("click",e=>{const d=e.target.closest("[data-id]");if(d)pick(d.dataset.id)});
@@ -384,7 +384,7 @@ $("eras").addEventListener("click",e=>{const b=e.target.closest(".era");if(b){st
 $("eras").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){stop();setEra(S.era+1);document.querySelector(".era[aria-current=true]")?.focus()}if(e.key==="ArrowLeft"){stop();setEra(S.era-1);document.querySelector(".era[aria-current=true]")?.focus()}});
 function stop(){clearInterval(S.timer);S.timer=null;$("play").textContent="▶";$("play").setAttribute("aria-label","按时期自动播放")}
 $("play").onclick=()=>{if(S.timer){stop();return}if(S.era===ERAS.length-1)setEra(0);$("play").textContent="❚❚";$("play").setAttribute("aria-label","暂停");S.timer=setInterval(()=>{if(S.era>=ERAS.length-1){stop();return}setEra(S.era+1)},2800)};
-[["tgFood","food"],["tgHus","hus"],["tgRoute","route"],["tgCuis","cuis"],["tgSite","site"],["tgCum","cum"]].forEach(([id,k])=>{$(id).onclick=()=>{S[k]=!S[k];$(id).setAttribute("aria-pressed",S[k]);draw()}});
+[["tgFood","food"],["tgHus","hus"],["tgRoute","route"],["tgCuis","cuis"],["tgSite","site"],["tgCum","cum"]].forEach(([id,k])=>{$(id).onclick=()=>{S[k]=!S[k];$(id).setAttribute("aria-pressed",S[k]);draw();ledger()}});
 
 /* ---------- husbandry ---------- */
 function husRender(){
@@ -422,7 +422,7 @@ function boot(foods,meta,hus){
   F=foods.map((d,i)=>({...d,id:"f"+i})).sort((a,b)=>a.year-b.year);
   F.forEach(f=>{f.ei=Math.max(0,ERAS.findIndex(e=>e.name===f.era))});
   CU=(meta.cuisines||[]).map((c,i)=>({...c,id:"c"+i}));
-  ST=(meta.sites||[]).map((c,i)=>({...c,id:"s"+i}));
+  ST=(meta.sites||[]).map((c,i)=>({...c,id:"s"+i,ei:eraOf(c.year)}));
   HM=hus.flatMap((a,i)=>a.milestones.map((m,j)=>({...m,id:`h${i}_${j}`,animal:a.animal,color:a.color,ei:eraOf(m.year)})));
   jitter([...F,...HM].sort((a,b)=>a.year-b.year));
   $("eras").innerHTML=ERAS.map((e,i)=>`<button class="era" role="tab" type="button" data-i="${i}" aria-current="false">${esc(e.name)}<small>${esc(e.range)}</small></button>`).join("");
