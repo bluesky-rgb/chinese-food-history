@@ -1,0 +1,22 @@
+{
+ "note": "链接抽查记录。ok=能打开；fixed=已失效并替换；retry=服务器暂时报错，待复查；js=需浏览器运行脚本，抓取工具读不到，已替换。",
+ "2026-12-09": {
+  "fixed": ["https://covid-19.chinadaily.com.cn/m/shandong/yantai/2015-03/09/content_19791007.htm",
+            "https://www.toutiao.com/zixun/7548640481803290687/"],
+  "retry": ["https://www.qianzhan.com/analyst/detail/220/190906-98059ff2.html",
+            "https://www.huxiu.com/article/422829.html"],
+  "ok": ["https://news.ifeng.com/a/20141009/42154825_0.shtml","https://gzstv.com/a/4dac55f39adf4c399e488a0dd443782b",
+         "https://news.ifeng.com/a/20161018/50116901_0.shtml","https://finance.sina.cn/cj/2024-01-20/detail-inaeerav9401850.d.html",
+         "https://bg.qianzhan.com/trends/detail/506/201015-a8bda3ed.html","https://www.qianzhan.com/analyst/detail/220/190131-6752ceda.html",
+         "https://news.ifeng.com/c/86V9SEWx1PB","https://news.ifeng.com/c/8ioBxPJ5tmW",
+         "https://chinatradenews.com.cn/epaper/content/1/2013-11/12/A3/20131112A3_pdf.pdf",
+         "https://www.36kr.com/p/2619545418391426","https://www.sixthtone.com/news/1016009","https://news.pedaily.cn/202005/454639.shtml",
+         "https://www.yicai.com/news/2301039.html","https://www.ctee.com.tw/news/20260125700013-431001","https://www.aisixiang.com/data/16112.html",
+         "https://www.catas.cn/contents/8/216567.html","https://www.chinatimes.com/cn/newspapers/20190728000195-260508",
+         "https://ngdc.cncb.ac.cn/tcod/pineapple?lang=zh","https://m.thepaper.cn/baijiahao_15204824","https://m.thepaper.cn/newsDetail_forward_23648621",
+         "https://m.thepaper.cn/newsDetail_forward_26097130","https://www.thepaper.cn/newsDetail_forward_18547576","https://www.thepaper.cn/newsDetail_forward_3596538",
+         "https://www.foodnext.net/issue/paper/3616165260","https://www.jiemian.com/article/8008490.html","https://www.12371.cn/2021/02/06/VIDE1612578001502681.shtml",
+         "https://search.napstic.cn/literature/periodical/010gjny202402001","https://www.thepaper.cn/newsDetail_forward_9656362",
+         "https://www.chinanews.com.cn/cul/2014/03-03/5904188.shtml"]
+ }
+}
