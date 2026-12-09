@@ -27,18 +27,18 @@
 - [清](docs/eras/08-qing.md)（1644—1912年）：17 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：3 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：7 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：9 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：12 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：29 条
+- [主食](docs/categories/staples.md)：30 条
 - [肉食与水产](docs/categories/meat.md)：17 条
 - [蔬菜](docs/categories/vegetables.md)：21 条
 - [水果与坚果](docs/categories/fruits.md)：11 条
 - [调味](docs/categories/seasonings.md)：18 条
 - [饮品](docs/categories/drinks.md)：14 条
 - [器具与习惯](docs/categories/customs.md)：26 条
-- [名菜与小吃](docs/categories/dishes.md)：11 条
+- [名菜与小吃](docs/categories/dishes.md)：13 条
 
 **畜牧与养殖**
 
@@ -52,7 +52,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 147 条按年代排列
+- [总时间线](docs/timeline.md)：全部 150 条按年代排列
 - [外来食物一览](docs/imports.md)：47 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -73,6 +73,7 @@ scripts/expand3.py  第三轮扩充脚本（备查）
 scripts/expand4.py  第四轮扩充脚本（备查）
 scripts/expand5.py  第五轮：各地各民族饮食（备查）
 scripts/expand6.py  第六轮：东北与朝鲜族饮食（备查）
+scripts/expand7.py   第七次扩充：地方与少数民族饮食（备查）
 scripts/review1.py  复查第一轮：核对史前条目、加出处（备查）
 scripts/review2.py  复查第二轮：青稞、葵和汉唐条目（备查）
 scripts/review3.py  复查第三轮：宋到清的条目（备查）
