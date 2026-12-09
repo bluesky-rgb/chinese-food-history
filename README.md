@@ -86,6 +86,7 @@ scripts/review10.py 复查第十轮：油条、金华火腿、菠萝、公共食
 scripts/review11.py 复查第十一轮：宋代饮食变革、草原奶茶、豆浆（备查）
 scripts/review12.py 复查第十二轮：畜牧与养殖的发展节点（备查）
 scripts/review13.py 复查第十三轮：人工孵化、北京填鸭、西方蜜蜂（备查）
+scripts/review14.py 复查第十四轮：鸬鹚、猪种西传、家鱼繁殖、桑基鱼塘（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
