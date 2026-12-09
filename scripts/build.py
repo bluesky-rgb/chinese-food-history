@@ -46,7 +46,7 @@ def entry(f, show_era=True, show_cat=True):
     if f.get("note"):
         out += f"\n> 注：{f['note']}\n"
     if f.get("src"):
-        out += "\n出处：" + "；".join(f"[{x['title']}]({x['url']})" for x in f["src"]) + "\n"
+        out += "\n出处：" + "；".join(f"[{x['title']}]({x['url']})" if x.get("url") else x["title"] for x in f["src"]) + "\n"
     return out + "\n"
 
 

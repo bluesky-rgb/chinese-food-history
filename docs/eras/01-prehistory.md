@@ -98,7 +98,7 @@
 
 家鹅由鸿雁驯化而来。浙江余姚田螺山遗址出土了本地孵化、圈养的雁骨，距今约7000年，鹅可能是世界上最早驯化的家禽。先秦称鹅为“舒雁”。
 
-出处：[Eda et al. 2022，PNAS：田螺山遗址7000年前已驯化鹅](https://pmc.ncbi.nlm.nih.gov/articles/PMC8944903)
+出处：[Eda et al. 2022，PNAS：田螺山遗址7000年前已驯化鹅](https://pmc.ncbi.nlm.nih.gov/articles/PMC8944903)；《尔雅·释鸟》
 
 ### 黄牛、绵羊、山羊
 
