@@ -95,5 +95,6 @@
 - [贵阳日报：中国动物资源标本库（南庄头家犬、喇家绵羊、山台寺黄牛）](https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf)
 - [Lu et al. 2016，Scientific Reports：最早的茶叶实物](https://pmc.ncbi.nlm.nih.gov/articles/PMC4704058)
 - [澎湃：古代中国人每天吃两顿，为何后来变三顿了？](https://www.thepaper.cn/newsDetail_forward_9656362)
+- [曹雨：中国人是从什么时候开始吃辣的？（澎湃）](https://www.thepaper.cn/newsDetail_forward_3596538)
 
 其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。
