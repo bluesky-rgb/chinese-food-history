@@ -85,5 +85,10 @@
 - [新华网：蒙自过桥米线](https://www.news.cn/politics/20250114/68ba58e5a2f748fe85593a5abdf35623/c.html)
 - [广州市政府：一盅两件与二厘馆](https://www.gz.gov.cn/zlgz/whgz/content/post_8576851.html)
 - [人民日报海外版：港式奶茶与兰芳园](https://paper.people.com.cn/hwbwap/html/2023-11/25/content_26028787.htm)
+- [中新网“东西问”：从“菹”到东北酸菜（金代辽阳冬菹）](https://global.hk01.com/世界专题/60394864/美国白宫掀酸菜减肥热-揭秘东北酸菜千年酵香养生密码)
+- [凤凰网：《黑龙江述略》《奉天通志》中的酸菜](https://news.ifeng.com/a/20141009/42154825_0.shtml)
+- [腾讯新闻：延吉冷面与朝鲜族移民](https://news.qq.com/rain/a/20260424A05BFB00)
+- [36氪：秋林洋行1900年、灌肠庄1909年](https://www.36kr.com/p/2619545418391426)
+- [澎湃新闻：哈尔滨为什么是“中国西餐之都”](https://m.thepaper.cn/newsDetail_forward_31929499)
 
 其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。
