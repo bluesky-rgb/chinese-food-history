@@ -24,9 +24,11 @@
 
 ### 西洋苹果
 
-*19世纪后期 · 外来，来自欧美 · 地点：山东烟台*
+*1871年 · 外来，来自欧美 · 地点：山东烟台*
 
-古代中国有本土的林檎、柰（绵苹果）。今天常见的大苹果是19世纪后期由传教士等引种到山东烟台一带的。
+古代中国有本土的林檎、柰（绵苹果），果小、口感绵软。今天常见的脆甜大苹果是1871年美国传教士倪维思（John Nevius）引种到山东烟台的，烟台此后成为中国最大的苹果产区之一。
+
+出处：[中国日报：烟台苹果1871年由美国传教士引入](https://covid-19.chinadaily.com.cn/m/shandong/yantai/2015-03/09/content_19791007.htm)；[China Christian Daily：《烟台苹果》一书](https://www.chinachristiandaily.com/news/culture/2021-09-30/new-book-famous-yantai-apple-introduced-by-western-missionaries--10638)
 
 ### 猕猴桃
 

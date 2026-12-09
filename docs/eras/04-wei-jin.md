@@ -64,6 +64,8 @@
 
 > 注：中国也有本土野生核桃，说法不一
 
+出处：[樊志民：历史时期引种作物的本土化研究（汉唐间引入的园艺作物）](https://ch.nwafu.edu.cn/gnxw/zjltgnx/335140.htm)；[人民论坛：古代中国的三次作物引种高潮](https://paper.people.com.cn/rmlt/html/2024-05/01/content_26070979.htm)
+
 ## 调味
 
 ### 醋
