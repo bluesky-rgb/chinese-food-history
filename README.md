@@ -17,28 +17,28 @@
 
 **按时期**
 
-- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：13 条
+- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：26 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：14 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：15 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：10 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：10 条
-- [宋](docs/eras/06-song.md)（960—1279年）：18 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：11 条
+- [宋](docs/eras/06-song.md)（960—1279年）：19 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：15 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：13 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：15 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：3 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：6 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：7 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：9 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：27 条
+- [主食](docs/categories/staples.md)：29 条
 - [肉食与水产](docs/categories/meat.md)：17 条
 - [蔬菜](docs/categories/vegetables.md)：20 条
 - [水果与坚果](docs/categories/fruits.md)：11 条
 - [调味](docs/categories/seasonings.md)：18 条
-- [饮品](docs/categories/drinks.md)：11 条
-- [器具与习惯](docs/categories/customs.md)：25 条
-- [名菜与小吃](docs/categories/dishes.md)：8 条
+- [饮品](docs/categories/drinks.md)：14 条
+- [器具与习惯](docs/categories/customs.md)：26 条
+- [名菜与小吃](docs/categories/dishes.md)：9 条
 
 **畜牧与养殖**
 
@@ -52,8 +52,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 137 条按年代排列
-- [外来食物一览](docs/imports.md)：42 条
+- [总时间线](docs/timeline.md)：全部 144 条按年代排列
+- [外来食物一览](docs/imports.md)：45 条
 - [地方菜系](docs/cuisines.md)：8 个
 - [常见误区](docs/myths.md)
 - [文献与来源](docs/sources.md)
@@ -69,6 +69,7 @@ data/meta.json      时期、类别、传入路线、地方菜系、误区、书
 scripts/places.py   给条目补坐标的一次性脚本（备查）
 scripts/expand3.py  第三轮扩充脚本（备查）
 scripts/expand4.py  第四轮扩充脚本（备查）
+scripts/expand5.py  第五轮：各地各民族饮食（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版

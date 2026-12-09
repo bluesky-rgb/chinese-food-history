@@ -76,5 +76,14 @@
 - [刘瑞玉等：我国对虾养殖的现状与问题](https://core.ac.uk/download/71567278.pdf)
 - [新京报：猕猴桃的百年之旅](https://www.bjnews.com.cn/detail/1788995908019885.html)
 - [澎湃新闻：丝绸之路带来的食物（胡萝卜等）](https://www.thepaper.cn/newsDetail_forward_1862656)
+- [Antiquity：西藏阿里约3500年前的青稞](https://discovery.ucl.ac.uk/id/eprint/10206464)
+- [马普所：西藏中部约3000年前以大麦为主粮](https://shh.mpg.de/1914795/barley-based-agriculture-in-central-tibet)
+- [新华网：茶叶入藏与故如甲木遗址](https://www.xinhuanet.com/2021-06/08/c_1127543758.htm)
+- [新华网：馕与吐鲁番出土唐代胡饼](https://www.news.cn/travel/20260909/b4c7c90813f34393aee4bbcc51caecb7/c.html)
+- [中新网：吐鲁番出土唐代宝相花纹月饼](https://www.chinanews.com.cn/dxw/2025/10-05/10494228.shtml)
+- [新民周刊：万里茶道与草原饮茶](https://img1.xinmin.cn/xmzk/2023-01-02/650102.pdf)
+- [新华网：蒙自过桥米线](https://www.news.cn/politics/20250114/68ba58e5a2f748fe85593a5abdf35623/c.html)
+- [广州市政府：一盅两件与二厘馆](https://www.gz.gov.cn/zlgz/whgz/content/post_8576851.html)
+- [人民日报海外版：港式奶茶与兰芳园](https://paper.people.com.cn/hwbwap/html/2023-11/25/content_26028787.htm)
 
 其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。
