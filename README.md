@@ -22,8 +22,8 @@
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：15 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：10 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：11 条
-- [宋](docs/eras/06-song.md)（960—1279年）：20 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：15 条
+- [宋](docs/eras/06-song.md)（960—1279年）：19 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：16 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：17 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：3 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：7 条
@@ -83,6 +83,7 @@ scripts/review7.py  复查第七轮：剩余条目补出处（备查）
 scripts/review8.py  复查第八轮：外来作物（备查）
 scripts/review9.py  复查第九轮：剩余条目（备查）
 scripts/review10.py 复查第十轮：油条、金华火腿、菠萝、公共食堂等（备查）
+scripts/review11.py 复查第十一轮：宋代饮食变革、草原奶茶、豆浆（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）
 index.html          网页版
