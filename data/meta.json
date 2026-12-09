@@ -162,7 +162,7 @@
   },
   {
    "claim": "古人一直一日三餐",
-   "fact": "汉代普通人一般一日两餐，宋代以后三餐才普遍。"
+   "fact": "秦汉以前普通人一般一日两餐。唐宋起城市里三餐逐渐流行，但直到明清，北方和许多农民仍是一日两餐，三餐全面普及是很晚近的事。"
   },
   {
    "claim": "牛、羊、鸡都是中国本土驯化的",
@@ -535,6 +535,14 @@
   {
    "title": "贵阳日报：中国动物资源标本库（南庄头家犬、喇家绵羊、山台寺黄牛）",
    "url": "https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf"
+  },
+  {
+   "title": "Lu et al. 2016，Scientific Reports：最早的茶叶实物",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4704058"
+  },
+  {
+   "title": "澎湃：古代中国人每天吃两顿，为何后来变三顿了？",
+   "url": "https://www.thepaper.cn/newsDetail_forward_9656362"
   }
  ],
  "routes": {
