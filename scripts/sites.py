@@ -8,7 +8,7 @@ def S(t, u=None): return {"title": t, "url": u} if u else {"title": t}
 M["sites"] = sorted([
  {"name": "仙人洞", "year": -18000, "place": "江西万年", "lng": 117.1, "lat": 28.7, "age": "约2万年前",
   "finds": "世界最早的陶器之一", "text": "洞穴里出土的陶片测年约2万至1.9万年前。有了陶器，食物才能放在火上煮。",
-  "src": [S("Wu et al. 2012，Science", "https://ui.adsabs.harvard.edu/abs/2012Sci...336.1696W/abstract")]},
+  "src": [S("Wu et al. 2012，Science", "https://doi.org/10.1126/science.1218643")]},
  {"name": "南庄头", "year": -8000, "place": "河北徐水", "lng": 115.66, "lat": 39.0, "age": "约1万年前",
   "finds": "中国最早的家犬", "text": "出土的家犬骨骼距今约1万年，是目前中国最早的家犬遗存。",
   "src": [S("贵阳日报：中国动物资源标本库", "https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf")]},

@@ -161,7 +161,7 @@ toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
 toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
-toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n\n{end}"
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n- [复查记录](docs/audit.md)：已修正的问题与遗留事项\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")

@@ -619,6 +619,25 @@
     ]
    },
    {
+    "year": -100,
+    "when": "汉代已有记载",
+    "title": "马奶酒",
+    "text": "草原牧民用鲜马奶发酵酿成酒精度很低、醇香微酸的马奶酒（蒙古语“其格”，也叫酸马奶），《史记·匈奴列传》已写到匈奴人以马奶为美食。元代宫廷宴会用马奶酒犒赏功臣，《饮膳正要》视为滋补品；至今仍是蒙古族、哈萨克族夏季待客和祭祀的饮品。",
+    "place": "内蒙古锡林郭勒",
+    "lng": 116.05,
+    "lat": 43.93,
+    "src": [
+     {
+      "title": "新浪：马奶酒到底是酒还是奶",
+      "url": "https://sports.sina.cn/others/mashu/horsefashion/2020-01-16/detail-iihnzahk4490360.d.html?vt=4"
+     },
+     {
+      "title": "澎湃：哈萨克族奶制品——马奶酒",
+      "url": "https://m.thepaper.cn/baijiahao_22986863"
+     }
+    ]
+   },
+   {
     "year": 650,
     "when": "唐初",
     "title": "监牧养马",
@@ -671,6 +690,29 @@
     "src": [
      {
       "title": "喻仁、喻杰《元亨疗马集》"
+     }
+    ]
+   },
+   {
+    "year": 2010,
+    "when": "2000年代起",
+    "title": "从役马到马产业",
+    "text": "农业机械化后，马不再是主要畜力，牧区转向养马产奶、马术旅游和良种繁育。2003年新疆昭苏获“中国天马之乡”称号，2010年锡林郭勒盟获“中国马都”称号；2020年国内发出第一张酸马奶生产许可证，传统马奶开始走向工厂化生产。",
+    "place": "新疆昭苏",
+    "lng": 81.13,
+    "lat": 43.16,
+    "src": [
+     {
+      "title": "天山网（环球网）：昭苏马产业",
+      "url": "https://china.huanqiu.com/article/9CaKrnK33xu"
+     },
+     {
+      "title": "人民日报民生周刊：锡林浩特奶食与“中国马都”",
+      "url": "https://paper.people.com.cn/mszk/html/2024-06/10/content_26064708.htm"
+     },
+     {
+      "title": "中国日报网：国内首张酸马奶生产许可证",
+      "url": "https://cn.chinadaily.com.cn/a/202004/20/WS5e9d3284a310c00b73c78444.html"
      }
     ]
    }
@@ -963,6 +1005,10 @@
      {
       "title": "现代食品科技：小龙虾20世纪30年代进入我国",
       "url": "https://xdspkj.ijournals.cn/xdspkj/article/pdf/20200341"
+     },
+     {
+      "title": "凤凰网：从日本到中国——小龙虾约1928—1929年经日本传到南京附近",
+      "url": "https://finance.ifeng.com/a/20170824/15602933_0.shtml"
      }
     ]
    },
@@ -1046,6 +1092,10 @@
      {
       "title": "现代食品科技：2018年稻虾综合种养占小龙虾养殖面积75.1%",
       "url": "https://xdspkj.ijournals.cn/xdspkj/article/pdf/20200341"
+     },
+     {
+      "title": "半月谈（新浪）：2018年稻田养虾1261万亩，占小龙虾养殖面积75%，也带来“虾田种稻”问题",
+      "url": "https://news.sina.com.cn/c/2020-08-06/doc-iivhuipn7075742.shtml"
      }
     ]
    },

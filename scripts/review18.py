@@ -8,6 +8,8 @@ REPL = {
    ("中新社东西问：姜中武谈1871年倪维思在烟台毓璜顶建果园", "https://www.chinanews.com.cn/gn/2022/12-28/9923203.shtml"),
  "https://www.toutiao.com/zixun/7548640481803290687/":
    ("央视新闻（澎湃）：海昏侯墓蒸馏器复制品蒸馏实验成功（2024年12月）", "https://www.thepaper.cn/newsDetail_forward_29630948"),
+ "https://ui.adsabs.harvard.edu/abs/2012Sci...336.1696W/abstract":
+   (None, "https://doi.org/10.1126/science.1218643"),
  "https://en.wikipedia.com/wiki/General_Tso%27s_Chicken": (None, "https://en.wikipedia.org/wiki/General_Tso%27s_chicken"),
  "https://en.wikipedia.com/wiki/Jinhua_ham": (None, "https://en.wikipedia.org/wiki/Jinhua_ham"),
  "https://en.wikipedia-on-ipfs.org/wiki/Wenchang_chicken": (None, "https://en.wikipedia.org/wiki/Wenchang_chicken"),
@@ -45,7 +47,14 @@ for f in F:
 F.sort(key=lambda f: f["year"])
 (D / "foods.json").write_text("[\n" + ",\n".join(json.dumps(f, ensure_ascii=False) for f in F) + "\n]\n", encoding="utf-8")
 H = json.loads((D / "husbandry.json").read_text(encoding="utf-8"))
+EXTRA_H = {
+ "小龙虾来到中国": {"title": "凤凰网：从日本到中国——小龙虾约1928—1929年经日本传到南京附近", "url": "https://finance.ifeng.com/a/20170824/15602933_0.shtml"},
+ "稻虾共作": {"title": "半月谈（新浪）：2018年稻田养虾1261万亩，占小龙虾养殖面积75%，也带来“虾田种稻”问题", "url": "https://news.sina.com.cn/c/2020-08-06/doc-iivhuipn7075742.shtml"},
+}
 for a in H:
-    for m in a["milestones"]: n += fix_src(m.get("src"))
+    for m in a["milestones"]:
+        n += fix_src(m.get("src"))
+        e = EXTRA_H.get(m["title"])
+        if e and e["url"] not in {x.get("url") for x in m["src"]}: m["src"].append(e)
 (D / "husbandry.json").write_text(json.dumps(H, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print("links fixed", n)

@@ -6,7 +6,7 @@
 
 | 遗址 | 地点 | 年代 | 出土 | 出处 |
 |---|---|---|---|---|
-| 仙人洞 | 江西万年 | 约2万年前 | 世界最早的陶器之一 | [Wu et al. 2012，Science](https://ui.adsabs.harvard.edu/abs/2012Sci...336.1696W/abstract) |
+| 仙人洞 | 江西万年 | 约2万年前 | 世界最早的陶器之一 | [Wu et al. 2012，Science](https://doi.org/10.1126/science.1218643) |
 | 南庄头 | 河北徐水 | 约1万年前 | 中国最早的家犬 | [贵阳日报：中国动物资源标本库](https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf) |
 | 上山 | 浙江浦江 | 约1万年前 | 早期栽培稻、稻米酿酒 | [央视新闻联播：上山遗址确认已人工栽培水稻](https://china.huanqiu.com/article/4ND2PPKtmkt)；[光明网：上山遗址1万年前已能酿酒](https://m.gmw.cn/toutiao/2024-12/12/content_1303920817.htm) |
 | 磁山 | 河北武安 | 约1万—8700年前 | 装满黍的储粮窖穴 | [吕厚远等 2009，PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC2678631) |

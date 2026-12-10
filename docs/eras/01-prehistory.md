@@ -126,7 +126,7 @@
 
 > 注：Science 2012年测年
 
-出处：[Wu et al. 2012，Science：仙人洞早期陶片距今2万至1.9万年](https://ui.adsabs.harvard.edu/abs/2012Sci...336.1696W/abstract)
+出处：[Wu et al. 2012，Science：仙人洞早期陶片距今2万至1.9万年](https://doi.org/10.1126/science.1218643)
 
 ### 甑与蒸
 
