@@ -50,9 +50,9 @@
 
 *南北朝已有 · 外来，来自印度、东南亚 · 地点：南方*
 
-《齐民要术》里已有种茄子的方法，南北朝时已在中国栽培。
+茄子原产印度一带，也有研究认为它在印度和中国南方至东南亚各驯化过一次。大约4至5世纪已在中国栽培，北魏《齐民要术》记有种茄子和留种的方法。中科院植物所等利用历代古籍做过一项研究：南北朝时的茄子只有弹丸大小、圆形，味道还不好；唐代以后渐渐变得好吃，宋代果实大如盏、有圆有长，明清时形状更多样，清代记载的大茄子一个重达三斤多。古人又叫它“落苏”“昆仑瓜”，广州叫“矮瓜”。
 
-出处：贾思勰《齐民要术》卷二
+出处：贾思勰《齐民要术》卷二；[Wang, Gao, Knapp 2008，Annals of Botany：古代中国文献揭示茄子驯化过程](https://pmc.ncbi.nlm.nih.gov/articles/PMC2712397)；[Phylogeographic relationships among Asian eggplants（至少两次驯化）](https://agris.fao.org/search/es/records/65dfc3340f3e94b9e5dc0148)；[台湾农业部台中区农改场：茄子原产印度，约4至5世纪传入中国](https://fae.moa.gov.tw/redirect_files.php?id=40392)；[澎湃新闻：丝绸之路带来的食物（茄子又名落苏、昆仑瓜）](https://www.thepaper.cn/newsDetail_forward_1862656)
 
 ## 水果与坚果
 
