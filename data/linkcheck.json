@@ -6,9 +6,7 @@
    "https://www.toutiao.com/zixun/7548640481803290687/",
    "https://ui.adsabs.harvard.edu/abs/2012Sci...336.1696W/abstract"
   ],
-  "retry": [
-   "https://www.huxiu.com/article/422829.html"
-  ],
+  "retry": [],
   "ok": [
    "https://news.ifeng.com/a/20141009/42154825_0.shtml",
    "https://gzstv.com/a/4dac55f39adf4c399e488a0dd443782b",
@@ -147,7 +145,8 @@
   ],
   "blocked": [
    "https://dialogue.earth/zh/?p=39988",
-   "https://www.journals.uchicago.edu/doi/10.1086/452319"
+   "https://www.journals.uchicago.edu/doi/10.1086/452319",
+   "https://www.huxiu.com/article/422829.html"
   ],
   "indexed": [
    "https://china.huanqiu.com/article/9CaKrnK33xu",
@@ -278,7 +277,10 @@
    "https://www.xinhuanet.com/2021-02/14/c_1127100316.htm",
    "https://www.xinhuanet.com/photo/20250627/50578083fd6d4c60a12d0028eacd67bd/c.html?page=2",
    "https://xinhuanet.com/food/20210702/C96FE39070200001DA4E9F90127014CF/c.html",
-   "https://zh.wikipedia.org/wiki/%E6%8A%93%E9%A5%AD"
+   "https://zh.wikipedia.org/wiki/%E6%8A%93%E9%A5%AD",
+   "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900964.html",
+   "https://www.stats.gov.cn/sj/zxfb/202401/t20240117_1946624.html",
+   "https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html"
   ]
  }
 }
