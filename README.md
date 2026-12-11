@@ -115,6 +115,7 @@ scripts/review20.py  第二十轮：饺子补写名称演变与过年习俗（�
 scripts/review21.py  第二十一轮：扩写芝麻、菠菜、花生、番茄、酱油（备查）
 scripts/review22.py  第二十二轮：扩写大蒜、南瓜、茄子、胡椒、豆腐（备查）
 scripts/review23.py  第二十三轮：扩写核桃、石榴、黄瓜、莴苣、香菜、豌豆与蚕豆（备查）
+scripts/review24.py  第二十四轮：扩写葱与薤、韭、脯与腊、茱萸、豉、酪与酥（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
