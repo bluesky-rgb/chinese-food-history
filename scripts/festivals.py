@@ -7,7 +7,7 @@ M = R / "data" / "meta.json"
 meta = json.loads(M.read_text(encoding="utf-8"))
 names = {f["name"] for f in json.loads((R / "data" / "foods.json").read_text(encoding="utf-8"))}
 fests = [
- {"name": "过年", "date": "腊月至正月初", "foods": ["年糕", "屠苏酒", "杀猪菜"]},
+ {"name": "过年", "date": "腊月至正月初", "foods": ["饺子", "年糕", "屠苏酒", "杀猪菜"]},
  {"name": "立春", "date": "公历2月4日前后", "foods": ["春盘与春饼"]},
  {"name": "元宵", "date": "正月十五", "foods": ["汤圆（浮元子）"]},
  {"name": "二月二", "date": "二月初二", "foods": ["二月二挑菜与“吃龙”"]},

@@ -111,6 +111,7 @@ scripts/review16.py 复查第十六轮：最后5条补出处（备查）
 scripts/review17.py 第十七轮：畜牧专题补节点（备查）
 scripts/review18.py 第十八轮：全站复查，修失效链接与时期（备查）
 scripts/review19.py  第十九轮：畜牧专题新增“驴”（备查）
+scripts/review20.py  第二十轮：饺子补写名称演变与过年习俗（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
