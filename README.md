@@ -58,6 +58,7 @@
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
+- [节令食俗](docs/festivals.md)：11 个节日
 - [常见误区](docs/myths.md)
 - [文献与来源](docs/sources.md)
 - [复查记录](docs/audit.md)：已修正的问题与遗留事项
@@ -111,6 +112,7 @@ scripts/review17.py 第十七轮：畜牧专题补节点（备查）
 scripts/review18.py 第十八轮：全站复查，修失效链接与时期（备查）
 scripts/review19.py  第十九轮：畜牧专题新增“驴”（备查）
 scripts/sites.py       考古遗址图层数据（备查）
+scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
 scripts/build.py    从 JSON 生成 docs/ 下的文档和本页目录
 docs/               生成的 Markdown（不要手改）

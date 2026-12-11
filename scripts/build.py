@@ -133,6 +133,17 @@ body += "\n## 核对过的现代资料\n\n"
 body += "".join(f"- [{s['title']}]({s['url']})\n" for s in meta["sources"])
 body += "\n其余条目依据通行史料和教科书说法整理，没有逐条查对原始文献。引用前请自行核实；发现错误欢迎提 Issue 或 PR。\n"
 write(DOCS / "sources.md", body)
+fest = meta.get("festivals", [])
+byname = {f["name"]: f for f in foods}
+body = "# 节令食俗\n\n按一年的岁时顺序，列出条目库里与传统节日有关的食物。只收正文写明与该节日相关的条目。\n\n"
+for fe in fest:
+    body += f"## {fe['name']}（{fe['date']}）\n\n"
+    for n in fe["foods"]:
+        f = byname[n]
+        body += f"- **{f['name']}**（{f['when']}）：{f['text']}\n"
+    body += "\n"
+write(DOCS / "festivals.md", body)
+
 
 
 # 当代数据
@@ -161,7 +172,7 @@ toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
 toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
-toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n- [复查记录](docs/audit.md)：已修正的问题与遗留事项\n\n{end}"
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [节令食俗](docs/festivals.md)：{len(meta.get('festivals', []))} 个节日\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n- [复查记录](docs/audit.md)：已修正的问题与遗留事项\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")
