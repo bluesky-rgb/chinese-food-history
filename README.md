@@ -19,10 +19,10 @@
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：26 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：17 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：16 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：12 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：12 条
-- [宋](docs/eras/06-song.md)（960—1279年）：24 条
+- [宋](docs/eras/06-song.md)（960—1279年）：25 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：21 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：26 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：4 条
@@ -114,6 +114,7 @@ scripts/review19.py  第十九轮：畜牧专题新增“驴”（备查）
 scripts/review20.py  第二十轮：饺子补写名称演变与过年习俗（备查）
 scripts/review21.py  第二十一轮：扩写芝麻、菠菜、花生、番茄、酱油（备查）
 scripts/review22.py  第二十二轮：扩写大蒜、南瓜、茄子、胡椒、豆腐（备查）
+scripts/review23.py  第二十三轮：扩写核桃、石榴、黄瓜、莴苣、香菜、豌豆与蚕豆（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
