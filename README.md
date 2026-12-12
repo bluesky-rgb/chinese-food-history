@@ -125,6 +125,7 @@ scripts/review30.py  第三十轮：扩写家猪、羊肉为尊、占城稻、�
 scripts/review31.py  第三十一轮：扩写点茶与斗茶、夜市与饭馆、陶器、酒、脍、统购统销（备查）
 scripts/review32.py  第三十二轮：扩写盐与梅、羹、豆酱、石磨与面粉、饼、大豆（备查）
 scripts/review33.py  第三十三轮：扩写醢、蔓菁与萝卜、荞麦、葵、《齐民要术》、东坡肉（备查）
+scripts/review34.py  第三十四轮：扩写喇家面条、稻、满汉席、宫保鸡丁、六畜与太牢（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
