@@ -112,11 +112,11 @@
 
 *约9000年前 · 本土 · 地点：河南舞阳贾湖*
 
-贾湖遗址的陶器残留显示，当时已用稻米、蜂蜜和果实酿造发酵饮料。商代饮酒之风很盛，酒器种类繁多。
+2004年，宾夕法尼亚大学麦戈文与中国科学技术大学张居中等在《美国国家科学院院刊》发表研究：从河南舞阳贾湖遗址16件陶器内壁提取残留物，检测出稻米、蜂蜡（来自蜂蜜）和山楂或野葡萄的成分，说明早在公元前7000年前后，贾湖人已在酿造米、蜜、果混合的发酵饮料，这是世界上最早的酒类化学证据之一，比伊朗约7400年前的葡萄酒还早。2024年，中国科学院张健平、浙江考古所蒋乐平和斯坦福大学刘莉团队又在浙江浦江上山遗址的陶片中找到了约一万年前用稻米和霉菌酿酒的证据，把东亚酿酒史再往前推。传世文献则有《世本》“仪狄始作酒醪”的说法。商代饮酒之风极盛，酒器种类繁多。
 
 > 注：2024年PNAS又报道上山遗址约1万年前的陶器里有红曲霉和酵母，可能已用稻米酿酒，比贾湖更早。
 
-出处：[McGovern等 2004，PNAS：贾湖陶器残留为稻米、蜂蜜和水果混酿的发酵饮料](https://pmc.ncbi.nlm.nih.gov/articles/PMC539767/)；[光明网：上山遗址1万年前已能酿酒](https://m.gmw.cn/toutiao/2024-12/12/content_1303920817.htm)
+出处：[McGovern等 2004，PNAS：贾湖陶器残留为稻米、蜂蜜和水果混酿的发酵饮料](https://pmc.ncbi.nlm.nih.gov/articles/PMC539767/)；[光明网：上山遗址1万年前已能酿酒](https://m.gmw.cn/toutiao/2024-12/12/content_1303920817.htm)；[Science News：贾湖陶器显示最古老的酒（比伊朗葡萄酒更早）](https://www.sciencenews.org/article/chinas-fermented-past-pottery-yields-signs-oldest-known-wine)；[光明网：上山遗址陶器残片揭示万年前稻米酿酒技术（2024年PNAS）](https://m.gmw.cn/toutiao/2024-12/13/content_37737054.htm)
 
 ## 器具与习惯
 
@@ -124,11 +124,11 @@
 
 *约2万年前 · 本土 · 地点：江西万年仙人洞*
 
-江西万年仙人洞出土的陶片测年约2万年，是世界上最早的陶器之一。有了陶器，才能把食物放在火上煮。
+2012年，北京大学吴小红团队与美国、德国学者在《科学》发表研究：江西万年仙人洞遗址出土的陶片，放射性碳测年为距今约2万至1.9万年，处在末次冰期，比此前认为最早的湖南陶器还早至少2000年，是目前已知世界上最古老的陶器。过去学界认为，陶器是约1万年前人类从狩猎采集转向农业时才发明的；东亚这些早于1.5万年的陶器推翻了这一看法，说明人类在冰期还在采集狩猎时就已开始制陶。陶器可以用来采集、储存食物，更重要的是能把食物放在火上煮，让坚硬的谷物、贝类和骨头里的营养更容易被吸收。
 
 > 注：Science 2012年测年
 
-出处：[Wu et al. 2012，Science：仙人洞早期陶片距今2万至1.9万年](https://doi.org/10.1126/science.1218643)
+出处：[Wu et al. 2012，Science：仙人洞早期陶片距今2万至1.9万年](https://doi.org/10.1126/science.1218643)；[Archaeology：2012年十大发现——仙人洞最早的陶器](https://archaeology.org/issues/january-february-2013/collection/top-10-2012-neolithic-china-pottery/)；[Arab News（美联社）：仙人洞陶片距今2万年，推翻陶器与农业同时出现的旧说](https://www.arabnews.com/lifestyle/20000-year-old-pottery-found-416467)；[China Digital Times：比湖南陶片早至少2000年](https://chinadigitaltimes.net/2012/06/worlds-oldest-pottery-confirmed-jiangxi/)；[Artdaily（美联社）：北大吴小红团队测年](https://artdaily.com/news/56218/images/close.gif)
 
 ### 甑与蒸
 

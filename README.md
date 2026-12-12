@@ -122,6 +122,7 @@ scripts/review27.py  第二十七轮：扩写葡萄、螃蟹、汤圆、馄饨�
 scripts/review28.py  第二十八轮：扩写柑橘、胡床、茶、蔗糖、荔枝、五果（备查）
 scripts/review29.py  第二十九轮：扩写辣椒、葡萄酒、拨霞供、散茶冲泡、鼎与列鼎、大麦（备查）
 scripts/review30.py  第三十轮：扩写家猪、羊肉为尊、占城稻、菘、铁锅与炒、席地而坐与分餐（备查）
+scripts/review31.py  第三十一轮：扩写点茶与斗茶、夜市与饭馆、陶器、酒、脍、统购统销（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
