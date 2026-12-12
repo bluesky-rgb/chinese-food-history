@@ -95,9 +95,11 @@
 
 *先秦 · 本土 · 地点：长江下游水乡*
 
-由野鸭驯化，先秦称“舒凫”。南方水乡养鸭历史悠久，后来发展出板鸭、烤鸭等。
+《尔雅》把家鸭叫“舒凫”，即行动舒缓的野鸭。家鸭一般认为由绿头鸭或斑嘴鸭驯化，但2021年一项分析118个基因组的研究发现，家鸭与绿头鸭、斑嘴鸭的分化时间在3.8万到5.4万年前，远早于驯化时间，推测家鸭可能来自一个尚未发现的野鸭群体，起源至今仍有争议。中国有34个地方鸭品种，约七成分布在长江、珠江中下游和沿海一带，北京鸭、高邮鸭、绍兴鸭等都很有名。北京鸭19世纪70年代被带到英国，经百余年选育成为樱桃谷鸭。南方又有南京板鸭、广式烧鸭，北方有北京烤鸭。
 
-出处：《尔雅·释鸟》
+> 注：家鸭的野生祖先和驯化时间、地点目前仍无定论。
+
+出处：《尔雅·释鸟》；[Guo et al. 2021（PubMed）：基因组揭示家鸭可能起源于未知的“幽灵”野鸭群体](https://www.pubmed.gov/33269825/)；[Chinese Domestic Ducks Evolved from Mallard and Spot-Billed Duck（中国34个地方鸭品种）](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10093112/)；[A homogenous nature of native Chinese duck matrilineal pool（约七成品种分布于长江、珠江流域及沿海）](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2586638/)；[Whole-genome resequencing of ducks in eastern China（北京鸭出口英国成樱桃谷鸭）](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8165772/)
 
 ### 脯与腊
 
