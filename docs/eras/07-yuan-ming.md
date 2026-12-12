@@ -190,11 +190,11 @@
 
 ### 《饮膳正要》
 
-*1330年 · 本土 · 地点：元大都*
+*1330年（元天历三年）进呈 · 本土 · 地点：元大都*
 
-元代宫廷饮膳太医忽思慧著，收录大量宫廷菜和食疗方，可以看到羊肉和草原饮食的影响。
+忽思慧是元朝宫廷的饮膳太医，1330年把《饮膳正要》进呈元文宗；序言说这本书是从忽必烈时代就开始积累的成果。全书三卷，前两卷收录两百多种汤羹和菜点方子，夹着饮食养生的建议，第三卷记述两百多种食物和一百多种药用植物的性味功效。书中融合了汉地、蒙古和阿拉伯的饮食与医学知识，大量菜肴以羊肉、乳制品为主，也记有“水晶角儿”等面点，被一些研究者称为世界上最早的营养学专著之一。元代原刻本已经失传，今天的版本都源自明代1456年的刻本。
 
-出处：忽思慧《饮膳正要》
+出处：忽思慧《饮膳正要》；[Wikipedia：Yinshan zhengyao（1330年进呈，1456年明刻本）](https://en.wikipedia.org/wiki/Yinshan_zhengyao)；[Medievalists.net：14世纪的《饮膳正要》与“食物即药”](https://www.medievalists.net/2024/09/medieval-remedies-for-modern-ailments-can-a-14th-century-text-reshape-healthcare)；[Project MUSE：A Soup for the Qan 书评（三卷结构、羊肉与乳制品）](https://muse.jhu.edu/article/49659)；[关键评论网：《饮膳正要》记“水晶角儿”等](https://www.thenewslens.com/article/152632)
 
 ## 名菜与小吃
 
