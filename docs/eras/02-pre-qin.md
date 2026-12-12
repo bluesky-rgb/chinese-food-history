@@ -128,17 +128,21 @@
 
 *先秦 · 本土 · 地点：黄河流域*
 
-古人称为“五果”，都是本土原产。桃起源于中国，后来经丝绸之路传到西方。
+《黄帝内经》说“五谷为养，五果为助”，五果指桃、李、杏、枣、栗，都是中国原产的果树。桃的驯化地长期不明，2014年浙江省考古研究所郑云飞与多伦多大学Gary Crawford等在《PLOS ONE》发表研究，根据长江下游多处遗址出土的桃核，认为桃在约7500年前就开始在这里与野生祖先分化，后来经丝绸之路传到波斯和欧洲。2024年的一项研究则在河南淇河流域的新石器遗址中找到了先民栽培、利用枣的证据。果树驯化往往靠长期无意识的选择慢慢完成，在中国大约从新石器晚期就开始了。
 
-出处：《黄帝内经·素问·藏气法时论》（“五果为助”）及王冰注
+> 注：云南昆明还发现过260万年前、与现代栽培桃十分相似的桃核化石，说明桃可能在人类驯化以前就已长出可食的果肉。
+
+出处：《黄帝内经·素问·藏气法时论》（“五果为助”）及王冰注；[ScienceDaily：桃约7500年前在长江下游驯化（Zheng、Crawford等，PLOS ONE）](https://sciencedaily.com/releases/2014/09/140906093100.htm)；[Genome re-sequencing reveals the evolutionary history of peach fruit edibility（昆明桃核化石）](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6302090/)；[Li et al. 2024，Scientific Reports：淇河流域新石器时代枣的栽培](https://pmc.ncbi.nlm.nih.gov/articles/PMC10821880)；[Fuller et al.：亚洲果树驯化的无意识选择](https://pmc.ncbi.nlm.nih.gov/articles/PMC6954012)
 
 ### 柑橘
 
 *战国 · 本土 · 地点：楚地*
 
-屈原写过《橘颂》。中国南方是柑橘类的重要起源地，“南橘北枳”的说法也出自先秦。
+柑橘家族的起源一直有争论。2018年《自然》发表的一项研究分析了60种柑橘的基因组，认为柑橘属在距今800万到600万年前快速分化，起源于喜马拉雅山东南麓一带。2023年华中农业大学徐强团队在《自然·遗传学》发表研究，认为最早的柑橘属物种大约800万年前出现在今天的中国中南部。枳、金柑和柑橘属都原产中国，野生资源极为丰富。先秦时屈原写《橘颂》赞美橘树“受命不迁，生南国兮”；《晏子春秋》说“橘生淮南则为橘，生于淮北则为枳”。今天柑橘在140多个国家和地区种植，中国的面积和产量都居世界第一。
 
-出处：屈原《九章·橘颂》；《晏子春秋·内篇杂下》
+> 注：柑橘属的起源地有喜马拉雅山东南麓和中国中南部两种说法，目前仍有争论。
+
+出处：屈原《九章·橘颂》；《晏子春秋·内篇杂下》；[Wu et al. 2018，Nature：柑橘属的起源与演化（中新世晚期东南亚快速辐射）](https://www.doi.org/10.1038/nature25447)；[Science News：最早的柑橘可能来自中国南方（2023年《自然·遗传学》）](https://www.sciencenews.org/article/first-citrus-fruits-china-origin)；[南华早报：华中农大团队挑战2018年喜马拉雅起源说](https://www.scmp.com/news/china/science/article/3236950/did-citrus-fruit-originate-china-genetic-scientists-may-have-solved-bitter-debate)；[中国科学（徐强、黄跃、邓秀新）：基于全基因组信息的“柑”“橘”定义与演化](https://www.sciengine.com/doi/pdf/DD54F376B20C4F5A9C1D4CC22190E4AB)
 
 ## 调味
 

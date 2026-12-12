@@ -119,6 +119,7 @@ scripts/review24.py  第二十四轮：扩写葱与薤、韭、脯与腊、茱�
 scripts/review25.py  第二十五轮：扩写《茶经》、醋、粽子、西瓜、藏冰与冰鉴、花椒（备查）
 scripts/review26.py  第二十六轮：扩写竹笋、姜、鸭、《随园食单》、饴与蜜、芥（备查）
 scripts/review27.py  第二十七轮：扩写葡萄、螃蟹、汤圆、馄饨、包子与馒头、《饮膳正要》（备查）
+scripts/review28.py  第二十八轮：扩写柑橘、胡床、茶、蔗糖、荔枝、五果（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）

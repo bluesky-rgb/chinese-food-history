@@ -45,11 +45,11 @@
 
 *公元前59年 · 本土 · 地点：四川（武阳）*
 
-西汉王褒《僮约》写到“烹荼尽具”“武阳买荼”，说明当时四川已有买茶、煮茶的风气。
+西汉王褒《僮约》（公元前59年）写奴仆要“烹荼尽具”“武阳买荼”，这是关于茶的最早文字记载，说明当时四川已有买茶、煮茶的风气。2016年，中国科学院吕厚远团队在《科学报告》发表研究：在西安汉景帝刘启（前188—前141年）阳陵的陪葬坑中发现了茶叶遗存，这是世界上已知最早的茶叶实物，说明两千一百多年前西汉皇室已经饮茶；西藏阿里故如甲木墓地约公元200年的遗存中也检测到茶，说明茶早在汉代就经高原丝路传到西藏西部，比文成公主带茶入藏的传说早约450年。不过也有学者指出，汉代的茶可能是和其他配料一起煮成药汤，未必是后来意义上的“喝茶”。
 
 > 注：实物证据比文字更早：陕西汉阳陵（汉景帝陵，约2100年前）陪葬坑里出土了茶叶。
 
-出处：[Lu et al. 2016，Scientific Reports：汉阳陵与阿里故如甲木出土的最早茶叶](https://pmc.ncbi.nlm.nih.gov/articles/PMC4704058)；王褒《僮约》
+出处：[Lu et al. 2016，Scientific Reports：汉阳陵与阿里故如甲木出土的最早茶叶](https://pmc.ncbi.nlm.nih.gov/articles/PMC4704058)；王褒《僮约》；[Lu et al. 2016，Scientific Reports：最早的茶叶与青藏高原丝路](https://pmc.ncbi.nlm.nih.gov/articles/4704058)；[Phys.org：汉景帝陵出土世界最早茶叶（最早文字记载为公元前59年）](https://phys.org/news/2016-01-world-oldest-tea-chinese-emperor.pdf)；[NPR：学者对汉代“喝茶”形式的不同看法与文成公主传说](https://www.npr.org/sections/thesalt/2016/01/26/464437173/worlds-oldest-tea-discovered-in-an-ancient-chinese-emperors-tomb)
 
 ### 酥油茶
 
