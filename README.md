@@ -24,7 +24,7 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：14 条
 - [宋](docs/eras/06-song.md)（960—1279年）：27 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：25 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：34 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：36 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：5 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：10 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：29 条
@@ -32,7 +32,7 @@
 **按类别**
 
 - [主食](docs/categories/staples.md)：41 条
-- [肉食与水产](docs/categories/meat.md)：26 条
+- [肉食与水产](docs/categories/meat.md)：28 条
 - [蔬菜](docs/categories/vegetables.md)：26 条
 - [水果与坚果](docs/categories/fruits.md)：13 条
 - [调味](docs/categories/seasonings.md)：21 条
@@ -55,7 +55,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 218 条按年代排列
+- [总时间线](docs/timeline.md)：全部 220 条按年代排列
 - [外来食物一览](docs/imports.md)：48 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -141,6 +141,7 @@ scripts/expand24.py  第二十四次扩充：紫菜、粉丝、冰糖葫芦、�
 scripts/expand25.py  第二十五次扩充：醪糟、陕西凉皮、广式腊肠（备查）
 scripts/expand26.py  第二十六次扩充：烧卖、粉蒸肉、锅盔（备查）
 scripts/expand27.py  第二十七次扩充：凉茶、叉烧、狮子头（备查）
+scripts/expand28.py  第二十八次扩充：德州扒鸡、道口烧鸡（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
