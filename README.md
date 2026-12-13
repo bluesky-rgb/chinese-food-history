@@ -18,11 +18,11 @@
 **按时期**
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
-- [先秦](docs/eras/02-pre-qin.md)（夏商周）：30 条
+- [先秦](docs/eras/02-pre-qin.md)（夏商周）：31 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：18 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：13 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：14 条
-- [宋](docs/eras/06-song.md)（960—1279年）：28 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：15 条
+- [宋](docs/eras/06-song.md)（960—1279年）：29 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：26 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：38 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：5 条
@@ -37,8 +37,8 @@
 - [水果与坚果](docs/categories/fruits.md)：13 条
 - [调味](docs/categories/seasonings.md)：22 条
 - [饮品](docs/categories/drinks.md)：21 条
-- [器具与习惯](docs/categories/customs.md)：32 条
-- [名菜与小吃](docs/categories/dishes.md)：41 条
+- [器具与习惯](docs/categories/customs.md)：34 条
+- [名菜与小吃](docs/categories/dishes.md)：42 条
 
 **畜牧与养殖**
 
@@ -55,7 +55,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 229 条按年代排列
+- [总时间线](docs/timeline.md)：全部 232 条按年代排列
 - [外来食物一览](docs/imports.md)：48 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -145,6 +145,7 @@ scripts/expand28.py  第二十八次扩充：德州扒鸡、道口烧鸡（备�
 scripts/expand29.py  第二十九次扩充：豆豉、符离集烧鸡、沟帮子熏鸡（备查）
 scripts/expand30.py  第三十次扩充：河豚、腐竹、长江禁渔与消失的江鲜（备查）
 scripts/expand31.py  第三十一次扩充：菜篮子工程、农村学生营养餐、反食品浪费法（备查）
+scripts/expand32.py  第三十二次扩充：《周礼》中的食官、烧尾宴、四司六局（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
