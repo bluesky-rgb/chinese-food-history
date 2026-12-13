@@ -154,6 +154,16 @@ for c in cities:
     body += "".join(f"- {f['era']} · {f['when']}：**{f['name']}**（{f['cat']}）\n" for f in near)
     body += "\n"
 write(DOCS / "cities.md", body)
+from collections import Counter as _C
+_c = _C((f["era"], f["cat"]) for f in foods)
+_cats = [c["name"] for c in meta["categories"]]
+body = "# 覆盖情况\n\n[返回目录](../README.md)\n\n按“时期 × 类别”统计条目数，便于看出哪里还薄弱。数字为 0 或 1 的格子是今后优先补充的方向。\n\n"
+body += "| 时期 | " + " | ".join(_cats) + " | 合计 |\n|" + "---|" * (len(_cats) + 2) + "\n"
+for e in meta["eras"]:
+    row = [_c[(e["name"], k)] for k in _cats]
+    body += f"| {e['name']} | " + " | ".join(("**0**" if v == 0 else str(v)) for v in row) + f" | {sum(row)} |\n"
+body += f"\n共 {len(foods)} 条。畜牧专题 {len(hus)} 种、{sum(len(a['milestones']) for a in hus)} 个节点另计。\n"
+write(DOCS / "coverage.md", body)
 
 
 
@@ -183,7 +193,7 @@ toc += "".join(f"- [{e['name']}](docs/eras/{e['slug']}.md)（{e['range']}）：{
 toc += "\n**按类别**\n\n"
 toc += "".join(f"- [{c['name']}](docs/categories/{c['slug']}.md)：{sum(1 for f in foods if f['cat']==c['name'])} 条\n" for c in cats)
 toc += "\n**畜牧与养殖**\n\n" + "".join(f"- [{a['animal']}](docs/husbandry/{a['slug']}.md)：{len(a['milestones'])} 个节点，{len(a['techniques'])} 项技术\n" for a in hus)
-toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [节令食俗](docs/festivals.md)：{len(meta.get('festivals', []))} 个节日\n- [按城市浏览](docs/cities.md)：{len(meta.get('cities', []))} 座城市的条目年表\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n- [复查记录](docs/audit.md)：已修正的问题与遗留事项\n\n{end}"
+toc += f"\n**专题**\n\n- [总时间线](docs/timeline.md)：全部 {len(foods)} 条按年代排列\n- [外来食物一览](docs/imports.md)：{len(ext)} 条\n- [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量\n- [地方菜系](docs/cuisines.md)：{len(meta.get('cuisines', []))} 个\n- [考古遗址](docs/sites.md)：{len(meta.get('sites', []))} 处\n- [节令食俗](docs/festivals.md)：{len(meta.get('festivals', []))} 个节日\n- [覆盖情况](docs/coverage.md)：时期×类别统计，标出薄弱处\n- [按城市浏览](docs/cities.md)：{len(meta.get('cities', []))} 座城市的条目年表\n- [常见误区](docs/myths.md)\n- [文献与来源](docs/sources.md)\n- [复查记录](docs/audit.md)：已修正的问题与遗留事项\n\n{end}"
 if start in text and end in text:
     text = text[: text.index(start)] + toc + text[text.index(end) + len(end):]
     readme.write_text(text, encoding="utf-8")
