@@ -237,13 +237,14 @@ fetch("data/stats.json").then(r=>r.json()).then(d=>{
 <section class="band" id="library">
 <div class="wrap">
 <h2>条目库</h2>
-<p class="sub">全部食物条目，可以按时期、类别、节令或城市筛选，也可以搜索。每条注明年代、地点，以及是本土产生还是外来传入。</p>
+<p class="sub">全部食物条目，可以按时期、类别、节令、城市或传入路线筛选，也可以搜索。每条注明年代、地点，以及是本土产生还是外来传入。</p>
 <div class="ctrl">
 <input id="q" type="search" placeholder="搜索：猪、辣椒、茶、宋代、粮票……" aria-label="搜索条目">
 <div class="chips" id="eraChips" aria-label="按时期筛选"></div>
 <div class="chips" id="catChips" aria-label="按类别筛选"></div>
 <div class="chips" id="festChips" aria-label="按节令筛选"></div>
 <div class="chips" id="cityChips" aria-label="按城市筛选"></div>
+<div class="chips" id="origChips" aria-label="按来源与传入路线筛选"></div>
 <div class="count" id="count"></div>
 </div>
 <div class="grid" id="grid"><div class="empty">正在读取数据……如果一直停在这里，请通过 GitHub Pages 或本地服务器打开本页。</div></div>
@@ -286,7 +287,7 @@ fetch("data/stats.json").then(r=>r.json()).then(d=>{
 {
 const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
 const $=id=>document.getElementById(id);
-const S={era:0,cum:true,food:true,hus:true,route:true,cuis:false,site:false,sel:null,animal:0,q:"",fera:"全部",fcat:"全部",fest:"",city:"",timer:null};
+const S={era:0,cum:true,food:true,hus:true,route:true,cuis:false,site:false,sel:null,animal:0,q:"",fera:"全部",fcat:"全部",fest:"",city:"",orig:"",timer:null};
 let F=[],META={},H=[],HM=[],CU=[],ST=[],ERAS=[],CATS=[],ROUTES={},chart=null,mode="none";
 const ccol=c=>(CATS.find(x=>x.name===c)||{}).color||"#888";
 const eraOf=y=>{let i=ERAS.findIndex(e=>y>=e.start&&y<e.end);return i<0?ERAS.length-1:i};
@@ -408,20 +409,23 @@ function lib(){
   const q=S.q.trim().toLowerCase();
   const fs=S.fest&&(META.festivals||[]).find(x=>x.name===S.fest);
   const ct=S.city&&(META.cities||[]).find(x=>x.name===S.city);
-  const list=F.filter(f=>(!fs||fs.foods.includes(f.name))&&(!ct||Math.hypot(f.lng-ct.lng,f.lat-ct.lat)<=ct.r)&&(S.fera==="全部"||f.era===S.fera)&&(S.fcat==="全部"||f.cat===S.fcat)&&(!q||[f.name,f.text,f.era,f.cat,f.origin,f.from,f.note,f.when,f.place].join(" ").toLowerCase().includes(q)));
-  const filtered=S.q||S.fera!=="全部"||S.fcat!=="全部"||S.fest||S.city;
-  $("count").innerHTML=`<span>${fs?`${esc(fs.name)}（${esc(fs.date)}）：`:""}${ct?`地图上标在${esc(ct.name)}一带${list.length?`，从${esc(list[0].era)}到${esc(list[list.length-1].era)}`:""}：`:""}共 ${list.length} 条（全库 ${F.length} 条）</span>`+(filtered?`<button id="reset" type="button">清除筛选</button>`:"");
+  const okOrig=f=>!S.orig||(S.orig.startsWith("r:")?f.route===S.orig.slice(2):f.origin===S.orig);
+  const list=F.filter(f=>okOrig(f)&&(!fs||fs.foods.includes(f.name))&&(!ct||Math.hypot(f.lng-ct.lng,f.lat-ct.lat)<=ct.r)&&(S.fera==="全部"||f.era===S.fera)&&(S.fcat==="全部"||f.cat===S.fcat)&&(!q||[f.name,f.text,f.era,f.cat,f.origin,f.from,f.note,f.when,f.place].join(" ").toLowerCase().includes(q)));
+  const filtered=S.q||S.fera!=="全部"||S.fcat!=="全部"||S.fest||S.city||S.orig;
+  $("count").innerHTML=`<span>${fs?`${esc(fs.name)}（${esc(fs.date)}）：`:""}${S.orig.startsWith("r:")&&ROUTES[S.orig.slice(2)]?`经${esc(ROUTES[S.orig.slice(2)].label)}传入：`:""}${ct?`地图上标在${esc(ct.name)}一带${list.length?`，从${esc(list[0].era)}到${esc(list[list.length-1].era)}`:""}：`:""}共 ${list.length} 条（全库 ${F.length} 条）</span>`+(filtered?`<button id="reset" type="button">清除筛选</button>`:"");
   $("grid").innerHTML=list.length?list.map(f=>`<article class="card" style="--cc:${ccol(f.cat)}"><h3>${esc(f.name)}</h3><div class="meta"><b>${esc(f.cat)}</b><span>${esc(f.era)}</span>${f.when!==f.era?`<span>${esc(f.when)}</span>`:""}<span class="${f.origin==="外来"?"ext":""}">${esc(f.origin)}${f.from?"·"+esc(f.from):""}</span></div>${(()=>{const long=!q&&f.text.length>150;return `<p${long?' class="clamp"':""}>${esc(f.text)}</p>${long?`<button class="more" type="button" aria-expanded="false">展开全文</button>`:""}`})()}${f.note?`<div class="note">注：${esc(f.note)}</div>`:""}${f.src&&f.src.length?`<details class="note"><summary>出处（${f.src.length}）</summary>${f.src.map(x=>x.url?`<a href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)).join("；")}</details>`:""}<button class="onmap" type="button" data-id="${f.id}">在地图上看 · ${esc(f.place)}</button></article>`).join(""):`<div class="empty">没有符合条件的条目。换个关键词，或点“清除筛选”。</div>`;
   document.querySelectorAll("#eraChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fera));
   document.querySelectorAll("#catChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fcat));
   document.querySelectorAll("#festChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fest));
   document.querySelectorAll("#cityChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.city));
-  const r=$("reset");if(r)r.onclick=()=>{S.q="";S.fera="全部";S.fcat="全部";S.fest="";S.city="";$("q").value="";lib()};
+  document.querySelectorAll("#origChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.orig));
+  const r=$("reset");if(r)r.onclick=()=>{S.q="";S.fera="全部";S.fcat="全部";S.fest="";S.city="";S.orig="";$("q").value="";lib()};
 }
 $("eraChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.fera=b.dataset.v;lib()}});
 $("catChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.fcat=b.dataset.v;lib()}});
 $("festChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.fest=b.dataset.v;lib()}});
 $("cityChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.city=b.dataset.v;lib()}});
+$("origChips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){S.orig=b.dataset.v;lib()}});
 $("q").addEventListener("input",e=>{S.q=e.target.value;lib()});
 $("grid").addEventListener("click",e=>{const m=e.target.closest(".more");if(m){const p=m.previousElementSibling,open=p.classList.toggle("clamp");m.textContent=open?"展开全文":"收起";m.setAttribute("aria-expanded",String(!open));return}const b=e.target.closest(".onmap");if(b){if(!S.food){S.food=true;$("tgFood").setAttribute("aria-pressed","true")}pick(b.dataset.id);$("atlas").scrollIntoView({behavior:"smooth"})}});
 
@@ -444,6 +448,8 @@ function boot(foods,meta,hus){
   $("catChips").innerHTML=["全部",...CATS.map(c=>c.name)].map(v=>`<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="false">${v!=="全部"?`<i style="background:${ccol(v)}"></i>`:""}${esc(v)}</button>`).join("");
   $("festChips").innerHTML=[{name:"",label:"节令：全部"},...(meta.festivals||[]).map(x=>({name:x.name,label:x.name}))].map(x=>`<button class="chip" type="button" data-v="${esc(x.name)}" aria-pressed="false">${esc(x.label)}</button>`).join("");
   $("cityChips").innerHTML=[{name:"",label:"城市：全部"},...(meta.cities||[]).map(x=>({name:x.name,label:x.name}))].map(x=>`<button class="chip" type="button" data-v="${esc(x.name)}" aria-pressed="false">${esc(x.label)}</button>`).join("");
+  const rc={};F.forEach(f=>{if(f.route)rc[f.route]=(rc[f.route]||0)+1});
+  $("origChips").innerHTML=[{v:"",l:"来源：全部"},{v:"本土",l:"本土"},{v:"外来",l:"外来（全部）"},...Object.entries(ROUTES).filter(([k])=>rc[k]).sort((a,b)=>rc[b[0]]-rc[a[0]]).map(([k,r])=>({v:"r:"+k,l:`${r.label}（${rc[k]}）`}))].map(x=>`<button class="chip" type="button" data-v="${esc(x.v)}" aria-pressed="false">${esc(x.l)}</button>`).join("");
   $("mythList").innerHTML=meta.myths.map(m=>`<div class="myth"><h3><s>${esc(m.claim)}</s></h3><p>${esc(m.fact)}</p></div>`).join("");
   $("books").innerHTML=meta.books.map(b=>`<li><b>${esc(b.title)}</b>：${esc(b.note)}</li>`).join("");
   $("srcs").innerHTML=meta.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join("");

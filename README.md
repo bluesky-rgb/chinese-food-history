@@ -162,6 +162,7 @@ scripts/expand36.py  第三十六次扩充：潮汕卤鹅、客家酿豆腐、�
 scripts/audit_data.py  全库自检（只读，不改数据）
 scripts/cities.py  在 meta.json 写入“按城市浏览”的城市表
 scripts/review45.py  第四十五轮：合并重复条目“豉”与“豆豉”
+scripts/review46.py  第四十六轮：origin 统一为本土/外来，补全烧酒来源与阿剌吉文献
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）

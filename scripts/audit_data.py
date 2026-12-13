@@ -73,6 +73,13 @@ for f in foods:
         a, b = eras[f["era"]]
         if not (a <= f["year"] <= b):
             issues["年份与时期不符"].append(f"{w}：{f['year']} 不在 {f['era']}（{a}～{b}）")
+    if f.get("origin") not in ("本土", "外来"):
+        issues["origin应为本土或外来"].append(f"{w}：{f.get('origin')}")
+    if f.get("origin") == "外来":
+        if not f.get("route") or f["route"] not in meta.get("routes", {}):
+            issues["外来条目缺少有效传入路线"].append(f"{w}：{f.get('route')}")
+        if not f.get("from"):
+            issues["外来条目缺少来源地"].append(w)
     if not in_box(f["lng"], f["lat"]):
         issues["坐标超出地图"].append(f"{w}：{f['lng']},{f['lat']}")
     if len(f.get("text", "")) < 80:
