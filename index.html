@@ -305,17 +305,34 @@ function ledger(){
   document.querySelectorAll(".era").forEach((b,i)=>{b.setAttribute("aria-current",i===S.era);b.classList.toggle("done",i<S.era)});
   const cur=document.querySelector(".era[aria-current=true]");if(cur)cur.scrollIntoView({block:"nearest",inline:"center"});
 }
+function itemHash(it){
+  if(!it)return "";
+  const k=it.finds?"site":it.dishes?"cuisine":it.cat?"item":"hus";
+  const v=k==="hus"?it.animal+"|"+it.title:it.name;
+  return "#atlas?"+k+"="+encodeURIComponent(v);
+}
+function findByHash(){
+  if(!location.hash.startsWith("#atlas?"))return null;
+  const p=new URLSearchParams(location.hash.slice(7));
+  if(p.get("item")){const f=F.find(x=>x.name===p.get("item"));if(f){if(!S.food){S.food=true;$("tgFood").setAttribute("aria-pressed","true")}return f.id}}
+  if(p.get("hus")){const[a,t]=p.get("hus").split("|");const m=HM.find(x=>x.animal===a&&x.title===t);if(m){if(!S.hus){S.hus=true;$("tgHus").setAttribute("aria-pressed","true")}return m.id}}
+  if(p.get("cuisine")){const c=CU.find(x=>x.name===p.get("cuisine"));if(c){if(!S.cuis){S.cuis=true;$("tgCuis")&&$("tgCuis").setAttribute("aria-pressed","true")}return c.id}}
+  if(p.get("site")){const c=ST.find(x=>x.name===p.get("site"));if(c){if(!S.site){S.site=true;$("tgSite")&&$("tgSite").setAttribute("aria-pressed","true")}return c.id}}
+  return null;
+}
+function addLink(it){const d=$("detail").querySelector(".detail");if(!d)return;const a=document.createElement("a");a.className="plink";a.href=itemHash(it);a.textContent="本条链接（可复制分享）";a.style.cssText="display:inline-block;margin-top:8px;font-size:13px;color:var(--co)";d.appendChild(a)}
 function detail(){
   const it=S.sel&&byId(S.sel);
   if(!it){$("detail").innerHTML="";return}
-  if(it.finds){$("detail").innerHTML=`<div class="detail" style="--dc:#8a5a2b"><button class="x" type="button" aria-label="关闭" id="dx">×</button><h4>${esc(it.name)}遗址</h4><div class="m">${esc(it.age)} · ${esc(it.place)}</div><p><b>出土：</b>${esc(it.finds)}</p><p style="margin-top:6px">${esc(it.text)}</p><p style="margin-top:6px;font-size:13px">出处：${it.src.map(x=>`<a href="${esc(x.url)}" style="color:var(--co)">${esc(x.title)}</a>`).join("；")}</p></div>`;$("dx").onclick=()=>{S.sel=null;detail();ledger();draw()};return}
-  if(it.dishes){$("detail").innerHTML=`<div class="detail" style="--dc:#d2361f"><button class="x" type="button" aria-label="关闭" id="dx">×</button><h4>${esc(it.name)}</h4><div class="m">${esc(it.formed)}成型 · ${esc(it.place)}</div><p>${esc(it.text)}</p><p style="margin-top:6px"><b>代表菜：</b>${esc(it.dishes)}</p></div>`;$("dx").onclick=()=>{S.sel=null;detail();ledger();draw()};return}
+  if(it.finds){$("detail").innerHTML=`<div class="detail" style="--dc:#8a5a2b"><button class="x" type="button" aria-label="关闭" id="dx">×</button><h4>${esc(it.name)}遗址</h4><div class="m">${esc(it.age)} · ${esc(it.place)}</div><p><b>出土：</b>${esc(it.finds)}</p><p style="margin-top:6px">${esc(it.text)}</p><p style="margin-top:6px;font-size:13px">出处：${it.src.map(x=>`<a href="${esc(x.url)}" style="color:var(--co)">${esc(x.title)}</a>`).join("；")}</p></div>`;$("dx").onclick=()=>{S.sel=null;if(location.hash.startsWith("#atlas?"))history.replaceState(null,"",location.pathname+location.search);detail();ledger();draw()};addLink(it);return}
+  if(it.dishes){$("detail").innerHTML=`<div class="detail" style="--dc:#d2361f"><button class="x" type="button" aria-label="关闭" id="dx">×</button><h4>${esc(it.name)}</h4><div class="m">${esc(it.formed)}成型 · ${esc(it.place)}</div><p>${esc(it.text)}</p><p style="margin-top:6px"><b>代表菜：</b>${esc(it.dishes)}</p></div>`;$("dx").onclick=()=>{S.sel=null;if(location.hash.startsWith("#atlas?"))history.replaceState(null,"",location.pathname+location.search);detail();ledger();draw()};addLink(it);return}
   const food=!!it.cat;
   const meta=food?`${it.cat} · ${it.when} · ${it.origin}${it.from?"，来自"+it.from:""}`:`${it.animal} · ${it.when}`;
   $("detail").innerHTML=`<div class="detail" style="--dc:${food?ccol(it.cat):it.color}"><button class="x" type="button" aria-label="关闭" id="dx">×</button><h4>${esc(food?it.name:it.title)}</h4><div class="m">${esc(meta)} · 地点：${esc(it.place)}</div><p>${esc(it.text)}</p></div>`;
-  $("dx").onclick=()=>{S.sel=null;detail();ledger();draw()};
+  $("dx").onclick=()=>{S.sel=null;if(location.hash.startsWith("#atlas?"))history.replaceState(null,"",location.pathname+location.search);detail();ledger();draw()};
+  addLink(it);
 }
-function pick(id){const it=byId(id);if(!it)return;S.sel=id;if(it.ei!=null&&it.ei!==S.era){S.era=it.ei}detail();ledger();draw()}
+function pick(id,quiet){const it=byId(id);if(!it)return;S.sel=id;if(!quiet){const h=itemHash(it);if(h&&h!==location.hash)history.replaceState(null,"",h)}if(it.ei!=null&&it.ei!==S.era){S.era=it.ei}detail();ledger();draw()}
 $("llist").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b)pick(b.dataset.id)});
 
 /* ---------- map data ---------- */
@@ -470,7 +487,8 @@ function boot(foods,meta,hus){
   const fromLink=readHash();
   ledger();husRender();lib();initMap();
   if(fromLink)setTimeout(()=>$("library").scrollIntoView(),0);
-  addEventListener("hashchange",()=>{if(readHash())lib()});
+  const sel=findByHash();if(sel){pick(sel,true);setTimeout(()=>$("atlas").scrollIntoView(),0)}
+  addEventListener("hashchange",()=>{if(readHash())lib();const sel=findByHash();if(sel)pick(sel,true)});
 }
 Promise.all(["data/foods.json","data/meta.json","data/husbandry.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
   .then(([f,m,h])=>boot(f,m,h))
