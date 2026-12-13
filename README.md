@@ -24,8 +24,8 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：16 条
 - [宋](docs/eras/06-song.md)（960—1279年）：30 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：28 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：44 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：9 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：47 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：10 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：11 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：35 条
 
@@ -33,12 +33,12 @@
 
 - [主食](docs/categories/staples.md)：47 条
 - [肉食与水产](docs/categories/meat.md)：35 条
-- [蔬菜](docs/categories/vegetables.md)：26 条
+- [蔬菜](docs/categories/vegetables.md)：27 条
 - [水果与坚果](docs/categories/fruits.md)：15 条
 - [调味](docs/categories/seasonings.md)：23 条
-- [饮品](docs/categories/drinks.md)：21 条
+- [饮品](docs/categories/drinks.md)：22 条
 - [器具与习惯](docs/categories/customs.md)：35 条
-- [名菜与小吃](docs/categories/dishes.md)：47 条
+- [名菜与小吃](docs/categories/dishes.md)：49 条
 
 **畜牧与养殖**
 
@@ -60,8 +60,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 249 条按年代排列
-- [外来食物一览](docs/imports.md)：49 条
+- [总时间线](docs/timeline.md)：全部 253 条按年代排列
+- [外来食物一览](docs/imports.md)：52 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -168,6 +168,7 @@ scripts/review46.py  第四十六轮：origin 统一为本土/外来，补全烧
 scripts/expand37.py  第三十七次扩充：担担面、老北京炸酱面、河南烩面；修订兰州牛肉面备注（备查）
 scripts/review47.py  第四十七轮：畜牧专题新增“驯鹿”（备查）
 scripts/expand38.py  第三十八次扩充：按缺口补汉代烤串、樱桃宴、罐头、宁夏枸杞、老干妈（备查）
+scripts/expand39.py  第三十九次扩充：结球甘蓝、汽水、狗不理包子、海派罗宋汤（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
