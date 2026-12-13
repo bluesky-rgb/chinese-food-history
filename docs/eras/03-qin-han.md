@@ -6,7 +6,7 @@
 
 ← [先秦](02-pre-qin.md) · [返回目录](../../README.md) · [魏晋南北朝](04-wei-jin.md) →
 
-本期条目：主食 3，蔬菜 3，水果与坚果 3，调味 3，饮品 2，器具与习惯 2，名菜与小吃 1，共 17 条。
+本期条目：主食 3，蔬菜 3，水果与坚果 3，调味 4，饮品 2，器具与习惯 2，名菜与小吃 1，共 18 条。
 
 ## 主食
 
@@ -103,6 +103,16 @@
 出处：[樊志民：历史时期引种作物的本土化研究（汉唐间引入的园艺作物）](https://ch.nwafu.edu.cn/gnxw/zjltgnx/335140.htm)；李时珍《本草纲目·果部》；[中国社会科学报：石榴——文明交流和民族团结的象征](https://cssn.cn/kgxc/kgxc_kgxl/202508/t20250822_5912065.shtml)；[Cambridge：Pomegranate: Becoming Chinese Apple（张骞说多靠类书保存）](https://cambridge.org/core/books/fu-poetry-along-the-silk-roads/pomegranate-becoming-chinese-apple/4D077DD3C4CF34917585D2A25A82FD9F)；[扬子晚报：从异域奇珍到庭院佳木（石榴裙与韩愈诗）](https://www.yzwb.net/news/jk/202606/t20260623_365241.html)
 
 ## 调味
+
+### 豆豉
+
+*西汉初年汉墓已有实物，汉代与盐并称 · 本土 · 地点：湖南长沙马王堆等地*
+
+豆豉是把黑豆或黄豆蒸煮后，靠霉菌发酵、再加盐腌制晒干而成的调味品，是中国最古老的发酵豆制品之一。美国大豆史研究者Shurtleff等人编写的黑豆豉史从公元前165年讲起，这一年代来自西汉初年长沙马王堆汉墓的发现。到汉代，豆豉已经和盐一样是日常必需的调料：陕西历史博物馆藏有一件汉代陶制双口调味壶，两格上分别写着“齐盐”“鲁豉”，山东也有收藏家藏有几乎一样的一件，说明盐和豉在汉代都是生活必需的调料。魏晋时，豉汁是做羹的常用调料，《世说新语》里陆机向北方人夸耀江南的“千里莼羹”，说的就是加了盐豉的莼菜羹。后来酱油兴起，豉的地位有所下降，但它一直没有退出厨房：今天豆豉仍是南方厨房的常用调料，用豆豉、蒜和酱油调成的蒜蓉豆豉酱在中餐里很受欢迎。
+
+> 注：马王堆出土豆豉的具体情况，本条只依据大豆史资料的年代表述，未查到发掘报告原文。
+
+出处：[Wikipedia：Douchi（豆豉）](https://en.wikipedia.org/wiki/Douchi)；[Shurtleff & Aoyagi：History of Fermented Black Soybeans (165 B.C. to 2011)](http://www.soyinfocenter.com/pdf/150/FBS.pdf)；[扬州大学旅游烹饪学院论文：从出土汉代陶制“盐豉共壶”说起](https://lyxy.yzu.edu.cn/__local/E/AF/54/B0F7D2F4A44DA3D36CC1863726A_C0D5C048_35995.pdf?e=.pdf)；[新浪财经：陆机“千里莼羹，但未下盐豉”](https://finance.sina.cn/2026-09-09/detail-inirensa8964828.d.html)
 
 ### 豉
 
