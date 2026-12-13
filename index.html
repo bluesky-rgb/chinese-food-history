@@ -121,6 +121,15 @@ button{font-family:inherit}
 <style>
 .hus{background:var(--soft)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.hov{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--bg)}
+.hov summary{cursor:pointer;font-weight:700;min-height:32px;line-height:32px}
+.hovn{font-size:13px;color:var(--mute);margin:4px 0 8px}
+#hovchart{overflow-x:auto}
+#hovchart svg{display:block;min-width:640px;width:100%;height:auto}
+#hovchart text{font-size:12px;fill:var(--ink)}
+#hovchart .ax{fill:var(--mute);font-size:11px}
+#hovchart .nm{cursor:pointer;font-weight:700}
+#hovchart circle{cursor:pointer}
 .tab{font-size:16px;min-height:44px;padding:6px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .tab[aria-selected=true]{background:var(--tc,var(--co));border-color:var(--tc,var(--co));color:#fff}
 .hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px}
@@ -144,6 +153,7 @@ button{font-family:inherit}
 <div class="wrap">
 <h2>畜牧与养殖</h2>
 <p class="sub">吃什么，离不开怎么养。下面按动物梳理驯化来源、关键技术和发展节点，每个节点都能在地图上找到位置。</p>
+<details class="hov" id="hov"><summary>总览：各物种的发展节点放在同一条时间轴上</summary><p class="hovn">每个点是本库收录的一个节点，不等于驯化时间；横轴为分段刻度，越往近代越展开。点物种名切换到对应专题，点圆点在地图上查看。</p><div id="hovchart"></div></details>
 <div class="tabs" id="htabs" role="tablist" aria-label="选择动物"></div>
 <div id="hbody"></div>
 </div>
@@ -412,6 +422,16 @@ $("play").onclick=()=>{if(S.timer){stop();return}if(S.era===ERAS.length-1)setEra
 [["tgFood","food"],["tgHus","hus"],["tgRoute","route"],["tgCuis","cuis"],["tgSite","site"],["tgCum","cum"]].forEach(([id,k])=>{$(id).onclick=()=>{S[k]=!S[k];$(id).setAttribute("aria-pressed",S[k]);draw();ledger()}});
 
 /* ---------- husbandry ---------- */
+function husOverview(){
+  const T=[-8000,-3000,-1000,0,1000,1500,1900,1950,2026],W=640,L=78,R=18,rowH=22,top=8,n=H.length,h=top+n*rowH+26,segW=(W-L-R)/(T.length-1);
+  const X=y=>{y=Math.max(T[0],Math.min(T[T.length-1],y));let i=0;while(i<T.length-2&&y>T[i+1])i++;return L+segW*(i+(y-T[i])/(T[i+1]-T[i]))};
+  const lab=y=>y<0?`前${-y}`:String(y);
+  let g=T.map(t=>`<line x1="${X(t)}" x2="${X(t)}" y1="${top}" y2="${top+n*rowH}" style="stroke:var(--line)"/><text class="ax" x="${X(t)}" y="${top+n*rowH+16}" text-anchor="middle">${lab(t)}</text>`).join("");
+  g+=H.map((a,i)=>{const y=top+i*rowH+rowH/2;const ms=a.milestones.map((m,j)=>`<circle data-id="h${i}_${j}" cx="${X(m.year).toFixed(1)}" cy="${y}" r="5" fill="${a.color}" stroke="#fff" stroke-width="1"><title>${esc(a.animal+" · "+m.when+" · "+m.title)}</title></circle>`).join("");
+    return `<text class="nm" data-i="${i}" x="${L-8}" y="${y+4}" text-anchor="end">${esc(a.animal)}</text><line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" style="stroke:var(--line);stroke-dasharray:2 3"/>${ms}`}).join("");
+  $("hovchart").innerHTML=`<svg viewBox="0 0 ${W} ${h}" role="img" aria-label="各物种发展节点时间轴">${g}</svg>`;
+}
+$("hovchart").addEventListener("click",e=>{const nm=e.target.closest(".nm");if(nm){S.animal=+nm.dataset.i;husRender();$("htabs").scrollIntoView({behavior:"smooth",block:"nearest"});return}const c=e.target.closest("circle[data-id]");if(c){if(!S.hus){S.hus=true;$("tgHus").setAttribute("aria-pressed","true")}pick(c.dataset.id);$("atlas").scrollIntoView({behavior:"smooth"})}});
 function husRender(){
   const a=H[S.animal];
   document.querySelectorAll(".tab").forEach((b,i)=>b.setAttribute("aria-selected",i===S.animal));
@@ -485,7 +505,7 @@ function boot(foods,meta,hus){
   $("books").innerHTML=meta.books.map(b=>`<li><b>${esc(b.title)}</b>：${esc(b.note)}</li>`).join("");
   $("srcs").innerHTML=meta.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join("");
   const fromLink=readHash();
-  ledger();husRender();lib();initMap();
+  ledger();husRender();husOverview();lib();initMap();
   if(fromLink)setTimeout(()=>$("library").scrollIntoView(),0);
   const sel=findByHash();if(sel){pick(sel,true);setTimeout(()=>$("atlas").scrollIntoView(),0)}
   addEventListener("hashchange",()=>{if(readHash())lib();const sel=findByHash();if(sel)pick(sel,true)});
