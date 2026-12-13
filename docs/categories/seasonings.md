@@ -202,6 +202,8 @@
 
 *1920年代初 · 本土 · 地点：上海*
 
-当时日本“味之素”垄断市场。吴蕴初在上海试制出谷氨酸钠，取名“味精”，创办天厨味精厂，“佛手牌”味精很快打开了销路。
+1908年，东京帝国大学教授池田菊苗从海带汤里分离出鲜味的来源谷氨酸钠，申请了专利；次年由铃木三郎助商业化生产，取名“味之素”。约1923年味精传入中国，市场被日本“美女牌”味之素垄断。化学家吴蕴初反复试验，用粮食中的植物蛋白提炼出谷氨酸钠，取名“味精”，与人在上海唐家湾合办小厂，这是中国自己生产味精的开始。厂名“天厨”取自“天上庖厨”，商标用“佛手”，1924年1月申请注册；因为味精是素的，素食者也能放心吃，包装瓶特地做成弥勒、观音、罗汉的样子。1926至1927年，吴蕴初向英、法、美三国申请生产工艺专利，这是中国化工产品第一次获得外国专利。天厨味精在1933年芝加哥世博会上获得金奖，吴蕴初被称为“味精大王”。
 
-出处：[买购网：佛手味精品牌史（1923年吴蕴初创天厨）](https://www.maigoo.com/brand/9785.html)；[Sixth Tone：MSG 在中国的历史](https://www.sixthtone.com/news/1016009)
+> 注：天厨味精厂的创办年份有1921年和1923年两种说法。
+
+出处：[买购网：佛手味精品牌史（1923年吴蕴初创天厨）](https://www.maigoo.com/brand/9785.html)；[Sixth Tone：MSG 在中国的历史](https://www.sixthtone.com/news/1016009)；[日本特许厅：池田菊苗与谷氨酸钠的发明](https://www.jpo.go.jp/introduction/rekishi/document/10hatsumeika/04ikeda.pdf)；[Shanghai Daily：吴蕴初1926—1927年获英法美专利](https://archive.shine.cn/district/jiading/Wu-a-winning-old-hand-in-the-food-seasoning-business/shdaily.shtml)；[Wikipedia：Tien Chu Ve-Tsin（1933年芝加哥世博会金奖）](https://en.wikipedia.org/wiki/Tien_Chu_Ve-Tsin)
