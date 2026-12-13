@@ -158,6 +158,7 @@ scripts/expand34.py  第三十四次扩充：双皮奶、姜撞奶、炸牛奶�
 scripts/expand35.py  第三十五次扩充：新增肠粉，扩写广式早茶（备查）
 scripts/review44.py  第四十四轮：畜牧专题新增“鸽”（备查）
 scripts/expand36.py  第三十六次扩充：潮汕卤鹅、客家酿豆腐、泉州面线糊（备查）
+scripts/audit_data.py  全库自检（只读，不改数据）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
@@ -176,8 +177,9 @@ index.html          网页版
    ```
 
    `cat` 和 `era` 必须与 `data/meta.json` 里的名称一致；`year` 只用于排序，公元前写负数。
-2. 运行 `python3 scripts/build.py`，重新生成文档。
-3. 提交。
+2. 运行 `python3 scripts/audit_data.py` 自检（重复名称、类别/时期、年份与时期是否对得上、坐标是否在地图内、出处格式等），结果为 0 再继续。
+3. 运行 `python3 scripts/build.py`，重新生成文档。
+4. 提交。
 
 ## 检查出处链接
 
@@ -187,7 +189,7 @@ index.html          网页版
 python3 scripts/check_links.py
 ```
 
-只需要 Python 3，不用装别的库。脚本会并发检查 `data/` 里的全部出处链接（约 750 条，一般一两分钟），把结果写到 `docs/link-report.md`，分成“很可能已失效”（404、域名打不开等）和“可能被拦截或超时”两类。有些网站会拒绝脚本访问，第二类请用浏览器再点开确认。如果电脑走了代理或防火墙，结果会不准。
+只需要 Python 3，不用装别的库。脚本会并发检查 `data/` 里的全部出处链接（约 900 条，一般一两分钟），把结果写到 `docs/link-report.md`，分成“很可能已失效”（404、域名打不开等）和“可能被拦截或超时”两类。有些网站会拒绝脚本访问，第二类请用浏览器再点开确认。如果电脑走了代理或防火墙，结果会不准。
 
 ## 开启网页版（GitHub Pages）
 
