@@ -68,9 +68,9 @@
 
 *约1万年前 · 本土 · 地点：河北徐水南庄头*
 
-中国最早驯化的动物。河北徐水南庄头遗址出土的家犬骨骼距今约1万年，是目前中国最早的家犬遗存。先秦时狗肉是常见肉食，“六畜”中有狗，汉初樊哙就以屠狗为业。
+狗是人类最早驯化的动物，基因证据表明世界各地的家犬都来自灰狼。中国动物考古学家在河北徐水南庄头遗址发现了一块约1万年前的狗下颌骨，判断依据有三：各项测量数据都比狼小，形态特征接近狗而与狼明显不同，在遗址哺乳动物中所占比例远高于狼。这是中国目前最早的家犬遗存。也有遗传学者根据现代狗的DNA，认为狗约1.5万年前在长江以南驯化，但南方晚更新世遗址很少发现灰狼化石，同时期南方遗址也没有发现狗骨，两种观点仍有矛盾。新石器时代村落里普遍养狗；对河南康家遗址龙山时期狗牙的分析显示，当时的狗多靠人类吃剩的熟谷物为食。先秦时狗既用来看家，也是常见肉食，“六畜”中有狗，祭祀用的狗还专门叫“羹献”；汉初名将樊哙早年就以屠狗为业。
 
-出处：[贵阳日报：中国动物资源标本库（南庄头家犬、贾湖家猪、喇家绵羊、山台寺黄牛）](https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf)
+出处：[贵阳日报：中国动物资源标本库（南庄头家犬、贾湖家猪、喇家绵羊、山台寺黄牛）](https://rb.gywb.cn/epaper/gyrb/res/2026-01/29/A08/gyrbgyrb20260129A08.pdf)；[澎湃新闻（袁靖）：狗是人类最早的家养动物（南庄头三条证据与南方起源说的矛盾）](https://www.thepaper.cn/newsDetail_forward_1992300)；[中新网：“汪星人”的中国史（南庄头狗下颌骨测量）](https://www.chinanews.com.cn/m/cul/2016/06-01/7891109.shtml)；[南华早报：康家遗址的狗以人类熟食残渣为食](https://mcdn.i-scmp.com/news/people-culture/trending-china/article/3262396/scientists-find-feeding-domesticated-dogs-ancient-china-human-food-may-be-tradition-old-time)；[Sterckx（剑桥）：祭祀用狗称“羹献”](https://cambridge.org/core/services/aop-cambridge-core/content/view/9E8030BBEA65BF0F26E4B9D9351D386D/9781108428156c2_46-63.pdf/animal-to-edible.pdf)
 
 ### 家猪
 

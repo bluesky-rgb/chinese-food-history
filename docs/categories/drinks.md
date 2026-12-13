@@ -55,11 +55,11 @@
 
 *约1800年前 · 本土 · 地点：西藏阿里（故如甲木遗址）*
 
-阿里故如甲木遗址发现了约1800年前来自内地的茶叶实物。茶能解油腻、助消化，配上牦牛的酥油，成为高原日常饮品；唐代以后经茶马互市大量入藏。
+2016年，中科院吕厚远团队在《科学报告》发表研究：在西安汉景帝阳陵陪葬坑里鉴定出约2100年前的茶叶，是已知最早的茶叶实物；又在西藏阿里故如甲木墓地发现约1800年前的茶叶残留，说明茶在公元200年前后就已越过青藏高原，比文献记载早了几百年，也证明丝绸之路有一条支线经过西藏西部。故如甲木的茶与大麦等植物混在一起，研究者认为当时的吃法可能类似传统酥油茶——把茶和盐、糌粑或姜混在一起，这在中亚寒冷山区很常见。也有学者提醒，汉代的“茶”未必是后世意义上的饮茶，也可能和别的东西一起煮成药汤。唐代茶叶输入吐蕃大体经历三个阶段：起初数量有限，后来输入量渐大，到唐后期吐蕃社会用茶已经相当普遍；除了民间往来，吐蕃还从南诏以官方形式获得茶叶。高原上以青稞、牛羊肉和奶为主，茶能解油腻、助消化，再加上牦牛的酥油和盐，在长筒里反复捣打成酥油茶，成了藏族人的日常饮品。此后历代的茶马互市，又使内地茶叶大量入藏。
 
 > 注：文成公主带茶入藏是传说
 
-出处：[Lu et al. 2016，Scientific Reports：汉阳陵与阿里故如甲木出土的最早茶叶](https://pmc.ncbi.nlm.nih.gov/articles/PMC4704058)
+出处：[Lu et al. 2016，Scientific Reports：汉阳陵与阿里故如甲木出土的最早茶叶](https://pmc.ncbi.nlm.nih.gov/articles/PMC4704058)；[Nature：Earliest tea as evidence for one branch of the Silk Road（正文）](https://www.nature.com/articles/srep18955)；[NPR：汉帝陵中发现世界最古老茶叶（故如甲木茶与酥油茶的推测、学者质疑）](https://www.npr.org/sections/thesalt/2016/01/26/464437173/worlds-oldest-tea-discovered-in-an-ancient-chinese-emperors-tomb)；[唐代茶叶输入吐蕃的三个阶段（期刊论文摘要）](https://nose.cbpt.cnki.net/portal/journal/portal/client/paper/90efb23a0b13898daf4fc820f9d72b89)；[西藏研究（2024）：饮食人类学与酥油茶](https://xzyj.cbpt.cnki.net/portal/journal/portal/client/paper/f7d6218024e4cb348e1066243e8204dd)
 
 ## 魏晋南北朝
 

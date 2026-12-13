@@ -128,6 +128,7 @@ scripts/review33.py  第三十三轮：扩写醢、蔓菁与萝卜、荞麦、�
 scripts/review34.py  第三十四轮：扩写喇家面条、稻、满汉席、宫保鸡丁、六畜与太牢（备查）
 scripts/review35.py  第三十五轮：扩写正德禁猪、豆浆、味精、咖啡、一日两餐、胡萝卜（备查）
 scripts/review36.py  第三十六轮：扩写豆芽、粟、鹅、啤酒、北京烤鸭、麻婆豆腐（备查）
+scripts/review37.py  第三十七轮：扩写酥油茶、家鸡、筷子、狗、地方菜系（备查）
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
