@@ -33,6 +33,7 @@
 | 清代成型，1980年定名 | 地方菜系 | 清 | 本土 |
 | 19世纪后期 | 西餐与面包 | 清 | 外来，来自欧美 |
 | 1893年广州广茂香出产豆豉鲮鱼罐头，民国已有七大罐头中心 | 罐头 | 清 | 外来，来自欧洲（法国阿佩尔1809年发明罐藏法） |
+| 1916年上海开始工业化生产，1950—80年代家家必备 | 搪瓷碗与搪瓷缸 | 民国 | 外来，来自欧洲 |
 | 1953年 | 统购统销 | 计划经济时期 | 本土 |
 | 1955年 | 粮票 | 计划经济时期 | 本土 |
 | 1958—1961年 | 公共食堂 | 计划经济时期 | 本土 |
@@ -287,6 +288,16 @@
 > 注：“中国第一家罐头厂”有1893年广州广茂香和1906年上海泰丰两种说法；广茂香后来几经更名，1958年改为广东罐头厂。
 
 出处：[36氪（知中）：中国人的罐头情结（1893年广茂香、民国七大罐头中心）](https://www.36kr.com/p/1722716438529)；[界面新闻：豆豉鲮鱼、汕头美香与上海梅林](https://www.jiemian.com/article/8639868.html)；[食品商品学讲座：1906年上海泰丰首先设厂生产罐头](https://www.sciengine.com/doi/pdfView/3B9D192AF07A4A6DB71A49C69CE2D2E6)；[Sixth Tone：Can Do — How China's canning industry preserved local tastes](https://www.sixthtone.com/news/1009642)；[CBNData：中国罐头产业的历史与现状（抗美援朝后产量激增、人均消费）](https://www.cbndata.com/information/211968)
+
+## 民国
+
+### 搪瓷碗与搪瓷缸
+
+*1916年上海开始工业化生产，1950—80年代家家必备 · 外来，来自欧洲 · 地点：上海*
+
+搪瓷是在薄钢板表面涂上一层类似玻璃的瓷釉烧成的，耐磨、不怕摔、容易清洗。1916年，英国人麦克格雷戈（J. H. McGregor）在上海开设了中国第一家搪瓷厂，不久又与华商徐道生合办搪瓷厂，此后上海成为国内搪瓷业的中心；起初花纹都靠手绘，只有富裕人家用得起。到计划经济时期，搪瓷脸盆、口杯、饭碗、盘子和痰盂成了几乎每个家庭的日用品；搪瓷制品也常被用作奖品，例如1956年天津市人民委员会颁给烈军属和复员军人积极分子的搪瓷脸盆。上海人回忆，幼儿园午后点心时每个孩子都捧着搪瓷杯喝热牛奶。后来不锈钢、塑料和一次性餐具普及，搪瓷逐渐退出餐桌，近年又以“复古”的面目重新流行。
+
+出处：[Shanghai Daily：From daily necessity to antique treasure（1916年英国人把搪瓷技术引入上海）](https://www.shine.cn/feature/art-culture/1812015996)；[Industrial History of Hong Kong：Hsu Long-sing and Kiu Foong Enamel Factory（McGregor 1916年创办中国第一家搪瓷厂、与徐道生合办）](https://industrialhistoryhk.org/?p=44158)；[Shanghai Daily：Enamelware inheritor establishes new brand（1916年搪瓷进入中国市场，上海率先量产）](https://www.shine.cn/feature/district/2305297251/)；[Mao Era Objects：Washbasin（1956年天津市人民委员会奖品搪瓷脸盆）](https://maoeraobjects.ac.uk/object-biographies/washbasin)
 
 ## 计划经济时期
 
