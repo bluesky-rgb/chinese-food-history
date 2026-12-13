@@ -53,6 +53,15 @@ def check_src(where, src):
 for name, n in Counter(f["name"] for f in foods).items():
     if n > 1:
         issues["名称重复"].append(f"{name} ×{n}")
+NOT_DUP = {("茶", "酥油茶")}  # 人工确认过、并非重复的组合
+def core(n):
+    return re.sub(r"（.*?）", "", n)
+for i, a in enumerate(foods):
+    for b in foods[i + 1:]:
+        if a["cat"] == b["cat"] and a["era"] == b["era"]:
+            x, y = core(a["name"]), core(b["name"])
+            if (x in y or y in x) and (a["name"], b["name"]) not in NOT_DUP and (b["name"], a["name"]) not in NOT_DUP:
+                issues["疑似重复（同类别同时期、名称包含，请人工确认）"].append(f"{a['name']} / {b['name']}")
 coords = defaultdict(list)
 for f in foods:
     w = f["name"]
@@ -107,7 +116,7 @@ allu = {s["url"] for f in foods for s in f["src"] if s.get("url")}
 allu |= {s["url"] for a in hus for m in a["milestones"] for s in m["src"] if s.get("url")}
 plain_http = sorted(u for u in allu if u.startswith("http://"))
 
-total = sum(len(v) for k, v in issues.items() if not k.startswith("同坐标"))
+total = sum(len(v) for k, v in issues.items() if not k.startswith(("同坐标", "疑似重复")))
 print(f"食物 {len(foods)} 条，畜牧 {len(hus)} 种 / {sum(len(a['milestones']) for a in hus)} 个节点，节日 {len(meta.get('festivals', []))} 个")
 if not issues:
     print("未发现问题。")

@@ -5,6 +5,7 @@ from pathlib import Path
 P = Path(__file__).resolve().parent.parent / "data" / "foods.json"
 foods = json.loads(P.read_text(encoding="utf-8"))
 names = {f["name"] for f in foods}
+names |= {"豆豉"} if "豆豉（豉）" in names else set()  # 第四十五轮已与“豉”合并，重跑时不再新增
 def S(t, u=None): return {"title": t, "url": u} if u else {"title": t}
 new = [
  {"name": "豆豉", "cat": "调味", "era": "秦汉", "year": -165, "when": "西汉初年汉墓已有实物，汉代与盐并称", "origin": "本土",
