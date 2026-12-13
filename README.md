@@ -134,6 +134,7 @@ scripts/review37.py  第三十七轮：扩写酥油茶、家鸡、筷子、狗�
 scripts/review38.py  第三十八轮：扩写肉类产量破亿吨、一日三餐、烧酒、速冻汤圆与水饺、以辣代盐（备查）
 scripts/review39.py  第三十九轮：畜牧专题新增“骆驼”（备查）
 scripts/review40.py  第四十轮：畜牧专题新增“蚕”（备查）
+scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
 scripts/stats2.py      当代数据：牛奶、禽蛋产量序列（备查）
@@ -153,6 +154,16 @@ index.html          网页版
    `cat` 和 `era` 必须与 `data/meta.json` 里的名称一致；`year` 只用于排序，公元前写负数。
 2. 运行 `python3 scripts/build.py`，重新生成文档。
 3. 提交。
+
+## 检查出处链接
+
+在能上网的电脑上，进入仓库根目录运行：
+
+```
+python3 scripts/check_links.py
+```
+
+只需要 Python 3，不用装别的库。脚本会并发检查 `data/` 里的全部出处链接（约 750 条，一般一两分钟），把结果写到 `docs/link-report.md`，分成“很可能已失效”（404、域名打不开等）和“可能被拦截或超时”两类。有些网站会拒绝脚本访问，第二类请用浏览器再点开确认。如果电脑走了代理或防火墙，结果会不准。
 
 ## 开启网页版（GitHub Pages）
 
