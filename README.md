@@ -18,12 +18,12 @@
 **按时期**
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
-- [先秦](docs/eras/02-pre-qin.md)（夏商周）：27 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：16 条
+- [先秦](docs/eras/02-pre-qin.md)（夏商周）：29 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：17 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：12 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：12 条
 - [宋](docs/eras/06-song.md)（960—1279年）：26 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：21 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：22 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：27 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：5 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：10 条
@@ -31,10 +31,10 @@
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：38 条
-- [肉食与水产](docs/categories/meat.md)：22 条
+- [主食](docs/categories/staples.md)：39 条
+- [肉食与水产](docs/categories/meat.md)：23 条
 - [蔬菜](docs/categories/vegetables.md)：23 条
-- [水果与坚果](docs/categories/fruits.md)：11 条
+- [水果与坚果](docs/categories/fruits.md)：13 条
 - [调味](docs/categories/seasonings.md)：20 条
 - [饮品](docs/categories/drinks.md)：18 条
 - [器具与习惯](docs/categories/customs.md)：29 条
@@ -55,7 +55,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 197 条按年代排列
+- [总时间线](docs/timeline.md)：全部 201 条按年代排列
 - [外来食物一览](docs/imports.md)：48 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -135,6 +135,7 @@ scripts/review38.py  第三十八轮：扩写肉类产量破亿吨、一日三�
 scripts/review39.py  第三十九轮：畜牧专题新增“骆驼”（备查）
 scripts/review40.py  第四十轮：畜牧专题新增“蚕”（备查）
 scripts/expand21.py  第二十一次扩充：莲藕、香菇、蚝与蚝油、重庆火锅（备查）
+scripts/expand22.py  第二十二次扩充：梨、柿、芋、海参与鱼翅（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
