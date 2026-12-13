@@ -237,7 +237,7 @@ fetch("data/stats.json").then(r=>r.json()).then(d=>{
 <section class="band" id="library">
 <div class="wrap">
 <h2>条目库</h2>
-<p class="sub">全部食物条目，可以按时期、类别、节令、城市或传入路线筛选，也可以搜索。每条注明年代、地点，以及是本土产生还是外来传入。</p>
+<p class="sub">全部食物条目，可以按时期、类别、节令、城市或传入路线筛选，也可以搜索；筛选后地址栏的网址可以直接复制分享。每条注明年代、地点，以及是本土产生还是外来传入。</p>
 <div class="ctrl">
 <input id="q" type="search" placeholder="搜索：猪、辣椒、茶、宋代、粮票……" aria-label="搜索条目">
 <div class="chips" id="eraChips" aria-label="按时期筛选"></div>
@@ -405,14 +405,28 @@ $("htabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){S
 $("hbody").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b){if(!S.hus){S.hus=true;$("tgHus").setAttribute("aria-pressed","true")}pick(b.dataset.id);$("atlas").scrollIntoView({behavior:"smooth"})}});
 
 /* ---------- library ---------- */
+const LK={q:"q",fera:"era",fcat:"cat",fest:"fest",city:"city",orig:"from"},LD={q:"",fera:"全部",fcat:"全部",fest:"",city:"",orig:""};
+function readHash(){
+  if(!location.hash.startsWith("#library?"))return false;
+  const p=new URLSearchParams(location.hash.slice(9));
+  for(const[k,n]of Object.entries(LK))S[k]=p.get(n)||LD[k];
+  const qi=$("q");if(qi)qi.value=S.q;return true;
+}
+function writeHash(){
+  const p=new URLSearchParams();
+  for(const[k,n]of Object.entries(LK))if(S[k]!==LD[k])p.set(n,S[k]);
+  const h=p.toString()?"#library?"+p.toString():"";
+  if(h!==location.hash&&(h||location.hash.startsWith("#library?")))history.replaceState(null,"",h||location.pathname+location.search);
+}
 function lib(){
+  writeHash();
   const q=S.q.trim().toLowerCase();
   const fs=S.fest&&(META.festivals||[]).find(x=>x.name===S.fest);
   const ct=S.city&&(META.cities||[]).find(x=>x.name===S.city);
   const okOrig=f=>!S.orig||(S.orig.startsWith("r:")?f.route===S.orig.slice(2):f.origin===S.orig);
   const list=F.filter(f=>okOrig(f)&&(!fs||fs.foods.includes(f.name))&&(!ct||Math.hypot(f.lng-ct.lng,f.lat-ct.lat)<=ct.r)&&(S.fera==="全部"||f.era===S.fera)&&(S.fcat==="全部"||f.cat===S.fcat)&&(!q||[f.name,f.text,f.era,f.cat,f.origin,f.from,f.note,f.when,f.place].join(" ").toLowerCase().includes(q)));
   const filtered=S.q||S.fera!=="全部"||S.fcat!=="全部"||S.fest||S.city||S.orig;
-  $("count").innerHTML=`<span>${fs?`${esc(fs.name)}（${esc(fs.date)}）：`:""}${S.orig.startsWith("r:")&&ROUTES[S.orig.slice(2)]?`经${esc(ROUTES[S.orig.slice(2)].label)}传入：`:""}${ct?`地图上标在${esc(ct.name)}一带${list.length?`，从${esc(list[0].era)}到${esc(list[list.length-1].era)}`:""}：`:""}共 ${list.length} 条（全库 ${F.length} 条）</span>`+(filtered?`<button id="reset" type="button">清除筛选</button>`:"");
+  $("count").innerHTML=`<span>${fs?`${esc(fs.name)}（${esc(fs.date)}）：`:""}${S.orig.startsWith("r:")&&ROUTES[S.orig.slice(2)]?`经${esc(ROUTES[S.orig.slice(2)].label)}传入：`:""}${ct?`地图上标在${esc(ct.name)}一带${list.length?(list[0].era===list[list.length-1].era?`，都在${esc(list[0].era)}`:`，从${esc(list[0].era)}到${esc(list[list.length-1].era)}`):""}：`:""}共 ${list.length} 条（全库 ${F.length} 条）</span>`+(filtered?`<button id="reset" type="button">清除筛选</button>`:"");
   $("grid").innerHTML=list.length?list.map(f=>`<article class="card" style="--cc:${ccol(f.cat)}"><h3>${esc(f.name)}</h3><div class="meta"><b>${esc(f.cat)}</b><span>${esc(f.era)}</span>${f.when!==f.era?`<span>${esc(f.when)}</span>`:""}<span class="${f.origin==="外来"?"ext":""}">${esc(f.origin)}${f.from?"·"+esc(f.from):""}</span></div>${(()=>{const long=!q&&f.text.length>150;return `<p${long?' class="clamp"':""}>${esc(f.text)}</p>${long?`<button class="more" type="button" aria-expanded="false">展开全文</button>`:""}`})()}${f.note?`<div class="note">注：${esc(f.note)}</div>`:""}${f.src&&f.src.length?`<details class="note"><summary>出处（${f.src.length}）</summary>${f.src.map(x=>x.url?`<a href="${esc(x.url)}">${esc(x.title)}</a>`:esc(x.title)).join("；")}</details>`:""}<button class="onmap" type="button" data-id="${f.id}">在地图上看 · ${esc(f.place)}</button></article>`).join(""):`<div class="empty">没有符合条件的条目。换个关键词，或点“清除筛选”。</div>`;
   document.querySelectorAll("#eraChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fera));
   document.querySelectorAll("#catChips .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.fcat));
@@ -453,7 +467,10 @@ function boot(foods,meta,hus){
   $("mythList").innerHTML=meta.myths.map(m=>`<div class="myth"><h3><s>${esc(m.claim)}</s></h3><p>${esc(m.fact)}</p></div>`).join("");
   $("books").innerHTML=meta.books.map(b=>`<li><b>${esc(b.title)}</b>：${esc(b.note)}</li>`).join("");
   $("srcs").innerHTML=meta.sources.map(s=>`<li><a href="${esc(s.url)}">${esc(s.title)}</a></li>`).join("");
+  const fromLink=readHash();
   ledger();husRender();lib();initMap();
+  if(fromLink)setTimeout(()=>$("library").scrollIntoView(),0);
+  addEventListener("hashchange",()=>{if(readHash())lib()});
 }
 Promise.all(["data/foods.json","data/meta.json","data/husbandry.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
   .then(([f,m,h])=>boot(f,m,h))
