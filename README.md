@@ -21,10 +21,10 @@
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：18 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：13 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：16 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：17 条
 - [宋](docs/eras/06-song.md)（960—1279年）：31 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：31 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：54 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：32 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：55 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：15 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：17 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：39 条
@@ -36,7 +36,7 @@
 - [蔬菜](docs/categories/vegetables.md)：28 条
 - [水果与坚果](docs/categories/fruits.md)：20 条
 - [调味](docs/categories/seasonings.md)：24 条
-- [饮品](docs/categories/drinks.md)：29 条
+- [饮品](docs/categories/drinks.md)：32 条
 - [器具与习惯](docs/categories/customs.md)：37 条
 - [名菜与小吃](docs/categories/dishes.md)：56 条
 
@@ -60,7 +60,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 281 条按年代排列
+- [总时间线](docs/timeline.md)：全部 284 条按年代排列
 - [外来食物一览](docs/imports.md)：60 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -178,6 +178,7 @@ scripts/expand45.py  第四十五次扩充：蒙古族奶食、澳门土生葡�
 scripts/expand46.py  第四十六次扩充：浆水与浆水面、湘西腊肉（备查）
 scripts/expand47.py  第四十七次扩充：乌龙茶（青茶）（备查）
 scripts/expand48.py  第四十八次扩充：正山小种红茶、普洱茶与普洱贡茶、西湖龙井、福鼎白茶（备查）
+scripts/expand49.py  第四十九次扩充：君山银针与黄茶、安化黑茶与茯砖茶、六堡茶（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
