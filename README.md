@@ -19,7 +19,7 @@
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：18 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：19 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：14 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：17 条
 - [宋](docs/eras/06-song.md)（960—1279年）：31 条
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：20 条
 - [调味](docs/categories/seasonings.md)：25 条
 - [饮品](docs/categories/drinks.md)：33 条
-- [器具与习惯](docs/categories/customs.md)：38 条
+- [器具与习惯](docs/categories/customs.md)：39 条
 - [名菜与小吃](docs/categories/dishes.md)：56 条
 
 **畜牧与养殖**
@@ -60,7 +60,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 287 条按年代排列
+- [总时间线](docs/timeline.md)：全部 288 条按年代排列
 - [外来食物一览](docs/imports.md)：62 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -181,6 +181,7 @@ scripts/expand48.py  第四十八次扩充：正山小种红茶、普洱茶与�
 scripts/expand49.py  第四十九次扩充：君山银针与黄茶、安化黑茶与茯砖茶、六堡茶（备查）
 scripts/expand50.py  第五十次扩充：酒曲（曲蘖）、张裕酿酒公司（备查）
 scripts/expand51.py  第五十一次扩充：冰箱与电饭煲（备查）
+scripts/expand52.py  第五十二次扩充：灶（从火塘到汉代陶灶）（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
