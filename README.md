@@ -27,7 +27,7 @@
 - [清](docs/eras/08-qing.md)（1644—1912年）：56 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：15 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：17 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：39 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：40 条
 
 **按类别**
 
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：20 条
 - [调味](docs/categories/seasonings.md)：25 条
 - [饮品](docs/categories/drinks.md)：33 条
-- [器具与习惯](docs/categories/customs.md)：37 条
+- [器具与习惯](docs/categories/customs.md)：38 条
 - [名菜与小吃](docs/categories/dishes.md)：56 条
 
 **畜牧与养殖**
@@ -60,8 +60,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 286 条按年代排列
-- [外来食物一览](docs/imports.md)：61 条
+- [总时间线](docs/timeline.md)：全部 287 条按年代排列
+- [外来食物一览](docs/imports.md)：62 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -180,6 +180,7 @@ scripts/expand47.py  第四十七次扩充：乌龙茶（青茶）（备查）
 scripts/expand48.py  第四十八次扩充：正山小种红茶、普洱茶与普洱贡茶、西湖龙井、福鼎白茶（备查）
 scripts/expand49.py  第四十九次扩充：君山银针与黄茶、安化黑茶与茯砖茶、六堡茶（备查）
 scripts/expand50.py  第五十次扩充：酒曲（曲蘖）、张裕酿酒公司（备查）
+scripts/expand51.py  第五十一次扩充：冰箱与电饭煲（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
