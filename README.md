@@ -18,9 +18,9 @@
 **按时期**
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
-- [先秦](docs/eras/02-pre-qin.md)（夏商周）：34 条
+- [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：18 条
-- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：13 条
+- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：14 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：17 条
 - [宋](docs/eras/06-song.md)（960—1279年）：31 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：32 条
