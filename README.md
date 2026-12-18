@@ -24,7 +24,7 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：17 条
 - [宋](docs/eras/06-song.md)（960—1279年）：31 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：32 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：56 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：58 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：15 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：17 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：40 条
@@ -35,10 +35,10 @@
 - [肉食与水产](docs/categories/meat.md)：40 条
 - [蔬菜](docs/categories/vegetables.md)：28 条
 - [水果与坚果](docs/categories/fruits.md)：20 条
-- [调味](docs/categories/seasonings.md)：25 条
+- [调味](docs/categories/seasonings.md)：26 条
 - [饮品](docs/categories/drinks.md)：33 条
 - [器具与习惯](docs/categories/customs.md)：39 条
-- [名菜与小吃](docs/categories/dishes.md)：56 条
+- [名菜与小吃](docs/categories/dishes.md)：57 条
 
 **畜牧与养殖**
 
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 288 条按年代排列
-- [外来食物一览](docs/imports.md)：62 条
+- [总时间线](docs/timeline.md)：全部 290 条按年代排列
+- [外来食物一览](docs/imports.md)：63 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -193,6 +193,7 @@ scripts/review52.py  畜牧关键技术补出处：蜜蜂、驴、骆驼、蚕�
 scripts/review53.py  畜牧关键技术补出处：鹿、水牛、鸽、驯鹿（全部完成）（备查）
 scripts/review54.py  畜牧专题新增狗（备查）
 scripts/review55.py  畜牧专题新增猫（备查）
+scripts/expand53.py  第五十三次扩充：土笋冻、沙茶酱（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
