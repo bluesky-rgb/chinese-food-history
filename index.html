@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>中国饮食史资料库</title>
-<meta name="claude:search" content="以中国地图和时间轴为主线的饮食史资料库，从史前一直讲到今天。拖动时期就能在地图上看到各个时期出现了哪些食物、外来作物从哪条路传入，还能查看猪、牛、羊、马、驴、骆驼、家禽、鱼、蜜蜂、蚕、兔、鹿、水牛、鸽和驯鹿的驯养技术与发展，以及八大地方菜系的分布。页面采用青花瓷般的钴蓝与白色，另有可搜索的条目库、常见误区和参考来源。">
+<meta name="claude:search" content="以中国地图和时间轴为主线的饮食史资料库，从史前一直讲到今天。拖动时期就能在地图上看到各个时期出现了哪些食物、外来作物从哪条路传入，还能查看猪、牛、羊、马、驴、骆驼、家禽、鱼、蜜蜂、蚕、兔、鹿、水牛、鸽、驯鹿和牦牛的驯养技术与发展，以及八大地方菜系的分布。页面采用青花瓷般的钴蓝与白色，另有可搜索的条目库、常见误区和参考来源。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -436,7 +436,7 @@ function husRender(){
   const a=H[S.animal];
   document.querySelectorAll(".tab").forEach((b,i)=>b.setAttribute("aria-selected",i===S.animal));
   $("hbody").style.setProperty("--tc",a.color);
-  $("hbody").innerHTML=`<p class="hlead">${esc(a.lead)}</p><div class="hgrid"><div><h3 style="font-size:22px;margin-bottom:10px">关键技术</h3><div class="tech">${a.techniques.map(t=>`<div><b>${esc(t.title)}</b><p>${esc(t.text)}</p></div>`).join("")}</div></div><div><h3 style="font-size:22px;margin-bottom:10px">发展时间线</h3><ol class="mile">${a.milestones.map((m,j)=>`<li><div class="w">${esc(m.when)}</div><div><h4>${esc(m.title)}</h4><p>${esc(m.text)}</p>${m.note?`<div class="pl">注：${esc(m.note)}</div>`:""}${m.src?`<div class="pl">出处：${m.src.map(x=>x.url?`<a href="${esc(x.url)}" style="color:var(--co)">${esc(x.title)}</a>`:esc(x.title)).join("；")}</div>`:""}<div class="pl">${esc(m.place)} · <button type="button" data-id="h${S.animal}_${j}">在地图上看</button></div></div></li>`).join("")}</ol></div></div>`;
+  $("hbody").innerHTML=`<p class="hlead">${esc(a.lead)}</p><div class="hgrid"><div><h3 style="font-size:22px;margin-bottom:10px">关键技术</h3><div class="tech">${a.techniques.map(t=>`<div><b>${esc(t.title)}</b><p>${esc(t.text)}</p>${t.src?`<div class="pl">出处：${t.src.map(x=>x.url?`<a href="${esc(x.url)}" style="color:var(--co)">${esc(x.title)}</a>`:esc(x.title)).join("；")}</div>`:""}</div>`).join("")}</div></div><div><h3 style="font-size:22px;margin-bottom:10px">发展时间线</h3><ol class="mile">${a.milestones.map((m,j)=>`<li><div class="w">${esc(m.when)}</div><div><h4>${esc(m.title)}</h4><p>${esc(m.text)}</p>${m.note?`<div class="pl">注：${esc(m.note)}</div>`:""}${m.src?`<div class="pl">出处：${m.src.map(x=>x.url?`<a href="${esc(x.url)}" style="color:var(--co)">${esc(x.title)}</a>`:esc(x.title)).join("；")}</div>`:""}<div class="pl">${esc(m.place)} · <button type="button" data-id="h${S.animal}_${j}">在地图上看</button></div></div></li>`).join("")}</ol></div></div>`;
 }
 $("htabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){S.animal=+b.dataset.i;husRender()}});
 $("hbody").addEventListener("click",e=>{const b=e.target.closest("button[data-id]");if(b){if(!S.hus){S.hus=true;$("tgHus").setAttribute("aria-pressed","true")}pick(b.dataset.id);$("atlas").scrollIntoView({behavior:"smooth"})}});
