@@ -204,6 +204,7 @@ scripts/expand60.py  第六十次扩充：睡虎地秦简《仓律》的口粮�
 scripts/expand61.py  第六十一次扩充：《传食律》里的公务伙食标准（备查）
 scripts/expand62.py  第六十二次扩充：《二年律令》里的赐食、赐酒与脯肉禁令（备查）
 scripts/review56.py  第五十六次复核：马、牛、鱼补秦汉简牍（马禖、马料、牛刍、禁渔期）（备查）
+scripts/review57.py  第五十七次复核：马料、牛刍换用带简号释文与侯旭东研究（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
