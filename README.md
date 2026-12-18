@@ -19,7 +19,7 @@
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：20 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：21 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：15 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：17 条
 - [宋](docs/eras/06-song.md)（960—1279年）：32 条
@@ -31,7 +31,7 @@
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：49 条
+- [主食](docs/categories/staples.md)：50 条
 - [肉食与水产](docs/categories/meat.md)：42 条
 - [蔬菜](docs/categories/vegetables.md)：29 条
 - [水果与坚果](docs/categories/fruits.md)：21 条
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 299 条按年代排列
+- [总时间线](docs/timeline.md)：全部 300 条按年代排列
 - [外来食物一览](docs/imports.md)：63 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -200,6 +200,7 @@ scripts/expand56.py  第五十六次扩充：莜面、平遥牛肉（备查）
 scripts/expand57.py  第五十七次扩充：折耳根、岐山臊子面（备查）
 scripts/expand58.py  第五十八次扩充：天水麻辣烫（备查）
 scripts/expand59.py  第五十九次扩充：居延汉简里的戍卒口粮（备查）
+scripts/expand60.py  第六十次扩充：睡虎地秦简《仓律》的口粮标准（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
