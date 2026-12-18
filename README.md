@@ -185,6 +185,7 @@ scripts/expand51.py  第五十一次扩充：冰箱与电饭煲（备查）
 scripts/expand52.py  第五十二次扩充：灶（从火塘到汉代陶灶）（备查）
 scripts/review48.py  畜牧专题新增牦牛（备查）
 scripts/review49.py  畜牧关键技术补出处：猪、牛（备查）
+scripts/review50.py  畜牧关键技术补出处：羊、马（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
