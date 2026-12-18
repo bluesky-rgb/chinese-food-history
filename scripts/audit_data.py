@@ -100,6 +100,8 @@ for a in hus:
         if not in_box(m["lng"], m["lat"]):
             issues["畜牧坐标超出地图"].append(f"{w}：{m['lng']},{m['lat']}")
         check_src(w, m.get("src"))
+    for t in a["techniques"]:
+        check_src(f"{a['animal']}·技术·{t['title']}", t.get("src"))
 
 # ---- 节日 ----
 names = {f["name"] for f in foods}
@@ -121,6 +123,7 @@ if lcp.exists():
                 checked.update(urls)
 allu = {s["url"] for f in foods for s in f["src"] if s.get("url")}
 allu |= {s["url"] for a in hus for m in a["milestones"] for s in m["src"] if s.get("url")}
+allu |= {s["url"] for a in hus for t in a["techniques"] for s in t.get("src", []) if s.get("url")}
 plain_http = sorted(u for u in allu if u.startswith("http://"))
 
 total = sum(len(v) for k, v in issues.items() if not k.startswith(("同坐标", "疑似重复")))

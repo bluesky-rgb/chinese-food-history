@@ -30,6 +30,9 @@ def collect():
         for m in a["milestones"]:
             for s in m.get("src", []):
                 add(s.get("url"), f"畜牧：{a['animal']}·{m['title']}")
+        for t in a.get("techniques", []):
+            for s in t.get("src", []):
+                add(s.get("url"), f"畜牧技术：{a['animal']}·{t['title']}")
     def walk(x, path):
         if isinstance(x, dict):
             for k, v in x.items(): walk(v, path + "/" + k)
