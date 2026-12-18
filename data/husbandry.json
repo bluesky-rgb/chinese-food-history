@@ -883,19 +883,55 @@
   "techniques": [
    {
     "title": "人工孵化",
-    "text": "中国至少在公元前3世纪已有人工孵化，后来发展出炕孵、缸孵等方法。孵坊师傅凭经验“照蛋”判断胚胎，靠挪动蛋的位置调节温度。"
+    "text": "中国很早就发展出大规模人工孵化，用炕孵、缸孵等方法控温，一处孵坊可孵数万枚蛋，温度全凭师傅的经验掌握。",
+    "src": [
+     {
+      "title": "俄克拉何马州立大学推广站：Artificial Incubation",
+      "url": "https://extension.okstate.edu/fact-sheets/artificial-incubation.html"
+     }
+    ]
    },
    {
     "title": "稻田养鸭",
-    "text": "鸭子在稻田里吃虫除草，粪便肥田，稻鸭共生是明清江南生态农业的典型做法。"
+    "text": "在稻田里放鸭，鸭子吃虫除草、粪便肥田。这种稻鸭共养约600年前已见于中国记载，苏南、珠三角等稻区一直延续，今天的“稻鸭共作”由此发展而来。",
+    "src": [
+     {
+      "title": "National Geographic：稻鸭共养约600年前已见于中国记载",
+      "url": "https://www.nationalgeographic.com/culture/article/want-cleaner-rice-paddies--consider-ducks"
+     }
+    ]
    },
    {
-    "title": "放鸭与鸭行",
-    "text": "南方水乡赶着鸭群沿河放牧，形成孵坊、鸭农、鸭行分工合作的行业。"
+    "title": "放鸭与鸭鱼混养",
+    "text": "鸭子在水多的地方格外多，中国是养鸭最多的国家之一；稻子收割后，成群的鸭子被赶到田里拾食。华东地区还形成了把养鸭和养鱼结合在一起的“鸭鱼混养”系统，是小农综合养殖的典型。",
+    "src": [
+     {
+      "title": "FAO：Livestock Systems—Ducks（鸭群被运到收割后的稻田）",
+      "url": "https://www.fao.org/livestock-systems/global-distributions/ducks/en/"
+     },
+     {
+      "title": "FAO（缪为民）：Distribution and Characteristics of Duck-Fish Farming Systems in Eastern China（2010）",
+      "url": "https://www.fao.org/docrep/013/al672e/al672e00.pdf"
+     }
+    ]
    },
    {
     "title": "填鸭",
-    "text": "出栏前十几天把饲料团直接填进鸭子嘴里，让鸭子快速长膘，皮下脂肪均匀，烤出来皮脆肉嫩。北京鸭就是这样育成的专用品种。"
+    "text": "出栏前把饲料团直接填进鸭子嘴里，让鸭子快速长膘、皮下脂肪均匀，烤出来皮脆肉嫩。北京鸭就是在京郊用这种方法育成的专用品种，后来远渡欧美，又以樱桃谷鸭的名字“回家”。",
+    "src": [
+     {
+      "title": "北京旅游网：北京鸭与填鸭",
+      "url": "https://www.visitbeijing.com.cn/article/47QmQqD8TlB"
+     },
+     {
+      "title": "中新网：全聚德与北京鸭的来历",
+      "url": "https://www.chinanews.com/sh/2025/09-08/10478488.shtml"
+     },
+     {
+      "title": "中国社会科学网：侯水生院士谈北京鸭与樱桃谷鸭",
+      "url": "https://www.cssn.cn/ztzl/yyxc/kjzg/sdkp/news/202406/t20240625_5760971.shtml"
+     }
+    ]
    }
   ],
   "milestones": [
@@ -1053,23 +1089,67 @@
   "techniques": [
    {
     "title": "四大家鱼混养",
-    "text": "鲢鱼吃浮游植物、鳙鱼吃浮游动物，住在上层；草鱼吃草、青鱼吃螺蚌，住在中下层。四种鱼放在一个塘里，互不争食，充分利用水体。"
+    "text": "青鱼、草鱼、鲢鱼、鳙鱼食性和栖息习性不同：鲢、鳙滤食水中的浮游生物，草鱼吃草，青鱼栖息在水的中下层、主要吃螺蛳和蚌蚬。四种鱼放在一个塘里，能充分利用天然饵料和水域空间，因此成了中国传统的养殖鱼类。",
+    "src": [
+     {
+      "title": "买购网：中国四大家鱼（食性与栖息习性不同，适合混养）",
+      "url": "https://www.maigoo.com/top/416998.html"
+     },
+     {
+      "title": "养殖与饲料：池塘主养鳙（鳙滤食浮游生物）",
+      "url": "https://chinayzsl.hzau.edu.cn/__local/2/F6/AB/EE9D05B95656AF1A31A35FF889A_C3843326_75BD9.pdf?e=..pdf"
+     }
+    ]
    },
    {
     "title": "捞苗与鱼苗业",
-    "text": "四大家鱼在池塘里不能自然产卵，古人每年到长江捞取野生鱼苗，宋代已形成专门转运鱼苗的行业。1958年人工繁殖成功后，才摆脱了对江苗的依赖。"
+    "text": "四大家鱼在池塘里不能自然产卵，古人每年到长江捞取野生鱼苗，宋代已形成专门转运鱼苗的行业。1958年人工繁殖成功后，才摆脱了对江苗的依赖。",
+    "src": [
+     {
+      "title": "周密《癸辛杂识》"
+     },
+     {
+      "title": "刘筠：家鱼人工繁殖研究工作的现状与展望（水产学报1965）",
+      "url": "https://china-fishery.com/scxuebao/article/pdf/19650305"
+     },
+     {
+      "title": "FAO：中国1958年用激素实现主要养殖鲤科鱼人工繁殖",
+      "url": "https://www.fao.org/4/X5686E/x5686e06.htm"
+     }
+    ]
    },
    {
     "title": "桑基鱼塘",
-    "text": "挖塘养鱼，塘泥堆在塘边作基种桑；桑叶喂蚕，蚕沙喂鱼，塘泥又肥桑，形成循环。珠三角还有蔗基、果基鱼塘。"
+    "text": "挖塘养鱼，塘泥堆在塘边作基种桑；桑叶喂蚕，蚕沙喂鱼，塘泥又肥桑，形成循环。珠三角的桑基鱼塘兴起于明初、盛于清中叶，太湖南岸的湖州也有悠久传统。",
+    "src": [
+     {
+      "title": "吴建新：从生态美学视角研究桑基鱼塘（中国社会科学网）",
+      "url": "https://www.cssn.cn/ztzl/jzz/rwln/wh/lnfw1/202209/t20220923_5541481.shtml"
+     }
+    ]
    },
    {
     "title": "鸬鹚捕鱼",
-    "text": "唐代已有驯养鸬鹚、水獭帮助捕鱼的记载，鸬鹚捕鱼一直延续到今天。"
+    "text": "杜甫在夔州写下“家家养乌鬼，顿顿食黄鱼”，后人多把“乌鬼”解释为鸬鹚。渔民在鸬鹚脖子上套环，让它捉了鱼吞不下，再从它嘴里取鱼。",
+    "src": [
+     {
+      "title": "杜甫《戏作俳谐体遣闷二首》"
+     }
+    ]
    },
    {
     "title": "筏式养殖与稻渔共生",
-    "text": "在海上用浮筏吊养海带、贝类，在稻田里养鱼、养虾、养蟹，一块水面或田地同时产出粮食和水产，是现代水产养殖的两大特色。"
+    "text": "20世纪50年代，中国在海上用浮筏吊养海带，掀起第一次海水养殖浪潮；在稻田里同时种稻、养小龙虾的“稻虾共作”，2018年已占小龙虾养殖面积的四分之三。一块水面或田地同时产出粮食和水产。",
+    "src": [
+     {
+      "title": "创新与融合：20世纪50年代中国海带养殖技术体系的建立",
+      "url": "https://search.napstic.cn/literature/periodical/010gjny202402001"
+     },
+     {
+      "title": "现代食品科技：2018年稻虾综合种养占小龙虾养殖面积75.1%",
+      "url": "https://xdspkj.ijournals.cn/xdspkj/article/pdf/20200341"
+     }
+    ]
    }
   ],
   "milestones": [
