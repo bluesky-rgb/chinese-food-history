@@ -27,7 +27,7 @@
 - [清](docs/eras/08-qing.md)（1644—1912年）：59 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：15 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：42 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：43 条
 
 **按类别**
 
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：26 条
 - [饮品](docs/categories/drinks.md)：33 条
 - [器具与习惯](docs/categories/customs.md)：39 条
-- [名菜与小吃](docs/categories/dishes.md)：59 条
+- [名菜与小吃](docs/categories/dishes.md)：60 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 297 条按年代排列
+- [总时间线](docs/timeline.md)：全部 298 条按年代排列
 - [外来食物一览](docs/imports.md)：63 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -198,6 +198,7 @@ scripts/expand54.py  第五十四次扩充：冻梨与东北冻货（备查）
 scripts/expand55.py  第五十五次扩充：徽州毛豆腐、武昌鱼（备查）
 scripts/expand56.py  第五十六次扩充：莜面、平遥牛肉（备查）
 scripts/expand57.py  第五十七次扩充：折耳根、岐山臊子面（备查）
+scripts/expand58.py  第五十八次扩充：天水麻辣烫（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
