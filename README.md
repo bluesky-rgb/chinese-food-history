@@ -43,11 +43,11 @@
 **畜牧与养殖**
 
 - [猪](docs/husbandry/pig.md)：13 个节点，5 项技术
-- [牛](docs/husbandry/cattle.md)：9 个节点，5 项技术
+- [牛](docs/husbandry/cattle.md)：10 个节点，5 项技术
 - [羊](docs/husbandry/sheep.md)：7 个节点，3 项技术
-- [马](docs/husbandry/horse.md)：9 个节点，5 项技术
+- [马](docs/husbandry/horse.md)：11 个节点，5 项技术
 - [家禽](docs/husbandry/poultry.md)：9 个节点，4 项技术
-- [鱼与水产](docs/husbandry/fish.md)：13 个节点，5 项技术
+- [鱼与水产](docs/husbandry/fish.md)：14 个节点，5 项技术
 - [蜜蜂](docs/husbandry/bee.md)：5 个节点，4 项技术
 - [驴](docs/husbandry/donkey.md)：6 个节点，3 项技术
 - [骆驼](docs/husbandry/camel.md)：7 个节点，3 项技术
@@ -203,6 +203,7 @@ scripts/expand59.py  第五十九次扩充：居延汉简里的戍卒口粮（�
 scripts/expand60.py  第六十次扩充：睡虎地秦简《仓律》的口粮标准（备查）
 scripts/expand61.py  第六十一次扩充：《传食律》里的公务伙食标准（备查）
 scripts/expand62.py  第六十二次扩充：《二年律令》里的赐食、赐酒与脯肉禁令（备查）
+scripts/review56.py  第五十六次复核：马、牛、鱼补秦汉简牍（马禖、马料、牛刍、禁渔期）（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
