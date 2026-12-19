@@ -21,7 +21,7 @@
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：23 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：15 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：17 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：19 条
 - [宋](docs/eras/06-song.md)（960—1279年）：32 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：33 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：59 条
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：21 条
 - [调味](docs/categories/seasonings.md)：26 条
 - [饮品](docs/categories/drinks.md)：33 条
-- [器具与习惯](docs/categories/customs.md)：41 条
+- [器具与习惯](docs/categories/customs.md)：43 条
 - [名菜与小吃](docs/categories/dishes.md)：60 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 302 条按年代排列
+- [总时间线](docs/timeline.md)：全部 304 条按年代排列
 - [外来食物一览](docs/imports.md)：63 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -206,6 +206,7 @@ scripts/expand62.py  第六十二次扩充：《二年律令》里的赐食、�
 scripts/review56.py  第五十六次复核：马、牛、鱼补秦汉简牍（马禖、马料、牛刍、禁渔期）（备查）
 scripts/review57.py  第五十七次复核：马料、牛刍换用带简号释文与侯旭东研究（备查）
 scripts/review58.py  第五十八次复核：猪、家禽补里耶秦简（备查）
+scripts/expand63.py  第六十三次扩充：交河郡市估案、敦煌寺院的饮食账（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
