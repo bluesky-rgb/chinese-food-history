@@ -221,6 +221,7 @@ scripts/review62.py  第六十二次复核：粮票、粮票取消、小龙虾�
 scripts/review63.py  第六十三次复核：皮蛋、月饼、胡饼补证改写（备查）
 scripts/review64.py  第六十四次复核：馕、东北酸菜、朝鲜族冷面补证改写（备查）
 scripts/review65.py  第六十五次复核：高粱、哈尔滨红肠与大列巴、外卖与线上买菜补证改写（备查）
+scripts/review66.py  第六十六次复核：壮族五色糯米饭补证改写（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
