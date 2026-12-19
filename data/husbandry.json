@@ -1918,13 +1918,17 @@
     "year": 150,
     "when": "东汉",
     "title": "姜岐养蜂",
-    "text": "姜岐在今甘肃天水收集野生蜂群集中饲养，还收了数百名徒弟，是有文献记载的最早养蜂人。",
+    "text": "东汉的姜岐在今甘肃天水收集野生蜂群，放在山中固定的地方成群饲养，是有文献记载的第一位中国养蜂人，被称为“中国养蜂鼻祖”；他还收徒传授，徒弟最多时有三百多人。这标志着人工养蜂技术的萌芽。",
     "place": "甘肃天水",
     "lng": 105.7,
     "lat": 34.58,
     "src": [
      {
       "title": "皇甫谧《高士传》"
+     },
+     {
+      "title": "科技日报 2024-12-13：东汉姜岐是有文献记载的“第一名中华养蜂者”",
+      "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/kjwzb/images/2024-12/13/03/KJWZB2024121303.pdf"
      }
     ]
    },
@@ -2151,6 +2155,10 @@
      {
       "title": "澎湃新闻：家驴来自哪？中国科研团队为全球驴“寻祖认宗”",
       "url": "https://www.thepaper.cn/newsDetail_forward_10394696"
+     },
+     {
+      "title": "Wang et al. 2020, Nature Communications：Donkey genomes provide new insights into domestication and selection for coat color",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723042"
      }
     ]
    },
@@ -2488,7 +2496,7 @@
     "year": 1637,
     "when": "1637年成书，1837年译成法文",
     "title": "《天工开物》养蚕法传到欧洲",
-    "text": "宋应星《天工开物》1637年刊行，其中《乃服》卷详细记载了养蚕、缫丝、织造的方法。1837年，法国汉学家儒莲把它和《授时通考》的蚕桑部分译成法文，当年就有意大利文、德文译本，次年又有英文、俄文译本。当时欧洲蚕病流行、生丝大幅减产，这些中国养蚕防病的经验影响很大；达尔文称这部译著为权威著作。",
+    "text": "宋应星《天工开物》1637年刊行，其中《乃服》卷详细记载了养蚕、缫丝、织造的方法。1837年，法国汉学家儒莲把它和《授时通考》的蚕桑部分译成法文，此后三年内陆续出了意大利文、德文、英文、俄文译本。当时欧洲蚕病流行、生丝大幅减产，这些中国养蚕防病的经验影响很大；达尔文称这部译著为权威著作。",
     "place": "江西奉新（宋应星故乡）",
     "lng": 115.38,
     "lat": 28.7,
@@ -2496,6 +2504,14 @@
      {
       "title": "豆瓣：《天工开物》版本与儒莲1837年译本对欧洲蚕业的影响",
       "url": "https://book.douban.com/subject/3177398/"
+     },
+     {
+      "title": "马普科学史研究所：Western scholars’ study of science and technology of silk in China（儒莲1837年《桑蚕辑要》法译、三年内四种译本、达尔文视为权威）",
+      "url": "https://mpiwg-berlin.mpg.de/research/projects/western-scholars%E2%80%99-study-science-and-technology-silk-china"
+     },
+     {
+      "title": "Internet Archive：儒莲《Résumé des principaux traités chinois sur la culture des mûriers et l'éducation des vers à soie》（巴黎，1837）",
+      "url": "https://archive.org/details/rsumdesprinc1837juli"
      }
     ]
    },
@@ -2951,7 +2967,7 @@
     "year": -4000,
     "when": "距今约8000—3600年",
     "title": "渭河流域的野生水牛",
-    "text": "陕西渭河流域7处考古遗址出土的水牛骨骼，年代在距今8000至3600年之间。2008年发表的古DNA研究显示，这些古代水牛与现代家水牛并没有直接的祖先关系，说明中国古代曾生活着一种如今已灭绝的本土野生水牛（圣水牛）。",
+    "text": "陕西渭河流域7处考古遗址出土的水牛骨骼，年代在距今8000至3600年之间。2008年发表的古DNA研究显示，这些古代水牛与现代家水牛并没有直接的祖先关系，说明中国古代曾生活着一种如今已灭绝的本土野生水牛——短角的圣水牛。它在新石器时代和青铜时代从云南到河南北部都有分布，可能一直存活到公元前1200年前后；2025年殷墟王陵区祭祀坑里还清理出圣水牛骨骼，同坑的野生动物有的挂着铜铃，研究者认为是商王园囿中饲养的。",
     "place": "陕西渭河流域",
     "lng": 108.9,
     "lat": 34.3,
@@ -2959,6 +2975,14 @@
      {
       "title": "Yang et al.：Wild or domesticated: DNA analysis of ancient water buffalo remains from north China",
       "url": "https://pure.york.ac.uk/portal/en/publications/wild-or-domesticated-dna-analysis-of-ancient-water-buffalo-remain/"
+     },
+     {
+      "title": "Wikipedia：Bubalus mephistopheles（圣水牛分布与灭绝年代）",
+      "url": "https://en.wikipedia.org/wiki/Bubalus_mephistopheles"
+     },
+     {
+      "title": "环球网：殷墟王陵区发现我国最早人工饲养野生动物群（含圣水牛）",
+      "url": "https://tech.huanqiu.com/article/4PvLaIJYQoA"
      }
     ]
    },

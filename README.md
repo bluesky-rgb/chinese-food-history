@@ -229,6 +229,7 @@ scripts/review70.py  第七十次复核：羊、马专题早期节点补证（�
 scripts/review71.py  第七十一次复核：少牢用羊、天马与苜蓿、茶马互市补证（备查）
 scripts/review72.py  第七十二次复核：舒凫舒雁、养鱼经、捞苗养家鱼、鸬鹚捕鱼补证（备查）
 scripts/review73.py  第七十三次复核：殷墟家鸡、人工孵化、稻田养鸭、北京鸭、桑基鱼塘、海带补证（备查）
+scripts/review74.py  第七十四次复核：姜岐养蜂、家驴寻祖、儒莲译本、圣水牛补证（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
