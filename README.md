@@ -20,8 +20,8 @@
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：23 条
-- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：15 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：19 条
+- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：17 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：21 条
 - [宋](docs/eras/06-song.md)（960—1279年）：35 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：36 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：62 条
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：26 条
 - [饮品](docs/categories/drinks.md)：35 条
 - [器具与习惯](docs/categories/customs.md)：47 条
-- [名菜与小吃](docs/categories/dishes.md)：62 条
+- [名菜与小吃](docs/categories/dishes.md)：66 条
 
 **畜牧与养殖**
 
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 316 条按年代排列
-- [外来食物一览](docs/imports.md)：66 条
+- [总时间线](docs/timeline.md)：全部 320 条按年代排列
+- [外来食物一览](docs/imports.md)：67 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -231,6 +231,7 @@ scripts/review72.py  第七十二次复核：舒凫舒雁、养鱼经、捞苗�
 scripts/review73.py  第七十三次复核：殷墟家鸡、人工孵化、稻田养鸭、北京鸭、桑基鱼塘、海带补证（备查）
 scripts/review74.py  第七十四次复核：姜岐养蜂、家驴寻祖、儒莲译本、圣水牛补证（备查）
 scripts/review75.py  第七十五次复核：西方蜜蜂、进口兔头、可持续猎鹿、水牛基因组补证（备查）
+scripts/expand71.py  第七十一次扩充：莼羹鲈脍、馓子、槐叶冷淘、饆饠（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
