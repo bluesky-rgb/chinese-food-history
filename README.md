@@ -43,10 +43,10 @@
 **畜牧与养殖**
 
 - [猪](docs/husbandry/pig.md)：14 个节点，5 项技术
-- [牛](docs/husbandry/cattle.md)：10 个节点，5 项技术
+- [牛](docs/husbandry/cattle.md)：11 个节点，5 项技术
 - [羊](docs/husbandry/sheep.md)：7 个节点，3 项技术
 - [马](docs/husbandry/horse.md)：11 个节点，5 项技术
-- [家禽](docs/husbandry/poultry.md)：10 个节点，4 项技术
+- [家禽](docs/husbandry/poultry.md)：11 个节点，4 项技术
 - [鱼与水产](docs/husbandry/fish.md)：14 个节点，5 项技术
 - [蜜蜂](docs/husbandry/bee.md)：5 个节点，4 项技术
 - [驴](docs/husbandry/donkey.md)：6 个节点，3 项技术
@@ -214,6 +214,7 @@ scripts/expand67.py  第六十七次扩充：《救荒本草》、李渔《闲�
 scripts/expand68.py  第六十八次扩充：《醒园录》（备查）
 scripts/expand69.py  第六十九次扩充：机器面粉厂、冠生园（备查）
 scripts/expand70.py  第七十次扩充：可口可乐重返中国、火腿肠（备查）
+scripts/review59.py  第五十九次复核：牛补中国荷斯坦牛、家禽补国产白羽肉鸡（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
