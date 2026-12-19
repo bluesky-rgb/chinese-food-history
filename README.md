@@ -226,6 +226,7 @@ scripts/review67.py  第六十七次复核：猪专题早期节点补证（家�
 scripts/review68.py  第六十八次复核：猪专题贾湖、梅山猪、非洲猪瘟等节点补证（备查）
 scripts/review69.py  第六十九次复核：牛专题黄牛传入、牢、曲辕犁补证（备查）
 scripts/review70.py  第七十次复核：羊、马专题早期节点补证（备查）
+scripts/review71.py  第七十一次复核：少牢用羊、天马与苜蓿、茶马互市补证（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
