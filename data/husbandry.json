@@ -1972,7 +1972,7 @@
     "year": 1912,
     "when": "1912—1913年",
     "title": "引进西方蜜蜂",
-    "text": "1912年安徽有人从美国带回5群意大利蜜蜂饲养，1913年福建张品南从日本引进西方蜜蜂，这是中国饲养西方蜜蜂的开端。1917—1931年间进口了约30万群，活框蜂箱、摇蜜机等新式蜂具也随之普及。",
+    "text": "1912年安徽有人从美国带回5群意大利蜜蜂饲养，1913年福建张品南从日本引进西方蜜蜂，这是中国饲养西方蜜蜂的开端。此后天津、北京的试验农场也相继引进，民国时期从日本等地进口了约30万群意大利蜜蜂，活框蜂箱、摇蜜机等新式蜂具和养蜂书刊随之普及。西方蜜蜂产蜜多，但在它密集的地方逐渐取代了本土的中华蜜蜂。",
     "place": "河北、北京",
     "lng": 116.4,
     "lat": 39.9,
@@ -1980,8 +1980,17 @@
      {
       "title": "徐祖荫等：中国养蜂的历史（玉川大学，1994）",
       "url": "https://tamagawa.repo.nii.ac.jp/record/995/files/15-1_1994_025-028_Xu.pdf"
+     },
+     {
+      "title": "生物多样性相关研究：引进西方蜜蜂对中华蜜蜂的危害（中蜂分布区缩小）",
+      "url": "https://www.sciengine.com/doi/pdf/6ADC414F13C846C983E3A889C950C3EB"
+     },
+     {
+      "title": "China Daily：Flight of the bumblebee（天津、北京试验农场引进西方蜜蜂，从日本进口近30万群意蜂）",
+      "url": "https://covid-19.chinadaily.com.cn/life/2012-02/27/content_14697875.htm"
      }
-    ]
+    ],
+    "note": "大规模进口的年代，徐祖荫等记为1917—1931年，《中国日报》记为1928—1932年。"
    },
    {
     "year": 2000,
@@ -2690,7 +2699,7 @@
     "year": 2016,
     "when": "2016年前后",
     "title": "进口兔头",
-    "text": "四川人爱吃麻辣兔头，需求大到国内养殖场供应不足。据法新社2016年报道，成都一家年销售800多万个兔头的企业，近两成兔头要从意大利、法国进口；法国2014年向中国出口兔肉和其他可食部位166吨，还有法国企业同意向四川养殖场提供种兔。",
+    "text": "四川人爱吃麻辣兔头，需求大到国内养殖场供应不足。据法新社2016年报道，成都一家年销售800多万个兔头的企业，近两成兔头要从意大利、法国进口；法国2014年向中国出口兔肉和其他可食部位166吨，还有法国企业同意向四川养殖场提供种兔。据四川农村日报2023年报道，四川人一年吃掉2亿多只兔子、3亿个兔头，本省年出栏家兔约1.7亿只仍不够，每年还要从山东、河南、河北、江苏等省购进兔肉。",
     "place": "四川成都",
     "lng": 104.07,
     "lat": 30.67,
@@ -2698,6 +2707,10 @@
      {
       "title": "中央社（法新社）：四川人爱兔头，法国分商机",
       "url": "https://www.cna.com.tw/news/acn/201612290327.aspx"
+     },
+     {
+      "title": "四川农村日报：四川年消费兔2亿只、兔头3亿个（2023）",
+      "url": "https://cbgc.scol.com.cn/news/3943488"
      }
     ]
    },
@@ -2810,7 +2823,7 @@
     "year": -1100,
     "when": "青铜时代",
     "title": "关中的可持续猎鹿",
-    "text": "对陕西关中青铜时代枣树沟脑遗址梅花鹿遗骸的动物考古研究发现，当地人采取了可持续的猎鹿策略，没有把鹿群赶尽杀绝；但从更长的时段看，关中的梅花鹿数量和栖息地都在持续减少。这项研究2021年发表于《古物》（Antiquity）。",
+    "text": "对陕西关中青铜时代枣树沟脑遗址梅花鹿遗骸的动物考古研究发现，当地人采取了可持续的猎鹿策略，没有把鹿群赶尽杀绝；但从更长的时段看，关中的梅花鹿数量和栖息地都在持续减少。这项研究2021年发表于《古物》（Antiquity）。长江下游的浙江余姚田螺山新石器遗址也发现了类似的策略：先民专挑体型较大的个体、多猎雄鹿，既能多得肉，又能让鹿群延续，梅花鹿在那里作为主要肉食维持了近千年。",
     "place": "陕西关中",
     "lng": 108.5,
     "lat": 34.6,
@@ -2818,6 +2831,10 @@
      {
       "title": "Li et al. 2021, Antiquity：Sika deer in Bronze Age Guanzhong",
       "url": "https://www.cambridge.org/core/journals/antiquity/article/sika-deer-in-bronze-age-guanzhong-sustainable-wildlife-exploitation-in-ancient-china/013BA89948AF4DA281F410164E178CFC"
+     },
+     {
+      "title": "Zhang et al. 2022, Frontiers in Earth Science：田螺山遗址梅花鹿的可持续狩猎策略",
+      "url": "https://www.frontiersin.org/articles/10.3389/feart.2021.812910/full"
      }
     ],
     "note": "遗址在关中的具体位置，地图上仅作区域示意。"
@@ -3091,6 +3108,10 @@
      {
       "title": "网易号：与栽培水稻相伴的水牛是如何驯化的（NSR研究介绍）",
       "url": "https://www.163.com/dy/article/F66QOAQT0512TP34.html"
+     },
+     {
+      "title": "Luo et al. 2020, National Science Review：Understanding divergent domestication traits from the whole-genome sequencing of swamp- and river-buffalo populations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8289072"
      }
     ]
    }
