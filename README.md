@@ -216,6 +216,7 @@ scripts/expand69.py  第六十九次扩充：机器面粉厂、冠生园（备�
 scripts/expand70.py  第七十次扩充：可口可乐重返中国、火腿肠（备查）
 scripts/review59.py  第五十九次复核：牛补中国荷斯坦牛、家禽补国产白羽肉鸡（备查）
 scripts/review60.py  第六十次复核：猫补“城镇猫多过狗”（备查）
+scripts/review61.py  第六十一次复核：猕猴桃、螺蛳粉补证改写（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
