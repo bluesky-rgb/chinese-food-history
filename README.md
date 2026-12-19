@@ -19,11 +19,11 @@
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：25 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：26 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：18 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：23 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：24 条
 - [宋](docs/eras/06-song.md)（960—1279年）：36 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：36 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：37 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：62 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：16 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：21 条
 - [调味](docs/categories/seasonings.md)：27 条
 - [饮品](docs/categories/drinks.md)：36 条
-- [器具与习惯](docs/categories/customs.md)：49 条
+- [器具与习惯](docs/categories/customs.md)：52 条
 - [名菜与小吃](docs/categories/dishes.md)：68 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 326 条按年代排列
+- [总时间线](docs/timeline.md)：全部 329 条按年代排列
 - [外来食物一览](docs/imports.md)：68 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -235,6 +235,7 @@ scripts/expand71.py  第七十一次扩充：莼羹鲈脍、馓子、槐叶冷�
 scripts/expand72.py  第七十二次扩充：盐铁官营与盐铁会议、四川井盐（备查）
 scripts/expand73.py  第七十三次扩充：酥山、胡姬酒肆（备查）
 scripts/expand74.py  第七十四次扩充：梁武帝断酒肉、素分茶与仿荤素菜（备查）
+scripts/expand75.py  第七十五次扩充：常平仓、含嘉仓、通州漕仓（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
