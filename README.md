@@ -225,6 +225,7 @@ scripts/review66.py  第六十六次复核：壮族五色糯米饭补证改写�
 scripts/review67.py  第六十七次复核：猪专题早期节点补证（家字、猪圈厕所、齐民要术、猪肉颂）（备查）
 scripts/review68.py  第六十八次复核：猪专题贾湖、梅山猪、非洲猪瘟等节点补证（备查）
 scripts/review69.py  第六十九次复核：牛专题黄牛传入、牢、曲辕犁补证（备查）
+scripts/review70.py  第七十次复核：羊、马专题早期节点补证（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
