@@ -24,7 +24,7 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：19 条
 - [宋](docs/eras/06-song.md)（960—1279年）：35 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：36 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：60 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：61 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：15 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：43 条
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：21 条
 - [调味](docs/categories/seasonings.md)：26 条
 - [饮品](docs/categories/drinks.md)：34 条
-- [器具与习惯](docs/categories/customs.md)：46 条
+- [器具与习惯](docs/categories/customs.md)：47 条
 - [名菜与小吃](docs/categories/dishes.md)：61 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 311 条按年代排列
+- [总时间线](docs/timeline.md)：全部 312 条按年代排列
 - [外来食物一览](docs/imports.md)：64 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -211,6 +211,7 @@ scripts/expand64.py  第六十四次扩充：汴京的正店与食店、临安�
 scripts/expand65.py  第六十五次扩充：蟹酿橙、《吴氏中馈录》（备查）
 scripts/expand66.py  第六十六次扩充：秃秃麻食（麻食、猫耳朵）（备查）
 scripts/expand67.py  第六十七次扩充：《救荒本草》、李渔《闲情偶寄·饮馔部》（备查）
+scripts/expand68.py  第六十八次扩充：《醒园录》（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
