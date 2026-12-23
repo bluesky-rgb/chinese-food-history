@@ -22,7 +22,7 @@
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：30 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：21 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：24 条
-- [宋](docs/eras/06-song.md)（960—1279年）：40 条
+- [宋](docs/eras/06-song.md)（960—1279年）：42 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：45 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：77 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：23 条
@@ -34,9 +34,9 @@
 - [主食](docs/categories/staples.md)：61 条
 - [肉食与水产](docs/categories/meat.md)：45 条
 - [蔬菜](docs/categories/vegetables.md)：33 条
-- [水果与坚果](docs/categories/fruits.md)：26 条
+- [水果与坚果](docs/categories/fruits.md)：27 条
 - [调味](docs/categories/seasonings.md)：29 条
-- [饮品](docs/categories/drinks.md)：40 条
+- [饮品](docs/categories/drinks.md)：41 条
 - [器具与习惯](docs/categories/customs.md)：74 条
 - [名菜与小吃](docs/categories/dishes.md)：79 条
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 387 条按年代排列
+- [总时间线](docs/timeline.md)：全部 389 条按年代排列
 - [外来食物一览](docs/imports.md)：79 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -265,6 +265,7 @@ scripts/expand100.py  第一百次扩充：隆庆开海与月港；充实“番�
 scripts/expand101.py  第一百零一次扩充：棚民与山地玉米、湖广填四川与移民的餐桌（备查）
 scripts/review77.py  第七十七次复查：第91—101次扩充条目地名与坐标（备查）
 scripts/expand102.py  第一百零二次扩充：闯关东与东北大粮仓、粘豆包与满族粘饽饽（备查）
+scripts/expand103.py  第一百零三次扩充：宋代饮子熟水渴水、蜜煎与果子；四司六局补出处（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
