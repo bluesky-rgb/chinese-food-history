@@ -290,6 +290,7 @@ scripts/expand122.py  第一百二十二次扩充：竹林七贤与饮酒之风�
 scripts/expand123.py  第一百二十三次扩充：东来顺与京城涮羊肉、战时粮政与米价（备查）
 scripts/expand124.py  第一百二十四次扩充：开国第一宴与四菜一汤、供销合作社（备查）
 scripts/expand125.py  第一百二十五次扩充：唐代榷盐（第五琦与刘晏）、唐代茶税的开征（备查）
+scripts/review80.py  第八十次复查：唐代榷盐条目时间表述（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
