@@ -25,9 +25,9 @@
 - [宋](docs/eras/06-song.md)（960—1279年）：39 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：42 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：72 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：20 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：21 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：51 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：53 条
 
 **按类别**
 
@@ -36,9 +36,9 @@
 - [蔬菜](docs/categories/vegetables.md)：33 条
 - [水果与坚果](docs/categories/fruits.md)：25 条
 - [调味](docs/categories/seasonings.md)：27 条
-- [饮品](docs/categories/drinks.md)：39 条
-- [器具与习惯](docs/categories/customs.md)：63 条
-- [名菜与小吃](docs/categories/dishes.md)：75 条
+- [饮品](docs/categories/drinks.md)：40 条
+- [器具与习惯](docs/categories/customs.md)：64 条
+- [名菜与小吃](docs/categories/dishes.md)：76 条
 
 **畜牧与养殖**
 
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 361 条按年代排列
-- [外来食物一览](docs/imports.md)：74 条
+- [总时间线](docs/timeline.md)：全部 364 条按年代排列
+- [外来食物一览](docs/imports.md)：76 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -250,6 +250,7 @@ scripts/expand86.py  第八十六次扩充：韩彦直《橘录》、陈仁玉�
 scripts/expand87.py  第八十七次扩充：丝瓜、苦瓜、向日葵与葵花籽（备查）
 scripts/expand88.py  第八十八次扩充：芒果、木薯（备查）
 scripts/expand89.py  第八十九次扩充：《养小录》、粥谱、《素食说略》（备查）
+scripts/expand90.py  第九十次扩充：棒冰与城市冷饮厂、每天一杯奶、三聚氰胺奶粉事件（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
