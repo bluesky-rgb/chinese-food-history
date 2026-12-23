@@ -25,7 +25,7 @@
 - [宋](docs/eras/06-song.md)（960—1279年）：36 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：38 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：65 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：16 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：18 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：48 条
 
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：21 条
 - [调味](docs/categories/seasonings.md)：27 条
 - [饮品](docs/categories/drinks.md)：37 条
-- [器具与习惯](docs/categories/customs.md)：54 条
+- [器具与习惯](docs/categories/customs.md)：56 条
 - [名菜与小吃](docs/categories/dishes.md)：71 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 336 条按年代排列
+- [总时间线](docs/timeline.md)：全部 338 条按年代排列
 - [外来食物一览](docs/imports.md)：68 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -239,6 +239,7 @@ scripts/expand75.py  第七十五次扩充：常平仓、含嘉仓、通州漕�
 scripts/expand76.py  第七十六次扩充：赫哲族全鱼宴、白族乳扇、苗侗腌鱼（备查）
 scripts/expand77.py  第七十七次扩充：马奶酒、黎族山兰稻与山兰酒（备查）
 scripts/expand78.py  第七十八次扩充：粥厂施粥、丁戊奇荒（备查）
+scripts/expand79.py  第七十九次扩充：田赋征实与粮食库券、1942年河南大饥荒（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
