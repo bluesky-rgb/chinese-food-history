@@ -26,7 +26,7 @@
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：51 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：85 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：28 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：23 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：25 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：58 条
 
 **按类别**
@@ -37,8 +37,8 @@
 - [水果与坚果](docs/categories/fruits.md)：28 条
 - [调味](docs/categories/seasonings.md)：36 条
 - [饮品](docs/categories/drinks.md)：47 条
-- [器具与习惯](docs/categories/customs.md)：86 条
-- [名菜与小吃](docs/categories/dishes.md)：88 条
+- [器具与习惯](docs/categories/customs.md)：87 条
+- [名菜与小吃](docs/categories/dishes.md)：89 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 433 条按年代排列
+- [总时间线](docs/timeline.md)：全部 435 条按年代排列
 - [外来食物一览](docs/imports.md)：86 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -288,6 +288,7 @@ scripts/expand120.py  第一百二十次扩充：崔浩《食经》、茶马互�
 scripts/expand121.py  第一百二十一次扩充：鉴真东渡的海粮、小豆、澧阳平原古稻田、陶寺美食政治（备查）
 scripts/expand122.py  第一百二十二次扩充：竹林七贤与饮酒之风、上巳曲水流觞、粮食食用增量法与代食品运动（备查）
 scripts/expand123.py  第一百二十三次扩充：东来顺与京城涮羊肉、战时粮政与米价（备查）
+scripts/expand124.py  第一百二十四次扩充：开国第一宴与四菜一汤、供销合作社（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
