@@ -24,8 +24,8 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：24 条
 - [宋](docs/eras/06-song.md)（960—1279年）：42 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：45 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：78 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：23 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：79 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：24 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：19 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：58 条
 
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：29 条
 - [饮品](docs/categories/drinks.md)：42 条
 - [器具与习惯](docs/categories/customs.md)：74 条
-- [名菜与小吃](docs/categories/dishes.md)：80 条
+- [名菜与小吃](docs/categories/dishes.md)：82 条
 
 **畜牧与养殖**
 
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 391 条按年代排列
-- [外来食物一览](docs/imports.md)：79 条
+- [总时间线](docs/timeline.md)：全部 393 条按年代排列
+- [外来食物一览](docs/imports.md)：81 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -267,6 +267,7 @@ scripts/review77.py  第七十七次复查：第91—101次扩充条目地名与
 scripts/expand102.py  第一百零二次扩充：闯关东与东北大粮仓、粘豆包与满族粘饽饽（备查）
 scripts/expand103.py  第一百零三次扩充：宋代饮子熟水渴水、蜜煎与果子；四司六局补出处（备查）
 scripts/expand104.py  第一百零四次扩充：盖碗茶、化隆人与兰州拉面（备查）
+scripts/expand105.py  第一百零五次扩充：天津起士林、凯司令与海派西点（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
