@@ -281,6 +281,7 @@ scripts/expand114.py  第一百一十四次扩充：稻香村、京八件与点�
 scripts/expand115.py  第一百一十五次扩充：六必居与京城酱园、槐茂与三和四美（备查）
 scripts/expand116.py  第一百一十六次扩充：镇江香醋与恒顺、阆中保宁醋（备查）
 scripts/expand117.py  第一百一十七次扩充：红曲（古田红曲与永春老醋）、佛山海天与广式豉油（备查）
+scripts/review79.py  第七十九次复查：第111—117次扩充条目核对，红曲条补出处（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）

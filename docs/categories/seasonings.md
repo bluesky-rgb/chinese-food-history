@@ -183,7 +183,7 @@
 
 > 注：也有人引三国王粲《七释》“瓜州红曲”论红曲更早，该研究认为证据不足；永春老醋“始于北宋初年”“曾为贡品”等说法多见于宣传材料，难以核实。
 
-出处：[中草药（2017）：红曲起源再研考——古田红曲始于开元二十八年之前](https://www.tiprpress.com/zcy/article/abstract/20171332)；[中国药学杂志（2024）：红曲的本草考证——产地、原料、制法与《天工开物》](https://castjournals.cast.org.cn/joweb/zgyxzz/EN/PDF/10.11669/cpj.2024.21.013)；[澎湃新闻：红曲霉与红曲酒、红腐乳、永春红曲醋、王粲《七释》](https://m.thepaper.cn/baijiahao_9707458)；[买购网：永春老醋——糯米红曲芝麻、陈酿三年以上、2009年地理标志保护](https://www.maigoo.com/citiao/50415.html)；[携程游记：永春老醋与老醋猪脚等名菜](https://you.ctrip.com/travels/2661/3998407.html)
+出处：[中草药（2017）：红曲起源再研考——古田红曲始于开元二十八年之前](https://www.tiprpress.com/zcy/article/abstract/20171332)；[中国药学杂志（2024）：红曲的本草考证——产地、原料、制法与《天工开物》](https://castjournals.cast.org.cn/joweb/zgyxzz/EN/PDF/10.11669/cpj.2024.21.013)；[澎湃新闻：红曲霉与红曲酒、红腐乳、永春红曲醋、王粲《七释》](https://m.thepaper.cn/baijiahao_9707458)；[买购网：永春老醋——糯米红曲芝麻、陈酿三年以上、2009年地理标志保护](https://www.maigoo.com/citiao/50415.html)；[携程游记：永春老醋与老醋猪脚等名菜](https://you.ctrip.com/travels/2661/3998407.html)；[食品科学（2008）：红曲古称丹曲，是我国允许使用的食用色素之一](https://www.sciengine.com/doi/pdfView/455E44A05A6B413AA933FA3EB957D693)；[Wikipedia：Red yeast rice（红曲米呈红紫色）](https://en.wikipedia.org/wiki/Red_yeast_rice)
 
 ## 宋
 
