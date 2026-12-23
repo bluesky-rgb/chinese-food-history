@@ -22,8 +22,8 @@
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：28 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：20 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：24 条
-- [宋](docs/eras/06-song.md)（960—1279年）：38 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：39 条
+- [宋](docs/eras/06-song.md)（960—1279年）：39 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：41 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：68 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：20 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
@@ -33,8 +33,8 @@
 
 - [主食](docs/categories/staples.md)：54 条
 - [肉食与水产](docs/categories/meat.md)：43 条
-- [蔬菜](docs/categories/vegetables.md)：31 条
-- [水果与坚果](docs/categories/fruits.md)：23 条
+- [蔬菜](docs/categories/vegetables.md)：33 条
+- [水果与坚果](docs/categories/fruits.md)：24 条
 - [调味](docs/categories/seasonings.md)：27 条
 - [饮品](docs/categories/drinks.md)：39 条
 - [器具与习惯](docs/categories/customs.md)：62 条
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 353 条按年代排列
-- [外来食物一览](docs/imports.md)：69 条
+- [总时间线](docs/timeline.md)：全部 356 条按年代排列
+- [外来食物一览](docs/imports.md)：72 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -247,6 +247,7 @@ scripts/expand83.py  第八十三次扩充：农副产品提价与街头小食�
 scripts/expand84.py  第八十四次扩充：《南方草木状》与黄猄蚁护柑、石崇王恺斗富（备查）
 scripts/expand85.py  第八十五次扩充：壶中古酒、漆耳杯与“君幸酒”（备查）
 scripts/expand86.py  第八十六次扩充：韩彦直《橘录》、陈仁玉《菌谱》（备查）
+scripts/expand87.py  第八十七次扩充：丝瓜、苦瓜、向日葵与葵花籽（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
