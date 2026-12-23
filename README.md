@@ -24,8 +24,8 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：27 条
 - [宋](docs/eras/06-song.md)（960—1279年）：47 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：51 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：84 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：24 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：85 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：25 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：20 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：58 条
 
@@ -35,7 +35,7 @@
 - [肉食与水产](docs/categories/meat.md)：46 条
 - [蔬菜](docs/categories/vegetables.md)：33 条
 - [水果与坚果](docs/categories/fruits.md)：28 条
-- [调味](docs/categories/seasonings.md)：32 条
+- [调味](docs/categories/seasonings.md)：34 条
 - [饮品](docs/categories/drinks.md)：43 条
 - [器具与习惯](docs/categories/customs.md)：82 条
 - [名菜与小吃](docs/categories/dishes.md)：87 条
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 413 条按年代排列
+- [总时间线](docs/timeline.md)：全部 415 条按年代排列
 - [外来食物一览](docs/imports.md)：86 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -279,6 +279,7 @@ scripts/expand112.py  第一百一十二次扩充：高濂遵生八笺饮馔服�
 scripts/expand113.py  第一百一十三次扩充：上海三角地菜场与近代室内菜场、北京四大菜市场（备查）
 scripts/expand114.py  第一百一十四次扩充：稻香村、京八件与点心匣子（备查）
 scripts/expand115.py  第一百一十五次扩充：六必居与京城酱园、槐茂与三和四美（备查）
+scripts/expand116.py  第一百一十六次扩充：镇江香醋与恒顺、阆中保宁醋（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
