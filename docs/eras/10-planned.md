@@ -6,7 +6,7 @@
 
 ← [民国](09-republic.md) · [返回目录](../../README.md) · [改革开放以来](11-reform.md) →
 
-本期条目：主食 4，肉食与水产 3，蔬菜 1，水果与坚果 1，调味 1，饮品 2，器具与习惯 3，名菜与小吃 3，共 18 条。
+本期条目：主食 4，肉食与水产 3，蔬菜 1，水果与坚果 1，调味 1，饮品 2，器具与习惯 4，名菜与小吃 3，共 19 条。
 
 ## 主食
 
@@ -129,6 +129,16 @@
 出处：[新浪（中国国家地理）：拉萨甜茶馆的世俗欢乐（按磅售卖、甜茶馆里的生活）](https://news.sina.cn/2019-07-15/detail-ihytcitm2069608.d.html?vt=4)；[新浪（中国西藏新闻网）：老光明岗琼甜茶馆里的故事和情怀（47年老店、按杯售卖）](https://news.sina.cn/znl/2024-05-02/detail-inatvrnz3538096.d.html)；[去哪儿网点评：老光明岗琼甜茶馆（甜茶的做法、藏面）](https://touch.travel.qunar.com/comment/5648099)
 
 ## 器具与习惯
+
+### 爱国卫生运动与“除四害”
+
+*1952年发起；1958年2月中共中央、国务院发出《关于除四害讲卫生的指示》 · 本土 · 地点：全国（上海等地）*
+
+1952年朝鲜战争期间，中国政府指控美军在朝鲜和中国东北等地投放带菌昆虫，3月成立中央防疫委员会，发动群众灭蝇、灭蚊、灭鼠、清理环境，并在年底改称中央爱国卫生运动委员会，这场群众性卫生运动从此叫“爱国卫生运动”。它深入到吃饭这件日常小事：志愿军的个人卫生条约里就有“我保证饭前烫碗、筷和洗手”。1958年2月，中共中央、国务院发出《关于除四害讲卫生的指示》，要求在10年或更短时间内消灭苍蝇、蚊子、老鼠、麻雀；运动起初为了减少疾病、提高粮食产量，后来成了必须完成的政治任务，各地层层加码，上海一度提出一年内消灭“七害”，变成室内外洁、厨房洁、厕所洁的“三洁”城市。后来麻雀被臭虫代替，臭虫又换成蟑螂。自1989年起每年4月为“爱国卫生月”，此后又陆续开展卫生城镇创建、厕所革命等工作。
+
+> 注：关于美军在朝鲜战争中使用细菌武器的指控，美国政府当时一再否认；研究者莱滕伯格（Leitenberg）等依据1998年公开的苏联档案认为指控系捏造，也有学者（如Endicott、Hagerman）持相反看法。
+
+出处：[中国共产党新闻网（解放日报）：爱国卫生运动的起源与“饭前烫碗筷”条约](https://cpc.people.com.cn/n1/2022/1005/c443712-32539626.html)；[澎湃新闻：10张老画报看爱国卫生运动（1952年更名、1958年除四害指示、四害的变化）](https://m.thepaper.cn/newsDetail_forward_26966390)；[澎湃新闻：说说60年前的“除四害”运动](https://m.thepaper.cn/newsDetail_forward_7914407)；[网易新闻：上海“七无”“三洁”城市目标与层层加码](https://c.m.163.com/news/a/L2ME7B4605567CQC.html)；[人民政协网：自1989年起每年4月为爱国卫生月](https://www.rmzxw.com.cn/c/2020-04-08/2552034.shtml)；[chineseposters.net：Patriotic Health Campaign (1952)](https://chineseposters.net/themes/patriotic-health-campaign)；[威尔逊中心数字档案：朝鲜战争细菌战指控（美方否认、苏联档案）](https://digitalarchive.wilsoncenter.org/topics/korean-war-biological-warfare-allegations)；[约克大学（Endicott、Hagerman）：United States Biological Warfare during the Korean War](https://www.yorku.ca/sendicot/ReplytoColCrane.htm)
 
 ### 统购统销
 
