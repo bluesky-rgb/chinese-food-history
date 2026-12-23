@@ -27,7 +27,7 @@
 - [清](docs/eras/08-qing.md)（1644—1912年）：68 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：20 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：49 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：51 条
 
 **按类别**
 
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：21 条
 - [调味](docs/categories/seasonings.md)：27 条
 - [饮品](docs/categories/drinks.md)：38 条
-- [器具与习惯](docs/categories/customs.md)：58 条
+- [器具与习惯](docs/categories/customs.md)：60 条
 - [名菜与小吃](docs/categories/dishes.md)：74 条
 
 **畜牧与养殖**
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 345 条按年代排列
-- [外来食物一览](docs/imports.md)：68 条
+- [总时间线](docs/timeline.md)：全部 347 条按年代排列
+- [外来食物一览](docs/imports.md)：69 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -243,6 +243,7 @@ scripts/expand79.py  第七十九次扩充：田赋征实与粮食库券、1942�
 scripts/expand80.py  第八十次扩充：豆汁儿、胡辣汤、生煎馒头（备查）
 scripts/expand81.py  第八十一次扩充：饵块与腾冲大救驾、三鲜豆皮（备查）
 scripts/expand82.py  第八十二次扩充：光禄寺与尚膳监、清宫御茶膳房与膳底档（备查）
+scripts/expand83.py  第八十三次扩充：农副产品提价与街头小食店、超市进入中国（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
