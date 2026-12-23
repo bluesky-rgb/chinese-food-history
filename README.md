@@ -17,7 +17,7 @@
 
 **按时期**
 
-- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
+- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：16 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：28 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：20 条
@@ -32,12 +32,12 @@
 **按类别**
 
 - [主食](docs/categories/staples.md)：56 条
-- [肉食与水产](docs/categories/meat.md)：44 条
+- [肉食与水产](docs/categories/meat.md)：45 条
 - [蔬菜](docs/categories/vegetables.md)：33 条
 - [水果与坚果](docs/categories/fruits.md)：25 条
 - [调味](docs/categories/seasonings.md)：28 条
 - [饮品](docs/categories/drinks.md)：40 条
-- [器具与习惯](docs/categories/customs.md)：64 条
+- [器具与习惯](docs/categories/customs.md)：65 条
 - [名菜与小吃](docs/categories/dishes.md)：76 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 366 条按年代排列
+- [总时间线](docs/timeline.md)：全部 368 条按年代排列
 - [外来食物一览](docs/imports.md)：76 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -252,6 +252,7 @@ scripts/expand88.py  第八十八次扩充：芒果、木薯（备查）
 scripts/expand89.py  第八十九次扩充：《养小录》、粥谱、《素食说略》（备查）
 scripts/expand90.py  第九十次扩充：棒冰与城市冷饮厂、每天一杯奶、三聚氰胺奶粉事件（备查）
 scripts/expand91.py  第九十一次扩充：“地沟油”整治、“瘦肉精”与“健美猪”（备查）
+scripts/expand92.py  第九十二次扩充：贝丘、从石磨盘磨棒到杵臼（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
