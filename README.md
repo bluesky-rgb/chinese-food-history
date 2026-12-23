@@ -19,7 +19,7 @@
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：14 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
-- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：26 条
+- [秦汉](docs/eras/03-qin-han.md)（前221—220年）：28 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：20 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：24 条
 - [宋](docs/eras/06-song.md)（960—1279年）：36 条
@@ -36,8 +36,8 @@
 - [蔬菜](docs/categories/vegetables.md)：30 条
 - [水果与坚果](docs/categories/fruits.md)：22 条
 - [调味](docs/categories/seasonings.md)：27 条
-- [饮品](docs/categories/drinks.md)：38 条
-- [器具与习惯](docs/categories/customs.md)：61 条
+- [饮品](docs/categories/drinks.md)：39 条
+- [器具与习惯](docs/categories/customs.md)：62 条
 - [名菜与小吃](docs/categories/dishes.md)：74 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 349 条按年代排列
+- [总时间线](docs/timeline.md)：全部 351 条按年代排列
 - [外来食物一览](docs/imports.md)：69 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -245,6 +245,7 @@ scripts/expand81.py  第八十一次扩充：饵块与腾冲大救驾、三鲜�
 scripts/expand82.py  第八十二次扩充：光禄寺与尚膳监、清宫御茶膳房与膳底档（备查）
 scripts/expand83.py  第八十三次扩充：农副产品提价与街头小食店、超市进入中国（备查）
 scripts/expand84.py  第八十四次扩充：《南方草木状》与黄猄蚁护柑、石崇王恺斗富（备查）
+scripts/expand85.py  第八十五次扩充：壶中古酒、漆耳杯与“君幸酒”（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
