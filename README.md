@@ -25,13 +25,13 @@
 - [宋](docs/eras/06-song.md)（960—1279年）：47 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：51 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：85 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：25 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：21 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：26 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：22 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：58 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：63 条
+- [主食](docs/categories/staples.md)：65 条
 - [肉食与水产](docs/categories/meat.md)：46 条
 - [蔬菜](docs/categories/vegetables.md)：33 条
 - [水果与坚果](docs/categories/fruits.md)：28 条
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 420 条按年代排列
+- [总时间线](docs/timeline.md)：全部 422 条按年代排列
 - [外来食物一览](docs/imports.md)：86 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -283,6 +283,7 @@ scripts/expand116.py  第一百一十六次扩充：镇江香醋与恒顺、阆�
 scripts/expand117.py  第一百一十七次扩充：红曲（古田红曲与永春老醋）、佛山海天与广式豉油（备查）
 scripts/review79.py  第七十九次复查：第111—117次扩充条目核对，红曲条补出处（备查）
 scripts/expand118.py  第一百一十八次扩充：良渚古城的粮仓、蛋壳黑陶高柄杯与史前酒器、东晋茶果待客（备查）
+scripts/expand119.py  第一百一十九次扩充：南泥湾大生产运动、从北大荒到北大仓（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
