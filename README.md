@@ -20,10 +20,10 @@
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：18 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：30 条
-- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：20 条
+- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：21 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：24 条
 - [宋](docs/eras/06-song.md)（960—1279年）：39 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：42 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：43 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：72 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：21 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：18 条
@@ -37,7 +37,7 @@
 - [水果与坚果](docs/categories/fruits.md)：26 条
 - [调味](docs/categories/seasonings.md)：28 条
 - [饮品](docs/categories/drinks.md)：40 条
-- [器具与习惯](docs/categories/customs.md)：66 条
+- [器具与习惯](docs/categories/customs.md)：68 条
 - [名菜与小吃](docs/categories/dishes.md)：77 条
 
 **畜牧与养殖**
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 372 条按年代排列
+- [总时间线](docs/timeline.md)：全部 374 条按年代排列
 - [外来食物一览](docs/imports.md)：76 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -256,6 +256,7 @@ scripts/expand92.py  第九十二次扩充：贝丘、从石磨盘磨棒到杵�
 scripts/expand93.py  第九十三次扩充：柿子滩冰期磨盘、橡子；修正孙琮墓出土年份（备查）
 scripts/expand94.py  第九十四次扩充：马王堆一号汉墓随葬食品与遣策、悬泉置伙食账（备查）
 scripts/review76.py  第七十六次复查：黍、黄牛绵羊山羊补第二出处并修订（备查）
+scripts/expand95.py  第九十五次扩充：寒食散的冷食热酒、元代站赤分例（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
