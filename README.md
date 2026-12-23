@@ -273,6 +273,7 @@ scripts/expand107.py  第一百零七次扩充：吴越国的茶与汤神、韩�
 scripts/expand108.py  第一百零八次扩充：辽代四时捺钵与头鱼宴、西夏的多元饮食（备查）
 scripts/expand109.py  第一百零九次扩充：金代女真人的膳食、正定遗址宋金之变；辽代条补茶事（备查）
 scripts/expand110.py  第一百一十次扩充：诈马宴与质孙服、居家必用里的回回食品（备查）
+scripts/review78.py  第七十八次复查：第102—110次扩充条目核对，正定条补出处（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
