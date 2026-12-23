@@ -16,6 +16,7 @@
 | 西汉 | 葡萄 | 秦汉 | 外来，来自西域 |
 | 汉晋 | 石榴 | 秦汉 | 外来，来自安息（今伊朗一带） |
 | 汉晋 | 核桃（胡桃） | 魏晋南北朝 | 外来，来自西域 |
+| 西晋永兴元年（304年）前后成书，题嵇含撰；南宋1273年首次刊印 | 《南方草木状》与黄猄蚁护柑 | 魏晋南北朝 | 本土 |
 | 周代荐于宗庙，汉代赏赐群臣，唐代新科进士办“樱桃宴” | 樱桃与樱桃宴 | 隋唐 | 本土 |
 | 海南种椰已有两千多年；苏轼谪居儋州时作《椰子冠》 | 海南椰子 | 宋 | 本土 |
 | 五代契丹已种，1143年洪皓引种南宋 | 西瓜 | 宋 | 外来，来自非洲（经西域、契丹） |
@@ -111,6 +112,16 @@
 > 注：张骞带回胡桃之说出自晋代以后的追述。
 
 出处：[樊志民：历史时期引种作物的本土化研究（汉唐间引入的园艺作物）](https://ch.nwafu.edu.cn/gnxw/zjltgnx/335140.htm)；[人民论坛：古代中国的三次作物引种高潮](https://paper.people.com.cn/rmlt/html/2024-05/01/content_26070979.htm)；[云南农业大学学报2018：普通核桃与深纹核桃（中国特有种）及中国产量居首](https://xb.ynau.edu.cn/jwk_zk/cn/article/pdf/preview/10.12101/j.issn.1004-390X(n).201805004.pdf)；[中国社会科学网：《博物志》“张骞使西域还，乃得胡桃种”](https://cssn.cn/kgxc/kgxc_kgxl/202508/t20250822_5912065.shtml)；[新浪（食品观察家）：《滇海虞衡志》与漾濞核桃](https://cj.sina.com.cn/articles/view/1820447737/6c81d3f901903aviu)
+
+### 《南方草木状》与黄猄蚁护柑
+
+*西晋永兴元年（304年）前后成书，题嵇含撰；南宋1273年首次刊印 · 本土 · 地点：岭南（南越、交趾，今广东及越南北部）*
+
+《南方草木状》题为西晋学者嵇含（263—307）所撰，记述南越、交趾（今华南和越南北部）的植物，是现存最早的亚热带植物志。书中最早记载了茉莉、胡椒等经济植物，也最早记下了几种农业技术，例如在水面浮筏上种菜。最著名的是用蚂蚁防治柑橘害虫：交趾人用草席袋装着蚂蚁连同蚁窝、枝叶一起在集市上卖，这种蚁赤黄色，比普通蚂蚁大；南方的柑树如果没有它，果实都会被虫蛀坏，没有一个完好。这种蚂蚁就是黄猄蚁（黄柑蚁），被认为是世界上最早的生物防治文字记录，西方类似的主张要晚一千多年。这一技术一直流传下来，直到近代，广东四会和福建闽南一些县的果农仍养黄猄蚁护柑橘园，还会在树干抹草木灰、在树基设水槽防止蚂蚁下地走失。
+
+> 注：《南方草木状》的成书时代和作者，学界有人怀疑是后人托名；此处按通行说法题嵇含撰。
+
+出处：[Wikipedia：Nanfang Caomu Zhuang（现存最早亚热带植物志、茉莉胡椒、黄猄蚁、浮田种菜、1273年首刊）](https://en.wikipedia.org/wiki/Nanfang_Caomu_Zhuang)；[Wikipedia：Biological pest control（《南方草木状》交趾人卖蚁护柑）](https://en.wikipedia.org/wiki/Biological_pest_control)；[中国科协期刊：以虫治虫的古代记载（《南方草木状》原文、比西方早一千多年）](https://castjournals.cast.org.cn/joweb/kpcz/CN/PDF/1283857389795382260)；[杨平世：害虫与天敌（《科学发展》2009，广东四会与闽南至今用黄猄蚁）](https://student.hlc.edu.tw/action/file/309/20220723225156607.pdf)；[中山大学学报：黄柑蚁生物学特性及防治柑橘害虫研究（草木灰与水槽防逸）](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43654780/lowqualitypdf/%E9%BB%84%E6%9F%91%E8%9A%81%28Oecophylla%20smaragdina%20Fabr.%29%E7%94%9F%E7%89%A9%E5%AD%A6%E7%89%B9%E6%80%A7%E5%8F%8A%E5%85%B6%E7%94%A8%E4%BA%8E%E9%98%B2%E6%B2%BB%E6%9F%91%E6%A1%94%E5%AE%B3%E8%99%AB%E7%9A%84%E5%88%9D%E6%AD%A5%E7%A0%94%E7%A9%B6.pdf)；[FAO AGRIS：A historical review of research on the weaver ant Oecophylla in biological control（304年为最早生物防治记录）](https://agris.fao.org/search/ru/records/65deee85b766d82b18ff36c2)
 
 ## 隋唐
 
