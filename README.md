@@ -263,6 +263,7 @@ scripts/expand98.py  第九十八次扩充：西南联大“八宝饭”、爱�
 scripts/expand99.py  第九十九次扩充：泉州湾宋代海船香料、悦宾饭馆（备查）
 scripts/expand100.py  第一百次扩充：隆庆开海与月港；充实“番薯”（备查）
 scripts/expand101.py  第一百零一次扩充：棚民与山地玉米、湖广填四川与移民的餐桌（备查）
+scripts/review77.py  第七十七次复查：第91—101次扩充条目地名与坐标（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
