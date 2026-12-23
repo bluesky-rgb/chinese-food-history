@@ -255,6 +255,7 @@ scripts/expand91.py  第九十一次扩充：“地沟油”整治、“瘦肉�
 scripts/expand92.py  第九十二次扩充：贝丘、从石磨盘磨棒到杵臼（备查）
 scripts/expand93.py  第九十三次扩充：柿子滩冰期磨盘、橡子；修正孙琮墓出土年份（备查）
 scripts/expand94.py  第九十四次扩充：马王堆一号汉墓随葬食品与遣策、悬泉置伙食账（备查）
+scripts/review76.py  第七十六次复查：黍、黄牛绵羊山羊补第二出处并修订（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
