@@ -23,8 +23,8 @@
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：21 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：27 条
 - [宋](docs/eras/06-song.md)（960—1279年）：47 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：49 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：79 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：50 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：80 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：24 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：19 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：58 条
@@ -37,8 +37,8 @@
 - [水果与坚果](docs/categories/fruits.md)：28 条
 - [调味](docs/categories/seasonings.md)：30 条
 - [饮品](docs/categories/drinks.md)：43 条
-- [器具与习惯](docs/categories/customs.md)：79 条
-- [名菜与小吃](docs/categories/dishes.md)：84 条
+- [器具与习惯](docs/categories/customs.md)：80 条
+- [名菜与小吃](docs/categories/dishes.md)：85 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 405 条按年代排列
+- [总时间线](docs/timeline.md)：全部 407 条按年代排列
 - [外来食物一览](docs/imports.md)：85 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -275,6 +275,7 @@ scripts/expand109.py  第一百零九次扩充：金代女真人的膳食、正�
 scripts/expand110.py  第一百一十次扩充：诈马宴与质孙服、居家必用里的回回食品（备查）
 scripts/review78.py  第七十八次复查：第102—110次扩充条目核对，正定条补出处（备查）
 scripts/expand111.py  第一百一十一次扩充：胡椒苏木折俸、金瓶梅里的晚明饮食（备查）
+scripts/expand112.py  第一百一十二次扩充：高濂遵生八笺饮馔服食笺、扬州画舫录里的家庖名菜（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
