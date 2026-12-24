@@ -6,7 +6,7 @@
 
 ← [秦汉](03-qin-han.md) · [返回目录](../../README.md) · [隋唐](05-sui-tang.md) →
 
-本期条目：主食 4，肉食与水产 2，蔬菜 3，水果与坚果 3，调味 2，饮品 5，器具与习惯 8，名菜与小吃 4，共 31 条。
+本期条目：主食 4，肉食与水产 2，蔬菜 3，水果与坚果 3，调味 3，饮品 5，器具与习惯 8，名菜与小吃 4，共 32 条。
 
 ## 主食
 
@@ -129,6 +129,16 @@
 出处：[Wikipedia：Nanfang Caomu Zhuang（现存最早亚热带植物志、茉莉胡椒、黄猄蚁、浮田种菜、1273年首刊）](https://en.wikipedia.org/wiki/Nanfang_Caomu_Zhuang)；[Wikipedia：Biological pest control（《南方草木状》交趾人卖蚁护柑）](https://en.wikipedia.org/wiki/Biological_pest_control)；[中国科协期刊：以虫治虫的古代记载（《南方草木状》原文、比西方早一千多年）](https://castjournals.cast.org.cn/joweb/kpcz/CN/PDF/1283857389795382260)；[杨平世：害虫与天敌（《科学发展》2009，广东四会与闽南至今用黄猄蚁）](https://student.hlc.edu.tw/action/file/309/20220723225156607.pdf)；[中山大学学报：黄柑蚁生物学特性及防治柑橘害虫研究（草木灰与水槽防逸）](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43654780/lowqualitypdf/%E9%BB%84%E6%9F%91%E8%9A%81%28Oecophylla%20smaragdina%20Fabr.%29%E7%94%9F%E7%89%A9%E5%AD%A6%E7%89%B9%E6%80%A7%E5%8F%8A%E5%85%B6%E7%94%A8%E4%BA%8E%E9%98%B2%E6%B2%BB%E6%9F%91%E6%A1%94%E5%AE%B3%E8%99%AB%E7%9A%84%E5%88%9D%E6%AD%A5%E7%A0%94%E7%A9%B6.pdf)；[FAO AGRIS：A historical review of research on the weaver ant Oecophylla in biological control（304年为最早生物防治记录）](https://agris.fao.org/search/ru/records/65deee85b766d82b18ff36c2)
 
 ## 调味
+
+### 芝麻酱与小磨香油
+
+*芝麻汉代传入；280年王濬伐吴用麻油烧断铁锁；芝麻酱是水代法取香油的中间产物 · 本土 · 地点：北京（以北方为主）*
+
+芝麻是汉代从西域传入中原的作物。古代文献里关于芝麻油的记载很多，却很少提到芝麻酱；但从工艺看，两者的历史应该差不多一样久，因为芝麻酱正是古法“水代法”取香油时的中间产物。所谓水代法，是利用油水不相溶分离油脂：芝麻洗净、炒干去皮，在大锅里炒香，再上石磨磨成芝麻酱；芝麻酱加水搅拌，分离出来的就是“小磨香油”，剩下的麻酱渣发酵后可作肥料。作为芝麻油早期用途的例子，公元280年西晋王濬率军灭吴，在西陵峡烧断吴军拦江铁锁，用的燃料就是麻油。约到2000年前后，北京的农贸市场里还常见挂着“现磨芝麻酱、小磨香油”招牌的摊子。北京人爱芝麻酱是出了名的，夏天吃麻酱凉面，冬天涮羊肉更离不开麻酱小料：铜锅涮肉多用清水锅底，调味全靠一碗麻酱。今天常见的“二八酱”是两成芝麻酱、八成花生酱的混合酱，市售芝麻酱配料表里也常能看到花生（参见“芝麻（胡麻）”“植物油”“东来顺与京城涮羊肉”“热干面”）。
+
+> 注：王濬事据今人概述转述；芝麻酱的确切出现年代文献无征，年份按芝麻油的这一记载示意。
+
+出处：[澎湃新闻（吃货研究所）：北京人到底有多爱芝麻酱？（水代法与王濬烧铁锁）](https://m.thepaper.cn/baijiahao_13238724)；[网易：铜锅涮肉的麻酱小料](https://www.163.com/dy/article/D9IV07KM0522SHE7.html)；[新浪财经（2026）：老北京火锅蘸料与“二八酱”](https://finance.sina.cn/2026-11-04/detail-inixqhku6138806.d.html)
 
 ### 酒曲（曲蘖）
 
