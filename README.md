@@ -43,7 +43,7 @@
 **畜牧与养殖**
 
 - [猪](docs/husbandry/pig.md)：14 个节点，5 项技术
-- [牛](docs/husbandry/cattle.md)：11 个节点，5 项技术
+- [牛](docs/husbandry/cattle.md)：12 个节点，5 项技术
 - [羊](docs/husbandry/sheep.md)：8 个节点，3 项技术
 - [马](docs/husbandry/horse.md)：11 个节点，5 项技术
 - [家禽](docs/husbandry/poultry.md)：11 个节点，4 项技术
@@ -323,6 +323,7 @@ scripts/review86.py  第八十六次复查：转基因条目改名（备查）
 scripts/expand149.py  第一百四十九次扩充：《舌尖上的中国》、淄博烧烤（备查）
 scripts/expand150.py  第一百五十次扩充：杭州36道名菜与叫化童鸡、直播带货（备查）
 scripts/review87.py  第八十七次复查：畜牧“羊”专题补卜式牧羊（备查）
+scripts/review88.py  第八十八次复查：畜牧“牛”专题补明律禁宰耕牛（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
