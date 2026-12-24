@@ -114,6 +114,20 @@ for fe in meta.get("festivals", []):
         if x not in names:
             issues["节日引用了不存在的条目"].append(f"{fe['name']}：{x}")
 
+# ---- 正文“（参见……）”引用的条目必须存在（单引号‘’视同双引号）----
+_norm = lambda x: x.replace("‘", "“").replace("’", "”")
+_nn = {_norm(n) for n in names}
+for f in foods:
+    t = f["text"]
+    for m in re.finditer(r"（参见", t):
+        end = t.find("”）", m.end())
+        if end < 0:
+            continue
+        for it in re.split(r"”“", t[m.end():end + 1].strip("“”")):
+            n = _norm(it)
+            if n not in _nn and n + "”" not in _nn:
+                issues["参见了不存在的条目"].append(f"{f['name']}：{it}")
+
 # ---- 链接抽查覆盖（仅统计） ----
 checked = set()
 lcp = D / "linkcheck.json"
