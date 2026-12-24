@@ -478,4 +478,4 @@
 
 > 注：与秦桧有关的说法是民间传说
 
-出处：[中国时报：油炸桧与油炸鬼的文献](https://www.chinatimes.com/cn/newspapers/20190728000195-260508)；刘廷玑《在园杂志》卷一；徐珂《清稗类钞》
+出处：[中国时报：油炸桧与油炸鬼的文献](https://www.chinatimes.com/cn/newspapers/20190728000195-260508)；刘廷玑《在园杂志》卷一；徐珂《清稗类钞》；[人民文摘（2013）：油条为何两根一起炸与《清稗类钞》“油炸桧”](https://paper.people.com.cn/rmwz/html/2013-08/01/content_1295198.htm)；[汉典：油条（各地名称与“寒具”并非油条）](https://www.zdic.net/hant/%E6%B2%B9%E6%9D%A1)
