@@ -49,10 +49,10 @@
 - [家禽](docs/husbandry/poultry.md)：11 个节点，4 项技术
 - [鱼与水产](docs/husbandry/fish.md)：14 个节点，5 项技术
 - [蜜蜂](docs/husbandry/bee.md)：6 个节点，4 项技术
-- [驴](docs/husbandry/donkey.md)：6 个节点，3 项技术
+- [驴](docs/husbandry/donkey.md)：7 个节点，3 项技术
 - [骆驼](docs/husbandry/camel.md)：7 个节点，3 项技术
 - [蚕](docs/husbandry/silkworm.md)：8 个节点，3 项技术
-- [兔](docs/husbandry/rabbit.md)：6 个节点，3 项技术
+- [兔](docs/husbandry/rabbit.md)：7 个节点，3 项技术
 - [鹿](docs/husbandry/deer.md)：6 个节点，3 项技术
 - [水牛](docs/husbandry/buffalo.md)：7 个节点，3 项技术
 - [鸽](docs/husbandry/pigeon.md)：8 个节点，3 项技术
@@ -331,6 +331,7 @@ scripts/expand151.py  第一百五十一次扩充：年夜饭与守岁、挂面�
 scripts/expand152.py  第一百五十二次扩充：沙河粉、十八街麻花（备查）
 scripts/expand153.py  第一百五十三次扩充：黄桥烧饼（备查）
 scripts/review92.py  第九十二次复查：畜牧“蚕”补秦观《蚕书》、“鸽”补《鸽经》（备查）
+scripts/review93.py  第九十三次复查：畜牧“兔”“驴”补古代节点（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
