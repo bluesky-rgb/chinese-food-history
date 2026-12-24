@@ -27,11 +27,11 @@
 - [清](docs/eras/08-qing.md)（1644—1912年）：95 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：32 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：28 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：63 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：65 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：79 条
+- [主食](docs/categories/staples.md)：81 条
 - [肉食与水产](docs/categories/meat.md)：48 条
 - [蔬菜](docs/categories/vegetables.md)：40 条
 - [水果与坚果](docs/categories/fruits.md)：36 条
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 485 条按年代排列
-- [外来食物一览](docs/imports.md)：94 条
+- [总时间线](docs/timeline.md)：全部 487 条按年代排列
+- [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -318,6 +318,7 @@ scripts/expand145.py  第一百四十五次扩充：芥菜与涪陵榨菜（备�
 scripts/review85.py  第八十五次复查：正德禁猪补充史料性质说明（备查）
 scripts/expand146.py  第一百四十六次扩充：九转大肠（备查）
 scripts/expand147.py  第一百四十七次扩充：食品卫生与安全立法、冷链物流（备查）
+scripts/expand148.py  第一百四十八次扩充：地膜覆盖、转基因作物产业化（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
