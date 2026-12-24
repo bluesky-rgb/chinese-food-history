@@ -23,22 +23,22 @@
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：32 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：35 条
 - [宋](docs/eras/06-song.md)（960—1279年）：51 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：62 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：63 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：111 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：41 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：30 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：32 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：76 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：88 条
+- [主食](docs/categories/staples.md)：89 条
 - [肉食与水产](docs/categories/meat.md)：52 条
 - [蔬菜](docs/categories/vegetables.md)：41 条
 - [水果与坚果](docs/categories/fruits.md)：36 条
 - [调味](docs/categories/seasonings.md)：43 条
 - [饮品](docs/categories/drinks.md)：56 条
 - [器具与习惯](docs/categories/customs.md)：96 条
-- [名菜与小吃](docs/categories/dishes.md)：127 条
+- [名菜与小吃](docs/categories/dishes.md)：129 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 539 条按年代排列
+- [总时间线](docs/timeline.md)：全部 542 条按年代排列
 - [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -359,6 +359,7 @@ scripts/expand173.py  第一百七十三次扩充：阳春面、排骨年糕、�
 scripts/review98.py  第九十八次复查：参见名称全库校验（备查）
 scripts/expand174.py  第一百七十四次扩充：云南野生菌、白族三道茶、朝鲜族打糕（备查）
 scripts/review99.py  第九十九次复查：畜牧牦牛、鹿补节点（备查）
+scripts/expand175.py  第一百七十五次扩充：香港围村盆菜、滷肉饭与肉燥饭、凤梨酥（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
