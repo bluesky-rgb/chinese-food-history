@@ -18,10 +18,10 @@
 **按时期**
 
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：25 条
-- [先秦](docs/eras/02-pre-qin.md)（夏商周）：38 条
+- [先秦](docs/eras/02-pre-qin.md)（夏商周）：39 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：36 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：28 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：33 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：34 条
 - [宋](docs/eras/06-song.md)（960—1279年）：50 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：54 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：93 条
@@ -34,7 +34,7 @@
 - [主食](docs/categories/staples.md)：79 条
 - [肉食与水产](docs/categories/meat.md)：48 条
 - [蔬菜](docs/categories/vegetables.md)：38 条
-- [水果与坚果](docs/categories/fruits.md)：34 条
+- [水果与坚果](docs/categories/fruits.md)：36 条
 - [调味](docs/categories/seasonings.md)：38 条
 - [饮品](docs/categories/drinks.md)：51 条
 - [器具与习惯](docs/categories/customs.md)：91 条
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 478 条按年代排列
-- [外来食物一览](docs/imports.md)：92 条
+- [总时间线](docs/timeline.md)：全部 480 条按年代排列
+- [外来食物一览](docs/imports.md)：93 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -312,6 +312,7 @@ scripts/expand139.py  第一百三十九次扩充：鱼香肉丝、卤煮火烧�
 scripts/expand140.py  第一百四十次扩充：腌笃鲜、酸菜鱼与重庆江湖菜（备查）
 scripts/expand141.py  第一百四十一次扩充：白切鸡与清平鸡、东北菜的形成（备查）
 scripts/expand142.py  第一百四十二次扩充：菰与茭白、柚、绿豆（备查）
+scripts/expand143.py  第一百四十三次扩充：山楂、无花果（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
