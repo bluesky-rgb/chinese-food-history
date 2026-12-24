@@ -361,6 +361,7 @@ scripts/expand174.py  第一百七十四次扩充：云南野生菌、白族三�
 scripts/review99.py  第九十九次复查：畜牧牦牛、鹿补节点（备查）
 scripts/expand175.py  第一百七十五次扩充：香港围村盆菜、滷肉饭与肉燥饭、凤梨酥（备查）
 scripts/review100.py  第一百次复查：潮汕卤鹅补来源（备查）
+scripts/review101.py  第一百零一次复查：灯影牛肉补两地说法（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
