@@ -21,24 +21,24 @@
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：40 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：36 条
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：32 条
-- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：34 条
+- [隋唐](docs/eras/05-sui-tang.md)（581—960年）：35 条
 - [宋](docs/eras/06-song.md)（960—1279年）：50 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：60 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：61 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：110 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：38 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：30 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：70 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：71 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：84 条
-- [肉食与水产](docs/categories/meat.md)：50 条
+- [主食](docs/categories/staples.md)：85 条
+- [肉食与水产](docs/categories/meat.md)：51 条
 - [蔬菜](docs/categories/vegetables.md)：40 条
 - [水果与坚果](docs/categories/fruits.md)：36 条
 - [调味](docs/categories/seasonings.md)：43 条
 - [饮品](docs/categories/drinks.md)：55 条
 - [器具与习惯](docs/categories/customs.md)：96 条
-- [名菜与小吃](docs/categories/dishes.md)：121 条
+- [名菜与小吃](docs/categories/dishes.md)：122 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 525 条按年代排列
+- [总时间线](docs/timeline.md)：全部 528 条按年代排列
 - [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -352,6 +352,7 @@ scripts/expand167.py  第一百六十七次扩充：驴肉火烧（保定与河�
 scripts/expand168.py  第一百六十八次扩充：单县羊肉汤、简阳羊肉汤（备查）
 scripts/review97.py  第九十七次复查：畜牧“羊”补南江黄羊（备查）
 scripts/expand169.py  第一百六十九次扩充：福州鱼丸与肉燕（太平燕）（备查）
+scripts/expand170.py  第一百七十次扩充：烤全羊、新疆拌面（拉条子）、甑糕（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
