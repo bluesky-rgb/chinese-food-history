@@ -24,9 +24,9 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：35 条
 - [宋](docs/eras/06-song.md)（960—1279年）：51 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：63 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：112 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：113 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：41 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：32 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：34 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：77 条
 
 **按类别**
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：43 条
 - [饮品](docs/categories/drinks.md)：56 条
 - [器具与习惯](docs/categories/customs.md)：97 条
-- [名菜与小吃](docs/categories/dishes.md)：130 条
+- [名菜与小吃](docs/categories/dishes.md)：133 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 544 条按年代排列
+- [总时间线](docs/timeline.md)：全部 547 条按年代排列
 - [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -364,6 +364,7 @@ scripts/review100.py  第一百次复查：潮汕卤鹅补来源（备查）
 scripts/review101.py  第一百零一次复查：灯影牛肉补两地说法（备查）
 scripts/expand176.py  第一百七十六次扩充：哈尼族长街宴与红河梯田、土家族社饭合渣与油茶汤（备查）
 scripts/review102.py  第一百零二次复查：畜牧驯鹿补节点（备查）
+scripts/expand177.py  第一百七十七次扩充：蚵仔煎与安平煎䭔、咖喱鱼蛋与车仔面、澳门猪扒包（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
