@@ -10,7 +10,6 @@ for f in foods:
     if f["name"] == "顾仲《养小录》":
         if U not in {s.get("url") for s in f["src"]}:
             f["src"].append({"title": "生活世界（高等教育出版社，2018）：南瓜的食用史（《养小录》取材于杨子建《食宪》）", "url": U})
-        if N not in f.get("note", ""):
-            f["note"] = (f.get("note", "") + N) if f.get("note") else N
+        f["note"] = "《养小录》成书年份常定为康熙三十七年（1698年）；但据《生活世界》2018年刊文，1698年是杨子建《食宪》的年份，《养小录》是顾仲取《食宪》中有关饮食的内容、结合自己经验编成的，确切成书年份待考，本条年份仍取通行说法。"
 P.write_text("[\n" + ",\n".join(json.dumps(f, ensure_ascii=False) for f in foods) + "\n]\n", encoding="utf-8")
 print("ok")
