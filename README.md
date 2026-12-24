@@ -53,11 +53,11 @@
 - [骆驼](docs/husbandry/camel.md)：7 个节点，3 项技术
 - [蚕](docs/husbandry/silkworm.md)：8 个节点，3 项技术
 - [兔](docs/husbandry/rabbit.md)：7 个节点，3 项技术
-- [鹿](docs/husbandry/deer.md)：6 个节点，3 项技术
+- [鹿](docs/husbandry/deer.md)：7 个节点，3 项技术
 - [水牛](docs/husbandry/buffalo.md)：7 个节点，3 项技术
 - [鸽](docs/husbandry/pigeon.md)：8 个节点，3 项技术
 - [驯鹿](docs/husbandry/reindeer.md)：6 个节点，3 项技术
-- [牦牛](docs/husbandry/yak.md)：5 个节点，3 项技术
+- [牦牛](docs/husbandry/yak.md)：7 个节点，3 项技术
 - [狗](docs/husbandry/dog.md)：7 个节点，3 项技术
 - [猫](docs/husbandry/cat.md)：7 个节点，3 项技术
 
@@ -358,6 +358,7 @@ scripts/expand172.py  第一百七十二次扩充：糖炒栗子与“李和儿�
 scripts/expand173.py  第一百七十三次扩充：阳春面、排骨年糕、鸭血粉丝汤（备查）
 scripts/review98.py  第九十八次复查：参见名称全库校验（备查）
 scripts/expand174.py  第一百七十四次扩充：云南野生菌、白族三道茶、朝鲜族打糕（备查）
+scripts/review99.py  第九十九次复查：畜牧牦牛、鹿补节点（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
