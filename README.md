@@ -27,7 +27,7 @@
 - [清](docs/eras/08-qing.md)（1644—1912年）：102 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：34 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：29 条
-- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：68 条
+- [改革开放以来](docs/eras/11-reform.md)（1978年至今）：69 条
 
 **按类别**
 
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：38 条
 - [饮品](docs/categories/drinks.md)：56 条
 - [器具与习惯](docs/categories/customs.md)：96 条
-- [名菜与小吃](docs/categories/dishes.md)：107 条
+- [名菜与小吃](docs/categories/dishes.md)：108 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 504 条按年代排列
+- [总时间线](docs/timeline.md)：全部 505 条按年代排列
 - [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -335,6 +335,7 @@ scripts/review93.py  第九十三次复查：畜牧“兔”“驴”补古代�
 scripts/expand154.py  第一百五十四次扩充：酸梅汤、北京二锅头、萨其马（备查）
 scripts/expand155.py  第一百五十五次扩充：豌豆黄艾窝窝驴打滚、青稞酒（备查）
 scripts/expand156.py  第一百五十六次扩充：醪糟、酪与酸奶（备查）
+scripts/expand157.py  第一百五十七次扩充：武汉鸭脖与休闲卤味（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
