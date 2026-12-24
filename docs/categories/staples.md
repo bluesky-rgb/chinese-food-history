@@ -398,7 +398,7 @@
 
 > 注：传入年代说法不一：除两汉说外，还有中唐以后经海路传入、约950年前（宋代）传入等说法。
 
-出处：[赵利杰：高粱在中国，从备荒作物到主粮（澎湃）](https://m.thepaper.cn/newsDetail_forward_26097130)；[人民论坛：域外作物引入的路径（中唐以后经海上丝绸之路引入占城稻、高粱等）](https://paper.people.com.cn/rmlt/html/2024-05/01/content_26070979.htm)；[汉典：高粱米（别名、主产区、名酒以红高粱为主要原料）](https://www.zdic.net/hans/高粱米)；[环球网：高粱与中国白酒（另说约950年前引进中国）](https://finance.huanqiu.com/article/9CaKrnKmJGT)
+出处：[赵利杰：高粱在中国，从备荒作物到主粮（澎湃）](https://m.thepaper.cn/newsDetail_forward_26097130)；[人民论坛：域外作物引入的路径（中唐以后经海上丝绸之路引入占城稻、高粱等）](https://paper.people.com.cn/rmlt/html/2024-05/01/content_26070979.htm)；[汉典：高粱米（别名、主产区、名酒以红高粱为主要原料）](https://www.zdic.net/hans/%E9%AB%98%E7%B2%B1%E7%B1%B3)；[环球网：高粱与中国白酒（另说约950年前引进中国）](https://finance.huanqiu.com/article/9CaKrnKmJGT)
 
 ### 年糕
 
@@ -424,7 +424,7 @@
 
 > 注：“唐代已有腐竹”的说法缺少具体文献出处。
 
-出处：[汉典：腐竹（“腐皮”一词最早见于《本草纲目》）](https://www.zdic.net/hant/腐竹)；[李永吉等：腐竹加工技术及品质影响因素的研究进展，《食品科学》2013年第23期](https://www.sciengine.com/doi/pdf/FF6204689DA84E69872E85BFEE64836B)；[澎湃新闻（刘少伟教授）：腐竹的分类、产区与工艺](https://m.thepaper.cn/baijiahao_20674069)；[Wikipedia：Tofu skin（甜竹、素鸡）](https://en.wikipedia.org/wiki/Tofu_skin)
+出处：[汉典：腐竹（“腐皮”一词最早见于《本草纲目》）](https://www.zdic.net/hant/%E8%85%90%E7%AB%B9)；[李永吉等：腐竹加工技术及品质影响因素的研究进展，《食品科学》2013年第23期](https://www.sciengine.com/doi/pdf/FF6204689DA84E69872E85BFEE64836B)；[澎湃新闻（刘少伟教授）：腐竹的分类、产区与工艺](https://m.thepaper.cn/baijiahao_20674069)；[Wikipedia：Tofu skin（甜竹、素鸡）](https://en.wikipedia.org/wiki/Tofu_skin)
 
 ### 番薯
 

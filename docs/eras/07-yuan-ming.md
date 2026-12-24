@@ -38,7 +38,7 @@
 
 > 注：传入年代说法不一：除两汉说外，还有中唐以后经海路传入、约950年前（宋代）传入等说法。
 
-出处：[赵利杰：高粱在中国，从备荒作物到主粮（澎湃）](https://m.thepaper.cn/newsDetail_forward_26097130)；[人民论坛：域外作物引入的路径（中唐以后经海上丝绸之路引入占城稻、高粱等）](https://paper.people.com.cn/rmlt/html/2024-05/01/content_26070979.htm)；[汉典：高粱米（别名、主产区、名酒以红高粱为主要原料）](https://www.zdic.net/hans/高粱米)；[环球网：高粱与中国白酒（另说约950年前引进中国）](https://finance.huanqiu.com/article/9CaKrnKmJGT)
+出处：[赵利杰：高粱在中国，从备荒作物到主粮（澎湃）](https://m.thepaper.cn/newsDetail_forward_26097130)；[人民论坛：域外作物引入的路径（中唐以后经海上丝绸之路引入占城稻、高粱等）](https://paper.people.com.cn/rmlt/html/2024-05/01/content_26070979.htm)；[汉典：高粱米（别名、主产区、名酒以红高粱为主要原料）](https://www.zdic.net/hans/%E9%AB%98%E7%B2%B1%E7%B1%B3)；[环球网：高粱与中国白酒（另说约950年前引进中国）](https://finance.huanqiu.com/article/9CaKrnKmJGT)
 
 ### 年糕
 
@@ -64,7 +64,7 @@
 
 > 注：“唐代已有腐竹”的说法缺少具体文献出处。
 
-出处：[汉典：腐竹（“腐皮”一词最早见于《本草纲目》）](https://www.zdic.net/hant/腐竹)；[李永吉等：腐竹加工技术及品质影响因素的研究进展，《食品科学》2013年第23期](https://www.sciengine.com/doi/pdf/FF6204689DA84E69872E85BFEE64836B)；[澎湃新闻（刘少伟教授）：腐竹的分类、产区与工艺](https://m.thepaper.cn/baijiahao_20674069)；[Wikipedia：Tofu skin（甜竹、素鸡）](https://en.wikipedia.org/wiki/Tofu_skin)
+出处：[汉典：腐竹（“腐皮”一词最早见于《本草纲目》）](https://www.zdic.net/hant/%E8%85%90%E7%AB%B9)；[李永吉等：腐竹加工技术及品质影响因素的研究进展，《食品科学》2013年第23期](https://www.sciengine.com/doi/pdf/FF6204689DA84E69872E85BFEE64836B)；[澎湃新闻（刘少伟教授）：腐竹的分类、产区与工艺](https://m.thepaper.cn/baijiahao_20674069)；[Wikipedia：Tofu skin（甜竹、素鸡）](https://en.wikipedia.org/wiki/Tofu_skin)
 
 ### 番薯
 
@@ -148,7 +148,7 @@
 
 《救荒本草》是明太祖第五子、周王朱橚主持编写的“荒年代食植物图谱”，永乐四年（1406）首刻，被认为是第一部专讲荒年可食野生植物的图谱。朱橚的封地在开封，书序说他读《孟子》“五谷不熟，不如荑稗”，想到旱涝之年百姓能拿来充饥的恐怕不止荑稗，于是向农夫野老收购了四百多种野生植物，种在一个园子里亲自观察，等长成后请画工绘图，再写明花、实、根、干、皮、叶哪些部分可吃。全书收录当时主要分布在河南的野生植物414种，其中只有138种见于前代本草；每种都配了逼真的插图，说明产地、名称、性状、性味、可食部分和吃法，比如赤小豆，荒年时叶和豆都可以吃，绞股蓝的名字也是在这本书里第一次出现，写法是“救饥采叶，熟水，浸去邪味，淘洗净，油盐调食”。此前的本草书多讲治病，很少讲哪些草木可以吃来填饱肚子；这本书把关注点转向灾民的口粮，嘉靖四年（1525）再刻，明末徐光启《农政全书》也予以转载。
 
-出处：[Wikipedia：Jiuhuang bencao（1406年刊行，第一部救荒植物图谱）](https://en.wikipedia.org/wiki/Jiuhuang_bencao)；[Simplelits：救荒本草（414种、138种见于前代本草、1406首刻与1525再刻、《农政全书》转载）](https://simplelits.com/books/classical/classical-05567-救荒本草)；[Famine Foods Database（HackMD）：《救荒本草》序原文](https://hackmd.io/@faminefoods/JHBC-preface)；[Wellcome Collection：《救荒本草》赤小豆图（414种食用植物均有插图）](https://wellcomecollection.org/works/tyzx3cth)；[新湖南（湖南日报）：绞股蓝之名首见于《救荒本草》](https://m.voc.com.cn/xhn/news/202211/14698913.html)
+出处：[Wikipedia：Jiuhuang bencao（1406年刊行，第一部救荒植物图谱）](https://en.wikipedia.org/wiki/Jiuhuang_bencao)；[Simplelits：救荒本草（414种、138种见于前代本草、1406首刻与1525再刻、《农政全书》转载）](https://simplelits.com/books/classical/classical-05567-%E6%95%91%E8%8D%92%E6%9C%AC%E8%8D%89)；[Famine Foods Database（HackMD）：《救荒本草》序原文](https://hackmd.io/@faminefoods/JHBC-preface)；[Wellcome Collection：《救荒本草》赤小豆图（414种食用植物均有插图）](https://wellcomecollection.org/works/tyzx3cth)；[新湖南（湖南日报）：绞股蓝之名首见于《救荒本草》](https://m.voc.com.cn/xhn/news/202211/14698913.html)
 
 ### 南瓜
 
@@ -208,7 +208,7 @@
 
 > 注：具体传入时间说法不一：有说1520—1540年间由葡萄牙人带到广东沿海，也有说16世纪末以后。
 
-出处：[国家生物信息中心：菠萝的地理分布](https://ngdc.cncb.ac.cn/tcod/pineapple?lang=zh)；[星岛日报：香港菠萝的来历](https://www.stheadline.com/zh-hans/columnists/lifestyle/1887440/猛料阿Sir讲古香港菠萝)；[中国热带农业科学院：菠萝和凤梨是同一种水果](https://www.catas.cn/contents/8/216567.html)
+出处：[国家生物信息中心：菠萝的地理分布](https://ngdc.cncb.ac.cn/tcod/pineapple?lang=zh)；[星岛日报：香港菠萝的来历](https://www.stheadline.com/zh-hans/columnists/lifestyle/1887440/%E7%8C%9B%E6%96%99%E9%98%BFSir%E8%AE%B2%E5%8F%A4%E9%A6%99%E6%B8%AF%E8%8F%A0%E8%90%9D)；[中国热带农业科学院：菠萝和凤梨是同一种水果](https://www.catas.cn/contents/8/216567.html)
 
 ### 向日葵与葵花籽
 
@@ -354,7 +354,7 @@
 
 > 注：成书年代有争议：一般据题名定为宋代或宋末元初；也有学者从菜名和时空信息考察，认为成书于元末明初，作者可能是吴直方。此处取宋末元初。
 
-出处：[Wikipedia：Wushi Zhongkuilu（晚13世纪，已知最早署名女性的中国烹饪著作）](https://en.wikipedia.org/wiki/Wushi_Zhongkuilu)；[Simplelits：吴氏中馈录（三类七十多品、原料115种、方法120多种）](https://simplelits.com/books/classical/classical-04783-吴氏中馈录)；[南宁职业技术学院学报：浦江吴氏《中馈录》的菜谱学识读（成书于元末明初、作者或为吴直方）](https://nnzd.cbpt.cnki.net/portal/journal/portal/client/paper/75a38ff4f1cabd8c0d91ad92da68bd80)；[工商时报（刘海永《大宋饕客》摘录）：《吴氏中馈录》的十几种烹调方法](https://www.ctee.com.tw/news/20191208700275-431001)
+出处：[Wikipedia：Wushi Zhongkuilu（晚13世纪，已知最早署名女性的中国烹饪著作）](https://en.wikipedia.org/wiki/Wushi_Zhongkuilu)；[Simplelits：吴氏中馈录（三类七十多品、原料115种、方法120多种）](https://simplelits.com/books/classical/classical-04783-%E5%90%B4%E6%B0%8F%E4%B8%AD%E9%A6%88%E5%BD%95)；[南宁职业技术学院学报：浦江吴氏《中馈录》的菜谱学识读（成书于元末明初、作者或为吴直方）](https://nnzd.cbpt.cnki.net/portal/journal/portal/client/paper/75a38ff4f1cabd8c0d91ad92da68bd80)；[工商时报（刘海永《大宋饕客》摘录）：《吴氏中馈录》的十几种烹调方法](https://www.ctee.com.tw/news/20191208700275-431001)
 
 ### 诈马宴（质孙宴）
 

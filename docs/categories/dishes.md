@@ -190,7 +190,7 @@
 
 > 注：章怀太子墓壁画中侍女所捧之物是否为酥山，是学者根据《苏合山赋》等的推断，并无文字题记。晚唐虽已有硝石制冰的说法，但当时只是试验性的，唐代冷食主要靠窖藏冬冰。
 
-出处：[央视新闻（香港01转载）：唐代酥山——章怀太子墓壁画、《苏合山赋》、做法](https://global.hk01.com/艺文/60379523/古人也吃-冰淇淋-千年前的消暑神器-唐代酥山-宋代香饮子-冰鉴)；[中国新闻网：古代冷饮花样多（唐代藏冰颁冰制度、酥山靠窖藏冬冰、硝石制冰尚属实验）](https://www.chinanews.com/cul/2026/07-22/10664419.shtml)；[环球网：古人的冷饮（酥山制法、限于大富之家和宫廷）](https://city.huanqiu.com/article/9CaKrnKlNgn)；[楚天都市报（央视新闻）：陕西历史博物馆讲解员谈酥山壁画](https://www.ctdsb.net/c1664_202607/2809231.html)
+出处：[央视新闻（香港01转载）：唐代酥山——章怀太子墓壁画、《苏合山赋》、做法](https://global.hk01.com/%E8%89%BA%E6%96%87/60379523/%E5%8F%A4%E4%BA%BA%E4%B9%9F%E5%90%83-%E5%86%B0%E6%B7%87%E6%B7%8B-%E5%8D%83%E5%B9%B4%E5%89%8D%E7%9A%84%E6%B6%88%E6%9A%91%E7%A5%9E%E5%99%A8-%E5%94%90%E4%BB%A3%E9%85%A5%E5%B1%B1-%E5%AE%8B%E4%BB%A3%E9%A6%99%E9%A5%AE%E5%AD%90-%E5%86%B0%E9%89%B4)；[中国新闻网：古代冷饮花样多（唐代藏冰颁冰制度、酥山靠窖藏冬冰、硝石制冰尚属实验）](https://www.chinanews.com/cul/2026/07-22/10664419.shtml)；[环球网：古人的冷饮（酥山制法、限于大富之家和宫廷）](https://city.huanqiu.com/article/9CaKrnKlNgn)；[楚天都市报（央视新闻）：陕西历史博物馆讲解员谈酥山壁画](https://www.ctdsb.net/c1664_202607/2809231.html)
 
 ### 烧尾宴
 
@@ -256,7 +256,7 @@
 
 北魏《齐民要术》已专设“素食”篇，记有十多种素菜做法。到宋代，吃素的人不少，素菜业初具规模。孟元老《东京梦华录》记载，北宋汴京的食店中有专门的“素分茶”，“如寺院斋食也”；南宋临安的素食店更多，《梦粱录》记载品种多达百种，其中有不少仿荤菜，如假炙鹅、假煎白肠、假煎乌鱼、假驴事件等，其中“假驴事件”后来随僧人和茶道传到了日本。光顾素食店的不全是佛教徒，也有想尝鲜的食客。宋代士大夫也讲究吃素，林洪《山家清供》、陈达叟《本心斋蔬食谱》都记录了不少清淡的蔬食，苏轼用蔬菜和米自制的“东坡羹”流传后世。明清时宫廷御膳房还设有素局，形成宫廷素菜、寺院素菜、市肆素菜三派。今天寺院素斋里的素鸡、素鸭、素火腿，仍延续着“素菜荤做、素质荤形”的手法。
 
-出处：[香港大学 MMEA：Faux Meat: Before the Rise of Plant-based Meat（汴京素食分茶、南宋仿荤菜、假驴事件传入日本）](https://mmea.hku.hk/?p=1836)；[香港01：《东京梦华录》食店——“素分茶”以寺院斋食作比](https://global.hk01.com/热爆话题/60399267/宋朝人外出用餐多讲究-汴京食客各点各的-店员送错菜可被扣工钱)；[环球网：中国素食文化（《齐民要术》素食篇、《梦粱录》素菜百种、明清御膳房素局与三大派系）](https://humor.huanqiu.com/article/4EXBHoiv0Gk)；[食力 foodNEXT（李开周）：宋朝的素食分茶与仿荤素菜](https://www.foodnext.net/science/machining/paper/4098791520)；[网易：宋代士大夫重视素食与苏轼“东坡羹”](https://m.163.com/dy/article/JCU74K5705505AV6.html)；[华西都市报：宝光寺“素菜荤做、素质荤形”的仿荤素筵](https://e.thecover.cn/shtml/hxdsb/20240903/217940.shtml)
+出处：[香港大学 MMEA：Faux Meat: Before the Rise of Plant-based Meat（汴京素食分茶、南宋仿荤菜、假驴事件传入日本）](https://mmea.hku.hk/?p=1836)；[香港01：《东京梦华录》食店——“素分茶”以寺院斋食作比](https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60399267/%E5%AE%8B%E6%9C%9D%E4%BA%BA%E5%A4%96%E5%87%BA%E7%94%A8%E9%A4%90%E5%A4%9A%E8%AE%B2%E7%A9%B6-%E6%B1%B4%E4%BA%AC%E9%A3%9F%E5%AE%A2%E5%90%84%E7%82%B9%E5%90%84%E7%9A%84-%E5%BA%97%E5%91%98%E9%80%81%E9%94%99%E8%8F%9C%E5%8F%AF%E8%A2%AB%E6%89%A3%E5%B7%A5%E9%92%B1)；[环球网：中国素食文化（《齐民要术》素食篇、《梦粱录》素菜百种、明清御膳房素局与三大派系）](https://humor.huanqiu.com/article/4EXBHoiv0Gk)；[食力 foodNEXT（李开周）：宋朝的素食分茶与仿荤素菜](https://www.foodnext.net/science/machining/paper/4098791520)；[网易：宋代士大夫重视素食与苏轼“东坡羹”](https://m.163.com/dy/article/JCU74K5705505AV6.html)；[华西都市报：宝光寺“素菜荤做、素质荤形”的仿荤素筵](https://e.thecover.cn/shtml/hxdsb/20240903/217940.shtml)
 
 ### 冬至馄饨与冬至团
 
@@ -408,7 +408,7 @@
 
 > 注：萨其马的来历有满族点心、喇嘛点心等说法；早期萨其马上撒的果料究竟是什么，有人考证为东北的蓝靛果，尚无定论。
 
-出处：[汉典：饽饽（满族面食统称、萨其马与驴打滚、饽饽铺与大八件）](https://www.zdic.net/hans/餑餑)；[中国新闻网：“萨其马”及北京点心铺（《光绪顺天府志》赛利马条）](https://www.chinanews.com/zhuanzhu/2000-09-25/224.html)；[澎湃新闻（东城区妇联）：《吃货辞典》萨其马（《御制增订清文鉴》sacima释义）](https://m.thepaper.cn/newsDetail_forward_7435297)；[澎湃新闻：满族传承久远的十大美食](https://m.thepaper.cn/newsDetail_forward_18997384)
+出处：[汉典：饽饽（满族面食统称、萨其马与驴打滚、饽饽铺与大八件）](https://www.zdic.net/hans/%E9%A4%91%E9%A4%91)；[中国新闻网：“萨其马”及北京点心铺（《光绪顺天府志》赛利马条）](https://www.chinanews.com/zhuanzhu/2000-09-25/224.html)；[澎湃新闻（东城区妇联）：《吃货辞典》萨其马（《御制增订清文鉴》sacima释义）](https://m.thepaper.cn/newsDetail_forward_7435297)；[澎湃新闻：满族传承久远的十大美食](https://m.thepaper.cn/newsDetail_forward_18997384)
 
 ### 稻香村：从苏州观前街到北京前门
 
@@ -506,7 +506,7 @@
 
 > 注：常说的“1858年始创”与非遗网所记“1869年学徒、1882年开德聚号”不一致；“狗不理”得名的故事有多种版本。
 
-出处：[中国非物质文化遗产网：狗不理包子传统手工制作技艺（1869年学徒、1882年德聚号）](https://www.ihchina.cn/project_details/14644.html)；[北京旅游网：天津特色小吃狗不理包子（半发面水打馅、1956年定名天津包子）](https://www.visitbeijing.com.cn/article/4EY8AWfgmCq)；[北京旅游网：天津百年老店（狗不理为“天津三绝”之首）](https://www.visitbeijing.com.cn/article/4ICls2Kvv27)；[香港01：狗不理英文名Go Believe（国家级非遗、始创1858年之说）](https://global.hk01.com/大国小事/60312713/百年非遗美食天津-狗不理-英文名叫go-believe-网民赞-神翻译)
+出处：[中国非物质文化遗产网：狗不理包子传统手工制作技艺（1869年学徒、1882年德聚号）](https://www.ihchina.cn/project_details/14644.html)；[北京旅游网：天津特色小吃狗不理包子（半发面水打馅、1956年定名天津包子）](https://www.visitbeijing.com.cn/article/4EY8AWfgmCq)；[北京旅游网：天津百年老店（狗不理为“天津三绝”之首）](https://www.visitbeijing.com.cn/article/4ICls2Kvv27)；[香港01：狗不理英文名Go Believe（国家级非遗、始创1858年之说）](https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60312713/%E7%99%BE%E5%B9%B4%E9%9D%9E%E9%81%97%E7%BE%8E%E9%A3%9F%E5%A4%A9%E6%B4%A5-%E7%8B%97%E4%B8%8D%E7%90%86-%E8%8B%B1%E6%96%87%E5%90%8D%E5%8F%ABgo-believe-%E7%BD%91%E6%B0%91%E8%B5%9E-%E7%A5%9E%E7%BF%BB%E8%AF%91)
 
 ### 麻婆豆腐
 
@@ -754,7 +754,7 @@
 
 姜撞奶又叫姜汁撞奶，是起源于广州番禺沙湾古镇的热甜品，只用姜、奶、糖三样材料，最初用的是水牛奶。做法是先把老姜磨碎榨汁，再把加糖煮过、冷却到七八十摄氏度的热奶猛地冲进盛姜汁的碗里，几分钟后就凝成嫩滑的奶冻，所谓“撞”就是这一冲。它能凝固靠的是姜汁里的蛋白酶：在合适的温度下，蛋白酶作用于奶中的酪蛋白，让奶像豆腐花一样凝结。所以做姜撞奶要用蛋白酶多、活性高的老姜，不能用嫩姜；姜汁里粉黄色的沉淀物蛋白酶最多，撞奶前要搅匀；奶温要在70℃以上才凝，一般认为70—80℃最理想，有温度计的话用75℃；姜汁太少、奶太多或用脱脂奶也容易失败。看似简单的三样东西，靠的却是对温度和比例的经验拿捏。
 
-出处：[Wikipedia：Ginger milk curd（起源番禺沙湾、原用水牛奶）](https://en.wikipedia.org/wiki/Ginger_milk)；[香港01：姜汁撞奶的原理与不失败秘诀（蛋白酶、70—80℃）](https://global.hk01.com/教煮/60385891/姜汁撞奶-软滑凝固不失败5秘技-教你目测牛奶温度免用温度计)；[食力（foodNEXT）：为什么要用老姜](https://www.foodnext.net/science/knowledge/paper/5852690645)
+出处：[Wikipedia：Ginger milk curd（起源番禺沙湾、原用水牛奶）](https://en.wikipedia.org/wiki/Ginger_milk)；[香港01：姜汁撞奶的原理与不失败秘诀（蛋白酶、70—80℃）](https://global.hk01.com/%E6%95%99%E7%85%AE/60385891/%E5%A7%9C%E6%B1%81%E6%92%9E%E5%A5%B6-%E8%BD%AF%E6%BB%91%E5%87%9D%E5%9B%BA%E4%B8%8D%E5%A4%B1%E8%B4%A55%E7%A7%98%E6%8A%80-%E6%95%99%E4%BD%A0%E7%9B%AE%E6%B5%8B%E7%89%9B%E5%A5%B6%E6%B8%A9%E5%BA%A6%E5%85%8D%E7%94%A8%E6%B8%A9%E5%BA%A6%E8%AE%A1)；[食力（foodNEXT）：为什么要用老姜](https://www.foodnext.net/science/knowledge/paper/5852690645)
 
 ## 计划经济时期
 

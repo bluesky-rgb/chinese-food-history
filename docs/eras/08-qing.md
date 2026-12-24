@@ -192,7 +192,7 @@
 
 > 注：广式烧腊的历史常被追溯到周代“八珍”中的“炮豚”和南越王墓出土的烧烤器皿，但这些说明的是烤猪的悠久，与叉烧并没有直接的传承关系。
 
-出处：[汉典：叉烧（由“插烧”演变而来）](https://www.zdic.net/hant/叉烧)；[珠江时报：广式烧腊与九江叉烧](https://szb.nanhaitoday.com/epaper/zjsb/html/2020-09/05/content_15286.htm)；[米其林指南：叉烧的历史（拖地叉烧与脢头叉烧）](https://guide.michelin.com/tw/zh_TW/article/features/iconic-dish-char-siu-history-recommendation)
+出处：[汉典：叉烧（由“插烧”演变而来）](https://www.zdic.net/hant/%E5%8F%89%E7%83%A7)；[珠江时报：广式烧腊与九江叉烧](https://szb.nanhaitoday.com/epaper/zjsb/html/2020-09/05/content_15286.htm)；[米其林指南：叉烧的历史（拖地叉烧与脢头叉烧）](https://guide.michelin.com/tw/zh_TW/article/features/iconic-dish-char-siu-history-recommendation)
 
 ### 潮汕卤鹅
 
@@ -224,7 +224,7 @@
 
 > 注：甘蓝传入大陆的具体时间和路线，说法不一，可能有海路和经俄国两条来源。
 
-出处：[工商时报（李廼澔《餐桌上的台湾史》）：荷治时期的甘蓝种子与“番芥蓝”“高丽菜”的称呼](https://www.ctee.com.tw/news/20240720700003-431001)；[联合新闻网：《续修台湾府志》（1764）才有番芥蓝记载](https://udn.com/news/story/7266/9336712)；[汉典：洋白菜（近百年来传入我国的蔬菜）](https://www.zdic.net/hans/洋白菜)；[凤凰网：卷心菜与甘蓝家族](https://news.ifeng.com/c/7faGsznFTY0)
+出处：[工商时报（李廼澔《餐桌上的台湾史》）：荷治时期的甘蓝种子与“番芥蓝”“高丽菜”的称呼](https://www.ctee.com.tw/news/20240720700003-431001)；[联合新闻网：《续修台湾府志》（1764）才有番芥蓝记载](https://udn.com/news/story/7266/9336712)；[汉典：洋白菜（近百年来传入我国的蔬菜）](https://www.zdic.net/hans/%E6%B4%8B%E7%99%BD%E8%8F%9C)；[凤凰网：卷心菜与甘蓝家族](https://news.ifeng.com/c/7faGsznFTY0)
 
 ## 水果与坚果
 
@@ -294,7 +294,7 @@
 
 > 注：“沙茶”得名还有“马来话‘三块’之意”“避‘杀爹’之讳”等说法，属于民间解释。
 
-出处：[微笑台湾：沙茶的“祖先”住国外？（潮汕移民与沙嗲的改良）](https://smiletaiwan.cw.com.tw/article/4330)；[汉典：沙茶（原是印尼的风味食品，传入闽南后调成沙茶酱）](https://www.zdic.net/hans/沙茶)；[虎嗅：蘸料，潮汕美味的终极奥义（19世纪初随客商华侨传入、三派）](https://www.huxiu.com/article/3066959.html)；[食力foodNEXT：沙茶酱与南洋沙嗲（曾龄仪研究）](https://www.foodnext.net/life/culture/paper/5975342230)
+出处：[微笑台湾：沙茶的“祖先”住国外？（潮汕移民与沙嗲的改良）](https://smiletaiwan.cw.com.tw/article/4330)；[汉典：沙茶（原是印尼的风味食品，传入闽南后调成沙茶酱）](https://www.zdic.net/hans/%E6%B2%99%E8%8C%B6)；[虎嗅：蘸料，潮汕美味的终极奥义（19世纪初随客商华侨传入、三派）](https://www.huxiu.com/article/3066959.html)；[食力foodNEXT：沙茶酱与南洋沙嗲（曾龄仪研究）](https://www.foodnext.net/life/culture/paper/5975342230)
 
 ### 镇江香醋与恒顺
 
@@ -460,7 +460,7 @@
 
 > 注：《养小录》成书年份一般定为康熙三十七年（1698年），此处取通行说法。
 
-出处：[Simplelits：《养小录》简介（顾仲、三卷分类、190多种食品、浙江风味）](https://simplelits.com/books/classical/classical-04914-养小录)；[机核网：《养小录》选译（橄榄茶、梅花茶、茉莉蜜、核桃去膻、甜面酱）](https://www.gcores.com/articles/184560)
+出处：[Simplelits：《养小录》简介（顾仲、三卷分类、190多种食品、浙江风味）](https://simplelits.com/books/classical/classical-04914-%E5%85%BB%E5%B0%8F%E5%BD%95)；[机核网：《养小录》选译（橄榄茶、梅花茶、茉莉蜜、核桃去膻、甜面酱）](https://www.gcores.com/articles/184560)
 
 ### 清宫御茶膳房与膳底档
 
@@ -478,7 +478,7 @@
 
 > 注：“第一本川菜菜谱”“李调元是川菜之父”是四川学者的评价；书中菜点实际以江南风味为主。
 
-出处：[Simplelits：醒园录（上下2卷121则、江南风味为主兼有四川、北京、西洋品种）](https://simplelits.com/books/classical/classical-04793-醒园录)；[川观新闻：李调元——编刊《醒园录》、“川菜之父”之说、《函海》](https://cbgc.scol.com.cn/news/299854)；[澎湃新闻（方志四川）：王国平《李调元：贯通古今的巴蜀大才》（1734—1803、1782年流放伊犁）](https://m.thepaper.cn/newsDetail_forward_10414807)；[澎湃新闻：清代菜单里的“白面饽饽”（引《醒园录》做满洲饽饽法）](https://www.thepaper.cn/newsDetail_forward_6454432)
+出处：[Simplelits：醒园录（上下2卷121则、江南风味为主兼有四川、北京、西洋品种）](https://simplelits.com/books/classical/classical-04793-%E9%86%92%E5%9B%AD%E5%BD%95)；[川观新闻：李调元——编刊《醒园录》、“川菜之父”之说、《函海》](https://cbgc.scol.com.cn/news/299854)；[澎湃新闻（方志四川）：王国平《李调元：贯通古今的巴蜀大才》（1734—1803、1782年流放伊犁）](https://m.thepaper.cn/newsDetail_forward_10414807)；[澎湃新闻：清代菜单里的“白面饽饽”（引《醒园录》做满洲饽饽法）](https://www.thepaper.cn/newsDetail_forward_6454432)
 
 ### 《随园食单》
 
@@ -594,7 +594,7 @@
 
 > 注：萨其马的来历有满族点心、喇嘛点心等说法；早期萨其马上撒的果料究竟是什么，有人考证为东北的蓝靛果，尚无定论。
 
-出处：[汉典：饽饽（满族面食统称、萨其马与驴打滚、饽饽铺与大八件）](https://www.zdic.net/hans/餑餑)；[中国新闻网：“萨其马”及北京点心铺（《光绪顺天府志》赛利马条）](https://www.chinanews.com/zhuanzhu/2000-09-25/224.html)；[澎湃新闻（东城区妇联）：《吃货辞典》萨其马（《御制增订清文鉴》sacima释义）](https://m.thepaper.cn/newsDetail_forward_7435297)；[澎湃新闻：满族传承久远的十大美食](https://m.thepaper.cn/newsDetail_forward_18997384)
+出处：[汉典：饽饽（满族面食统称、萨其马与驴打滚、饽饽铺与大八件）](https://www.zdic.net/hans/%E9%A4%91%E9%A4%91)；[中国新闻网：“萨其马”及北京点心铺（《光绪顺天府志》赛利马条）](https://www.chinanews.com/zhuanzhu/2000-09-25/224.html)；[澎湃新闻（东城区妇联）：《吃货辞典》萨其马（《御制增订清文鉴》sacima释义）](https://m.thepaper.cn/newsDetail_forward_7435297)；[澎湃新闻：满族传承久远的十大美食](https://m.thepaper.cn/newsDetail_forward_18997384)
 
 ### 稻香村：从苏州观前街到北京前门
 
@@ -692,7 +692,7 @@
 
 > 注：常说的“1858年始创”与非遗网所记“1869年学徒、1882年开德聚号”不一致；“狗不理”得名的故事有多种版本。
 
-出处：[中国非物质文化遗产网：狗不理包子传统手工制作技艺（1869年学徒、1882年德聚号）](https://www.ihchina.cn/project_details/14644.html)；[北京旅游网：天津特色小吃狗不理包子（半发面水打馅、1956年定名天津包子）](https://www.visitbeijing.com.cn/article/4EY8AWfgmCq)；[北京旅游网：天津百年老店（狗不理为“天津三绝”之首）](https://www.visitbeijing.com.cn/article/4ICls2Kvv27)；[香港01：狗不理英文名Go Believe（国家级非遗、始创1858年之说）](https://global.hk01.com/大国小事/60312713/百年非遗美食天津-狗不理-英文名叫go-believe-网民赞-神翻译)
+出处：[中国非物质文化遗产网：狗不理包子传统手工制作技艺（1869年学徒、1882年德聚号）](https://www.ihchina.cn/project_details/14644.html)；[北京旅游网：天津特色小吃狗不理包子（半发面水打馅、1956年定名天津包子）](https://www.visitbeijing.com.cn/article/4EY8AWfgmCq)；[北京旅游网：天津百年老店（狗不理为“天津三绝”之首）](https://www.visitbeijing.com.cn/article/4ICls2Kvv27)；[香港01：狗不理英文名Go Believe（国家级非遗、始创1858年之说）](https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60312713/%E7%99%BE%E5%B9%B4%E9%9D%9E%E9%81%97%E7%BE%8E%E9%A3%9F%E5%A4%A9%E6%B4%A5-%E7%8B%97%E4%B8%8D%E7%90%86-%E8%8B%B1%E6%96%87%E5%90%8D%E5%8F%ABgo-believe-%E7%BD%91%E6%B0%91%E8%B5%9E-%E7%A5%9E%E7%BF%BB%E8%AF%91)
 
 ### 麻婆豆腐
 

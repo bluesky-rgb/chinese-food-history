@@ -237,7 +237,7 @@
 
 > 注：具体传入时间说法不一：有说1520—1540年间由葡萄牙人带到广东沿海，也有说16世纪末以后。
 
-出处：[国家生物信息中心：菠萝的地理分布](https://ngdc.cncb.ac.cn/tcod/pineapple?lang=zh)；[星岛日报：香港菠萝的来历](https://www.stheadline.com/zh-hans/columnists/lifestyle/1887440/猛料阿Sir讲古香港菠萝)；[中国热带农业科学院：菠萝和凤梨是同一种水果](https://www.catas.cn/contents/8/216567.html)
+出处：[国家生物信息中心：菠萝的地理分布](https://ngdc.cncb.ac.cn/tcod/pineapple?lang=zh)；[星岛日报：香港菠萝的来历](https://www.stheadline.com/zh-hans/columnists/lifestyle/1887440/%E7%8C%9B%E6%96%99%E9%98%BFSir%E8%AE%B2%E5%8F%A4%E9%A6%99%E6%B8%AF%E8%8F%A0%E8%90%9D)；[中国热带农业科学院：菠萝和凤梨是同一种水果](https://www.catas.cn/contents/8/216567.html)
 
 ### 向日葵与葵花籽
 
@@ -287,7 +287,7 @@
 
 > 注：这一时期台湾处于日本殖民统治之下，产业利润主要归日资所有。
 
-出处：[香港01：菠萝传奇——台湾菠萝罐头产业如何跃居世界前三（冈村庄太郎、1902年凤山设厂）](https://www.hk01.com/藝文中國/595139/菠蘿傳奇-日資獨佔-台灣菠蘿罐頭產業如何躍居世界前三)；[关键评论网（王御风、黄于津）：东洋制罐与“夏威夷模式”](https://www.thenewslens.com/article/114477)；[微笑台湾：凤梨罐头的黄金年代（1930年达到顶峰、1935年合并）](https://smiletaiwan.cw.com.tw/article/1512)；[香港01：菠萝传奇——1938年产量167万箱居世界第三及战时衰落](https://www.hk01.com/藝文中國/596551/菠蘿傳奇-昔日菠蘿工廠入選旅遊指南-竟是日本誇耀殖民成就)
+出处：[香港01：菠萝传奇——台湾菠萝罐头产业如何跃居世界前三（冈村庄太郎、1902年凤山设厂）](https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/595139/%E8%8F%A0%E8%98%BF%E5%82%B3%E5%A5%87-%E6%97%A5%E8%B3%87%E7%8D%A8%E4%BD%94-%E5%8F%B0%E7%81%A3%E8%8F%A0%E8%98%BF%E7%BD%90%E9%A0%AD%E7%94%A2%E6%A5%AD%E5%A6%82%E4%BD%95%E8%BA%8D%E5%B1%85%E4%B8%96%E7%95%8C%E5%89%8D%E4%B8%89)；[关键评论网（王御风、黄于津）：东洋制罐与“夏威夷模式”](https://www.thenewslens.com/article/114477)；[微笑台湾：凤梨罐头的黄金年代（1930年达到顶峰、1935年合并）](https://smiletaiwan.cw.com.tw/article/1512)；[香港01：菠萝传奇——1938年产量167万箱居世界第三及战时衰落](https://www.hk01.com/%E8%97%9D%E6%96%87%E4%B8%AD%E5%9C%8B/596551/%E8%8F%A0%E8%98%BF%E5%82%B3%E5%A5%87-%E6%98%94%E6%97%A5%E8%8F%A0%E8%98%BF%E5%B7%A5%E5%BB%A0%E5%85%A5%E9%81%B8%E6%97%85%E9%81%8A%E6%8C%87%E5%8D%97-%E7%AB%9F%E6%98%AF%E6%97%A5%E6%9C%AC%E8%AA%87%E8%80%80%E6%AE%96%E6%B0%91%E6%88%90%E5%B0%B1)
 
 ## 计划经济时期
 

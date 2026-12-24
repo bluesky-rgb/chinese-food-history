@@ -64,7 +64,7 @@
 
 > 注：《左传》说夏王孔甲吃过刘累用死龙做的醢，属传说；有人推测“龙”其实是鳄鱼。
 
-出处：《周礼·天官·醢人》；[新京报（谌旭彬）：最先出现的是肉酱（郑玄所记工艺、《礼记·内则》酱的搭配、不得其酱不食）](https://www.bjnews.com.cn/detail/1780819317169152.html)；[台湾客家语常用词辞典：醢（醢人、郑玄注、客家咸醢汁）](https://hakkadict.moe.edu.tw/static/resource/飲食/109_007_醢.pdf)；[澎湃新闻：《周礼》中的兔醢、雁醢、蚳醢、蠃醢、蜱醢](https://www.thepaper.cn/newsDetail_forward_2066537)
+出处：《周礼·天官·醢人》；[新京报（谌旭彬）：最先出现的是肉酱（郑玄所记工艺、《礼记·内则》酱的搭配、不得其酱不食）](https://www.bjnews.com.cn/detail/1780819317169152.html)；[台湾客家语常用词辞典：醢（醢人、郑玄注、客家咸醢汁）](https://hakkadict.moe.edu.tw/static/resource/%E9%A3%B2%E9%A3%9F/109_007_%E9%86%A2.pdf)；[澎湃新闻：《周礼》中的兔醢、雁醢、蚳醢、蠃醢、蜱醢](https://www.thepaper.cn/newsDetail_forward_2066537)
 
 ### 饴与蜜
 
@@ -148,7 +148,7 @@
 
 > 注：“若作酒醴，尔惟曲蘖”出自《尚书·说命》，该篇属于《古文尚书》，学界多认为是后人伪作，不能直接当作商代文献。
 
-出处：[中山大学学报（自然科学版）：中国古代人民对酿酒发酵化学的贡献（曹操九酝法、《齐民要术》用曲量、红曲与《天工开物》）](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43655137/lowqualitypdf/中国古代人民对酿酒发酵化学的贡献.pdf)；[Chinese Moment：用酒曲造酒（《齐民要术》记述12种制酒曲方法）](https://chinesemoment.com/?p=13908)；[大众新闻：酒曲与踩曲女工（大曲、小曲、麸曲，高温大曲酿酱香酒）](https://m.dzplus.dzng.com/share/general/0/NEWS2459119MLURVTROQITKT)；[PubMed：《齐民要术》造神曲法对后世六神曲的影响](https://www.pubmed.gov/35570342/)
+出处：[中山大学学报（自然科学版）：中国古代人民对酿酒发酵化学的贡献（曹操九酝法、《齐民要术》用曲量、红曲与《天工开物》）](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43655137/lowqualitypdf/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E4%BA%BA%E6%B0%91%E5%AF%B9%E9%85%BF%E9%85%92%E5%8F%91%E9%85%B5%E5%8C%96%E5%AD%A6%E7%9A%84%E8%B4%A1%E7%8C%AE.pdf)；[Chinese Moment：用酒曲造酒（《齐民要术》记述12种制酒曲方法）](https://chinesemoment.com/?p=13908)；[大众新闻：酒曲与踩曲女工（大曲、小曲、麸曲，高温大曲酿酱香酒）](https://m.dzplus.dzng.com/share/general/0/NEWS2459119MLURVTROQITKT)；[PubMed：《齐民要术》造神曲法对后世六神曲的影响](https://www.pubmed.gov/35570342/)
 
 ### 醋
 
@@ -166,7 +166,7 @@
 
 先秦时南方已种甘蔗，主要榨汁喝（“柘浆”）或生吃，后来把蔗汁晒煮成较浓的“蔗饧”。汉魏时从西域传来块状的“石蜜”，魏文帝曹丕曾拿五饼“西国石蜜”向孙权夸耀。贞观二十一年（647年）唐太宗派人到印度摩揭陀国学习熬糖法，回国后令扬州照法制作，据说品质胜过印度。季羡林在一张敦煌残卷背面读出了印度制“煞割令”（糖）的方法，写成巨著《糖史》。北宋已有固体的“糖霜”，南宋王灼《糖霜谱》专记四川遂宁的冰糖制法，但宋人日常吃的“沙糖”多还是湿软的糖浆。明代宋应星《天工开物·甘嗜》记载了用黄泥水淋糖脱色制白糖的方法；明清时福建、广东、四川等地大片专业种蔗，糖由海路远销江浙。
 
-出处：《新唐书·西域传上·摩揭它》；[新京报：季羡林《糖史》自序（先秦有“柘”、唐太宗遣使学熬糖法、敦煌残卷）](https://www.bjnews.com.cn/detail/1773647289169492.html)；[人民周刊：丝路“糖史”（柘浆、蔗饧与曹丕赠孙权西国石蜜）](https://paper.people.com.cn/rmzk/html/2017-06/30/content_1788811.htm)；[澎湃新闻（孟晖）：宋人的沙糖与王灼《糖霜谱》](https://www.thepaper.cn/newsDetail_forward_4500697)；[新民晚报：唐太宗学熬糖法后令扬州仿制，胜过印度](https://xmwb.xinmin.cn/xmwbusa/resfile/2014-07-03/B09/B09.pdf)；[爱思想（赵国壮）：中国糖业经济的“明清变革”](https://www.aisixiang.com/data/121868.html)；[中山大学学报：中国古代蔗糖科学技术的经典——评《甘嗜》](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43657379/lowqualitypdf/中国古代蔗糖科学技术的经典——评《甘嗜》蔗糖部分.pdf)
+出处：《新唐书·西域传上·摩揭它》；[新京报：季羡林《糖史》自序（先秦有“柘”、唐太宗遣使学熬糖法、敦煌残卷）](https://www.bjnews.com.cn/detail/1773647289169492.html)；[人民周刊：丝路“糖史”（柘浆、蔗饧与曹丕赠孙权西国石蜜）](https://paper.people.com.cn/rmzk/html/2017-06/30/content_1788811.htm)；[澎湃新闻（孟晖）：宋人的沙糖与王灼《糖霜谱》](https://www.thepaper.cn/newsDetail_forward_4500697)；[新民晚报：唐太宗学熬糖法后令扬州仿制，胜过印度](https://xmwb.xinmin.cn/xmwbusa/resfile/2014-07-03/B09/B09.pdf)；[爱思想（赵国壮）：中国糖业经济的“明清变革”](https://www.aisixiang.com/data/121868.html)；[中山大学学报：中国古代蔗糖科学技术的经典——评《甘嗜》](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43657379/lowqualitypdf/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E8%94%97%E7%B3%96%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E7%9A%84%E7%BB%8F%E5%85%B8%E2%80%94%E2%80%94%E8%AF%84%E3%80%8A%E7%94%98%E5%97%9C%E3%80%8B%E8%94%97%E7%B3%96%E9%83%A8%E5%88%86.pdf)
 
 ### 胡椒
 
@@ -320,7 +320,7 @@
 
 > 注：“沙茶”得名还有“马来话‘三块’之意”“避‘杀爹’之讳”等说法，属于民间解释。
 
-出处：[微笑台湾：沙茶的“祖先”住国外？（潮汕移民与沙嗲的改良）](https://smiletaiwan.cw.com.tw/article/4330)；[汉典：沙茶（原是印尼的风味食品，传入闽南后调成沙茶酱）](https://www.zdic.net/hans/沙茶)；[虎嗅：蘸料，潮汕美味的终极奥义（19世纪初随客商华侨传入、三派）](https://www.huxiu.com/article/3066959.html)；[食力foodNEXT：沙茶酱与南洋沙嗲（曾龄仪研究）](https://www.foodnext.net/life/culture/paper/5975342230)
+出处：[微笑台湾：沙茶的“祖先”住国外？（潮汕移民与沙嗲的改良）](https://smiletaiwan.cw.com.tw/article/4330)；[汉典：沙茶（原是印尼的风味食品，传入闽南后调成沙茶酱）](https://www.zdic.net/hans/%E6%B2%99%E8%8C%B6)；[虎嗅：蘸料，潮汕美味的终极奥义（19世纪初随客商华侨传入、三派）](https://www.huxiu.com/article/3066959.html)；[食力foodNEXT：沙茶酱与南洋沙嗲（曾龄仪研究）](https://www.foodnext.net/life/culture/paper/5975342230)
 
 ### 镇江香醋与恒顺
 
@@ -382,7 +382,7 @@
 
 中国是碘缺乏病分布广、病情重的国家之一：据20世纪70年代调查，除上海外各省区都有不同程度的流行，全国有地方性甲状腺肿（“大脖子病”）患者近3500万人、地方性克汀病患者25万人。从20世纪50年代起，部分病区开始在食盐中加碘，到1985年，29个病区省份中已有18个在病区普及了碘盐。1979年国务院批转《食盐加碘防治地方性甲状腺肿暂行办法》；1991年中国承诺到2000年消除碘缺乏病，1994年国务院颁布《食盐加碘消除碘缺乏危害管理条例》，采取以长期供应加碘食盐为主的综合防治措施，碘盐由此走进几乎每家厨房。对沿海四省市居民的调查显示，他们膳食中的碘约84%来自碘盐，海带、紫菜、海鱼只占约2%。2017年条例修订后，购买无碘盐也比以前方便了。
 
-出处：[中国疾病预防控制中心：中国居民补碘指南（2018，碘缺乏病流行与食盐加碘历程）](https://m.chinacdc.cn/jkyj/yyyjk2/jswj13949/201905/W020190515542889158697.pdf)；[维基文库：食盐加碘消除碘缺乏危害管理条例（1994，废止1979年暂行办法）](https://zh.wikisource.org/wiki/食盐加碘消除碘缺乏危害管理条例)；[澎湃新闻（腾讯医典）：我们到底还要不要吃碘盐（膳食碘84.2%来自碘盐）](https://www.thepaper.cn/newsDetail_forward_12533079)；[爱范儿：施行24年的《补碘条例》首次大修，买无碘盐更容易](https://www.ifanr.com/1036434)
+出处：[中国疾病预防控制中心：中国居民补碘指南（2018，碘缺乏病流行与食盐加碘历程）](https://m.chinacdc.cn/jkyj/yyyjk2/jswj13949/201905/W020190515542889158697.pdf)；[维基文库：食盐加碘消除碘缺乏危害管理条例（1994，废止1979年暂行办法）](https://zh.wikisource.org/wiki/%E9%A3%9F%E7%9B%90%E5%8A%A0%E7%A2%98%E6%B6%88%E9%99%A4%E7%A2%98%E7%BC%BA%E4%B9%8F%E5%8D%B1%E5%AE%B3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B)；[澎湃新闻（腾讯医典）：我们到底还要不要吃碘盐（膳食碘84.2%来自碘盐）](https://www.thepaper.cn/newsDetail_forward_12533079)；[爱范儿：施行24年的《补碘条例》首次大修，买无碘盐更容易](https://www.ifanr.com/1036434)
 
 ## 改革开放以来
 
@@ -394,7 +394,7 @@
 
 > 注：公司正式注册成立一说为1997年。
 
-出处：[搜狐：陶华碧的发家史（凉粉店与辣椒酱）](https://www.sohu.com/a/218296234_680567)；[投资界：1996年8月借村委会两间房子办厂](https://news.pedaily.cn/201809/435262.shtml)；[香港01：民工潮与老干妈（1997年公司成立）](https://global.hk01.com/中国观察/60312543/被誉为-中国的可口可乐-老干妈创始人陶华碧出山救子又赚翻了)；[东方财富：老干妈市场份额约五分之一、2014年营收40亿元](https://finance.eastmoney.com/a/202601143619384249.html)
+出处：[搜狐：陶华碧的发家史（凉粉店与辣椒酱）](https://www.sohu.com/a/218296234_680567)；[投资界：1996年8月借村委会两间房子办厂](https://news.pedaily.cn/201809/435262.shtml)；[香港01：民工潮与老干妈（1997年公司成立）](https://global.hk01.com/%E4%B8%AD%E5%9B%BD%E8%A7%82%E5%AF%9F/60312543/%E8%A2%AB%E8%AA%89%E4%B8%BA-%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%8F%AF%E5%8F%A3%E5%8F%AF%E4%B9%90-%E8%80%81%E5%B9%B2%E5%A6%88%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%99%B6%E5%8D%8E%E7%A2%A7%E5%87%BA%E5%B1%B1%E6%95%91%E5%AD%90%E5%8F%88%E8%B5%9A%E7%BF%BB%E4%BA%86)；[东方财富：老干妈市场份额约五分之一、2014年营收40亿元](https://finance.eastmoney.com/a/202601143619384249.html)
 
 ### “地沟油”整治
 

@@ -108,7 +108,7 @@
 
 > 注：“若作酒醴，尔惟曲蘖”出自《尚书·说命》，该篇属于《古文尚书》，学界多认为是后人伪作，不能直接当作商代文献。
 
-出处：[中山大学学报（自然科学版）：中国古代人民对酿酒发酵化学的贡献（曹操九酝法、《齐民要术》用曲量、红曲与《天工开物》）](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43655137/lowqualitypdf/中国古代人民对酿酒发酵化学的贡献.pdf)；[Chinese Moment：用酒曲造酒（《齐民要术》记述12种制酒曲方法）](https://chinesemoment.com/?p=13908)；[大众新闻：酒曲与踩曲女工（大曲、小曲、麸曲，高温大曲酿酱香酒）](https://m.dzplus.dzng.com/share/general/0/NEWS2459119MLURVTROQITKT)；[PubMed：《齐民要术》造神曲法对后世六神曲的影响](https://www.pubmed.gov/35570342/)
+出处：[中山大学学报（自然科学版）：中国古代人民对酿酒发酵化学的贡献（曹操九酝法、《齐民要术》用曲量、红曲与《天工开物》）](https://xuebaozr.sysu.edu.cn/rc-pub/front/front-article/download/43655137/lowqualitypdf/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E4%BA%BA%E6%B0%91%E5%AF%B9%E9%85%BF%E9%85%92%E5%8F%91%E9%85%B5%E5%8C%96%E5%AD%A6%E7%9A%84%E8%B4%A1%E7%8C%AE.pdf)；[Chinese Moment：用酒曲造酒（《齐民要术》记述12种制酒曲方法）](https://chinesemoment.com/?p=13908)；[大众新闻：酒曲与踩曲女工（大曲、小曲、麸曲，高温大曲酿酱香酒）](https://m.dzplus.dzng.com/share/general/0/NEWS2459119MLURVTROQITKT)；[PubMed：《齐民要术》造神曲法对后世六神曲的影响](https://www.pubmed.gov/35570342/)
 
 ### 醋
 
@@ -202,7 +202,7 @@
 
 胡床是从北方游牧民族传入的折叠坐具，类似今天的马扎。《后汉书·五行志》说汉灵帝“好胡服、胡帐、胡床、胡坐、胡饭”，京城贵戚争相效仿；宋人《事物纪原》说胡床就是后来的“交椅”。现存最早的胡床坐像见于敦煌莫高窟北魏第257窟。隋炀帝忌讳“胡”字，把胡床改名“交床”。考古学家李济认为，中国人放弃跪坐，大概源于胡床传入和佛教僧人跏趺坐的影响。唐代是跪坐、盘腿坐与垂足坐并存的时代，高桌、椅子开始在上层社会流行；到宋代，椅凳等高足家具普及到民间，结束了几千年的席地而坐，也让一家人围坐一张高桌吃饭成为可能。交椅携带方便又显身份，后来“第一把交椅”就成了地位的代名词。
 
-出处：《后汉书·五行志》（汉灵帝好胡床）；[中国非物质文化遗产网：汉灵帝好胡床与敦煌北魏257窟胡床坐像](https://www.ihchina.cn/art/detail/id/10363.html)；[朱大渭：中古汉人由跪坐到垂脚高坐（引李济《跪坐蹲居与箕踞》）](https://www.sohu.com/a/424150513_466973)；[爱思想（扬之水）：家具史中若干细节的考证（唐代低型与高型家具并行）](https://www.aisixiang.com/data/89266.html)；[澎湃新闻：古代“头把交椅”有多金贵（交椅前身是胡床）](https://thepaper.cn/newsDetail_forward_32822853)；[看中国：宋代高足家具普及民间，结束席地而坐](https://www.aboluowang.com/2021/1007/1656334.html)
+出处：《后汉书·五行志》（汉灵帝好胡床）；[中国非物质文化遗产网：汉灵帝好胡床与敦煌北魏257窟胡床坐像](https://www.ihchina.cn/art/detail/id/10363.html)；[朱大渭：中古汉人由跪坐到垂脚高坐（引李济《跪坐蹲居与箕踞》）](https://www.sohu.com/a/424150513_466973)；[爱思想（扬之水）：家具史中若干细节的考证（唐代低型与高型家具并行）](https://www.aisixiang.com/data/89266.html)；[澎湃新闻：古代“头把交椅”有多金贵（交椅前身是胡床）](https://thepaper.cn/newsDetail_forward_32822853)；[中时新闻网（刘海永《大宋饕客》节选）：宋代民间普遍使用桌椅，改变席地而坐](https://www.chinatimes.com/opinion/20201201000001-262107)
 
 ### 崔浩《食经》
 
@@ -232,7 +232,7 @@
 
 > 注：贾思勰任职，一说高阳太守，四库提要作高平太守。
 
-出处：贾思勰《齐民要术》；[维基文库：《齐民要术》（四库提要、自序）](https://zh.wikisource.org/zh-hans/%E9%BD%8A%E6%B0%91%E8%A6%81%E8%A1%93)；[维基文库：《齐民要术》卷第八（黄衣、黄蒸、常满盐）](https://zh.wikisource.org/wiki/%E9%BD%8A%E6%B0%91%E8%A6%81%E8%A1%93/%E5%8D%B7%E7%AC%AC%E5%85%AB)；[汉典：贾思勰（成书年代与内容构成）](https://www.zdic.net/hant/贾思勰)；[Wikipedia：Qimin Yaoshu](https://en.wikipedia.org/wiki/Qimin_Yaoshu)；[可可英语：《齐民要术》十卷九十二篇、援引古籍近200部](https://kekenet.com/read/201601/419327.shtml)
+出处：贾思勰《齐民要术》；[维基文库：《齐民要术》（四库提要、自序）](https://zh.wikisource.org/zh-hans/%E9%BD%8A%E6%B0%91%E8%A6%81%E8%A1%93)；[维基文库：《齐民要术》卷第八（黄衣、黄蒸、常满盐）](https://zh.wikisource.org/wiki/%E9%BD%8A%E6%B0%91%E8%A6%81%E8%A1%93/%E5%8D%B7%E7%AC%AC%E5%85%AB)；[汉典：贾思勰（成书年代与内容构成）](https://www.zdic.net/hant/%E8%B4%BE%E6%80%9D%E5%8B%B0)；[Wikipedia：Qimin Yaoshu](https://en.wikipedia.org/wiki/Qimin_Yaoshu)；[可可英语：《齐民要术》十卷九十二篇、援引古籍近200部](https://kekenet.com/read/201601/419327.shtml)
 
 ## 名菜与小吃
 
