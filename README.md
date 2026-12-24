@@ -20,7 +20,7 @@
 - [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：25 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：39 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：36 条
-- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：30 条
+- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：31 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：34 条
 - [宋](docs/eras/06-song.md)（960—1279年）：50 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：59 条
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：40 条
 - [饮品](docs/categories/drinks.md)：55 条
 - [器具与习惯](docs/categories/customs.md)：96 条
-- [名菜与小吃](docs/categories/dishes.md)：112 条
+- [名菜与小吃](docs/categories/dishes.md)：113 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 512 条按年代排列
+- [总时间线](docs/timeline.md)：全部 513 条按年代排列
 - [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -344,6 +344,7 @@ scripts/review95.py  第九十五次复查：合并重复的醪糟条目（备�
 scripts/expand161.py  第一百六十一次扩充：郫县豆瓣、咸鸭蛋与高邮鸭蛋（备查）
 scripts/review96.py  第九十六次复查：回锅肉补参见郫县豆瓣（备查）
 scripts/expand162.py  第一百六十二次扩充：八角（大料）（备查）
+scripts/expand163.py  第一百六十三次扩充：烤乳猪（炙豚）（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
