@@ -315,6 +315,7 @@ scripts/expand142.py  第一百四十二次扩充：菰与茭白、柚、绿豆�
 scripts/expand143.py  第一百四十三次扩充：山楂、无花果（备查）
 scripts/expand144.py  第一百四十四次扩充：四季豆（菜豆）（备查）
 scripts/expand145.py  第一百四十五次扩充：芥菜与涪陵榨菜（备查）
+scripts/review85.py  第八十五次复查：正德禁猪补充史料性质说明（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
