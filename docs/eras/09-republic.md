@@ -6,7 +6,7 @@
 
 ← [清](08-qing.md) · [返回目录](../../README.md) · [计划经济时期](10-planned.md) →
 
-本期条目：主食 6，肉食与水产 1，蔬菜 1，水果与坚果 1，调味 2，饮品 2，器具与习惯 4，名菜与小吃 11，共 28 条。
+本期条目：主食 6，肉食与水产 1，蔬菜 1，水果与坚果 1，调味 2，饮品 2，器具与习惯 5，名菜与小吃 11，共 29 条。
 
 ## 主食
 
@@ -161,6 +161,14 @@
 搪瓷是在薄钢板表面涂上一层类似玻璃的瓷釉烧成的，耐磨、不怕摔、容易清洗。1916年，英国人麦克格雷戈（J. H. McGregor）在上海开设了中国第一家搪瓷厂，不久又与华商徐道生合办搪瓷厂，此后上海成为国内搪瓷业的中心；起初花纹都靠手绘，只有富裕人家用得起。到计划经济时期，搪瓷脸盆、口杯、饭碗、盘子和痰盂成了几乎每个家庭的日用品；搪瓷制品也常被用作奖品，例如1956年天津市人民委员会颁给烈军属和复员军人积极分子的搪瓷脸盆。上海人回忆，幼儿园午后点心时每个孩子都捧着搪瓷杯喝热牛奶。后来不锈钢、塑料和一次性餐具普及，搪瓷逐渐退出餐桌，近年又以“复古”的面目重新流行。
 
 出处：[Shanghai Daily：From daily necessity to antique treasure（1916年英国人把搪瓷技术引入上海）](https://www.shine.cn/feature/art-culture/1812015996)；[Industrial History of Hong Kong：Hsu Long-sing and Kiu Foong Enamel Factory（McGregor 1916年创办中国第一家搪瓷厂、与徐道生合办）](https://industrialhistoryhk.org/?p=44158)；[Shanghai Daily：Enamelware inheritor establishes new brand（1916年搪瓷进入中国市场，上海率先量产）](https://www.shine.cn/feature/district/2305297251/)；[Mao Era Objects：Washbasin（1956年天津市人民委员会奖品搪瓷脸盆）](https://maoeraobjects.ac.uk/object-biographies/washbasin)
+
+### 营养学的引入与《中国民众最低限度之营养需要》
+
+*1920年代起；1926年中国生理学会成立；1938年中华医学会营养委员会报告；1946年中国营养学会成立 · 外来，来自欧美现代营养科学 · 地点：北平协和医学院、上海中华医学会*
+
+20世纪初，现代营养科学随西医传入中国。营养学者参与了1926年2月中国生理学会的创建，早期营养研究论文多发表在《中国生理学杂志》《中华医学杂志》等刊物上。北平协和医学院的生化学家吴宪与妻子严彩韵合作开展蛋白质与营养研究，合写了中国第一部营养学教科书，此书一直重印到1990年代。1930年代，一些科学家和知识分子开始用营养学眼光重新审视中国人的传统饮食，并把这种思考转化为科学的营养政策。1938年，中华医学会公共卫生委员会特组营养委员会发表报告《中国民众最低限度之营养需要》，次年在《中华医学杂志》刊出英文版，为战时的膳食供给提供依据。研究者指出，城市市民对身体健康的关切和对新食物的好奇，推动了国家主导的膳食改良运动，它在抗日战争期间达到高潮，并延续到1950年代；营养与厨房卫生被联系在一起，讲究营养成了个人参与“进步”的一种方式。1946年12月，中国生理学会的营养学者成立了第一个中国营养学会，并创办《中国营养学杂志》（参见“豆浆成为‘摩登饮品’”）。
+
+出处：[Experimental Biology and Medicine：中国营养学发展史（1926年生理学会、1946年营养学会）](https://www.ebm-journal.org/journals/experimental-biology-and-medicine/articles/10.3181/00379727-171-41468/full)；[Wikipedia: Daisy Yen Wu（严彩韵与吴宪合写第一部中文营养学教科书）](https://www.wikipedia.org/wiki/Daisy_Yen)；[Taylor & Francis（2022）：1930年代中国科学家对饮食的历史化与营养政策；中华医学会1938年报告](https://informahealthcare.com/doi/full/10.1080/18752160.2022.2096815)；[Modern Asian Studies（2015）：Patriots' Scientific Diet——中国的营养科学与膳食改良运动（1910s—1950s）](https://www.cambridge.org/core/journals/modern-asian-studies/article/patriots-scientific-diet-nutrition-science-and-dietary-reform-campaigns-in-china-1910s1950s/1E116B2BB756BF5EE9075F856F9375B2)；[Asia Pacific Perspectives（2021）：营养成为厨房卫生的身体对应物](https://jayna.usfca.edu/asia-pacific-perspectives/journal/asia-pacific-perspectives/v17n1/yu.html)
 
 ### 田赋征实与粮食库券
 

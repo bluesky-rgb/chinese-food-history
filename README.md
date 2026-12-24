@@ -25,19 +25,19 @@
 - [宋](docs/eras/06-song.md)（960—1279年）：48 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：51 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：85 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：28 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：25 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：29 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：27 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：58 条
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：70 条
+- [主食](docs/categories/staples.md)：71 条
 - [肉食与水产](docs/categories/meat.md)：48 条
-- [蔬菜](docs/categories/vegetables.md)：33 条
+- [蔬菜](docs/categories/vegetables.md)：34 条
 - [水果与坚果](docs/categories/fruits.md)：28 条
 - [调味](docs/categories/seasonings.md)：37 条
 - [饮品](docs/categories/drinks.md)：51 条
-- [器具与习惯](docs/categories/customs.md)：90 条
+- [器具与习惯](docs/categories/customs.md)：91 条
 - [名菜与小吃](docs/categories/dishes.md)：89 条
 
 **畜牧与养殖**
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 446 条按年代排列
-- [外来食物一览](docs/imports.md)：87 条
+- [总时间线](docs/timeline.md)：全部 449 条按年代排列
+- [外来食物一览](docs/imports.md)：88 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -296,6 +296,7 @@ scripts/expand127.py  第一百二十七次扩充：榆林农牧交错带的牛�
 scripts/review81.py  第八十一次复查：清除被排除网站来源、URL统一编码、茶经与茶税时间分歧（备查）
 scripts/expand128.py  第一百二十八次扩充：伊尹与本味、酒诰与殷人重酒周人重食、崔寔四民月令（备查）
 scripts/expand129.py  第一百二十九次扩充：海昏侯墓的饮食遗存、郑国渠与关中为沃野（备查）
+scripts/expand130.py  第一百三十次扩充：营养学的引入、自留地与农村集市贸易、农业学大寨（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
