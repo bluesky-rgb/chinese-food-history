@@ -25,7 +25,7 @@
 - [宋](docs/eras/06-song.md)（960—1279年）：50 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：56 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：97 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：33 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：34 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：29 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：68 条
 
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：38 条
 - [饮品](docs/categories/drinks.md)：51 条
 - [器具与习惯](docs/categories/customs.md)：96 条
-- [名菜与小吃](docs/categories/dishes.md)：104 条
+- [名菜与小吃](docs/categories/dishes.md)：105 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 496 条按年代排列
+- [总时间线](docs/timeline.md)：全部 497 条按年代排列
 - [外来食物一览](docs/imports.md)：95 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -329,6 +329,7 @@ scripts/review90.py  第九十次复查：畜牧“蜜蜂”专题补宋元养�
 scripts/review91.py  第九十一次复查：蜜蜂节点人名改按来源拼写（备查）
 scripts/expand151.py  第一百五十一次扩充：年夜饭与守岁、挂面、豆花与豆腐脑（备查）
 scripts/expand152.py  第一百五十二次扩充：沙河粉、十八街麻花（备查）
+scripts/expand153.py  第一百五十三次扩充：黄桥烧饼（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
