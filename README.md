@@ -25,8 +25,8 @@
 - [宋](docs/eras/06-song.md)（960—1279年）：50 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：54 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：93 条
-- [民国](docs/eras/09-republic.md)（1912—1949年）：31 条
-- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：27 条
+- [民国](docs/eras/09-republic.md)（1912—1949年）：32 条
+- [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：28 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：61 条
 
 **按类别**
@@ -38,7 +38,7 @@
 - [调味](docs/categories/seasonings.md)：38 条
 - [饮品](docs/categories/drinks.md)：51 条
 - [器具与习惯](docs/categories/customs.md)：91 条
-- [名菜与小吃](docs/categories/dishes.md)：97 条
+- [名菜与小吃](docs/categories/dishes.md)：99 条
 
 **畜牧与养殖**
 
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 473 条按年代排列
+- [总时间线](docs/timeline.md)：全部 475 条按年代排列
 - [外来食物一览](docs/imports.md)：91 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -310,6 +310,7 @@ scripts/review84.py  第八十四次复查：油条、稻香村、茱萸补充�
 scripts/expand138.py  第一百三十八次扩充：回锅肉、南翔小笼、腊汁肉夹馍（备查）
 scripts/expand139.py  第一百三十九次扩充：鱼香肉丝、卤煮火烧与炒肝（备查）
 scripts/expand140.py  第一百四十次扩充：腌笃鲜、酸菜鱼与重庆江湖菜（备查）
+scripts/expand141.py  第一百四十一次扩充：白切鸡与清平鸡、东北菜的形成（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
