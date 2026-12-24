@@ -43,6 +43,10 @@ def check_src(where, src):
             continue  # 允许只有书名的出处
         if not URL.match(u):
             issues["URL格式"].append(f"{where}：{u}")
+        if any(ord(c) > 127 for c in u) or " " in u:
+            issues["URL含未编码字符（请用百分号编码）"].append(f"{where}：{u}")
+        if any(b in u for b in ("epochtimes", "ntdtv", "secretchina", "aboluowang")):
+            issues["来源属于约定排除的网站"].append(f"{where}：{u}")
         seen[u] += 1
     for u, n in seen.items():
         if n > 1:
