@@ -305,6 +305,7 @@ scripts/expand134.py  第一百三十四次扩充：清代粮价陈报与粮价�
 scripts/expand135.py  第一百三十五次扩充：杨梅、龙眼、芹菜（备查）
 scripts/expand136.py  第一百三十六次扩充：香蕉、冬瓜、洋葱（备查）
 scripts/expand137.py  第一百三十七次扩充：枇杷、草莓（备查）
+scripts/review83.py  第八十三次复查：养小录补充来源与成书渊源（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
