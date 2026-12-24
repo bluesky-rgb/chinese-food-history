@@ -297,6 +297,7 @@ scripts/review81.py  第八十一次复查：清除被排除网站来源、URL�
 scripts/expand128.py  第一百二十八次扩充：伊尹与本味、酒诰与殷人重酒周人重食、崔寔四民月令（备查）
 scripts/expand129.py  第一百二十九次扩充：海昏侯墓的饮食遗存、郑国渠与关中为沃野（备查）
 scripts/expand130.py  第一百三十次扩充：营养学的引入、自留地与农村集市贸易、农业学大寨（备查）
+scripts/review82.py  第八十二次复查：炸牛奶与普洱茶补充来源、炸牛奶诞生年代分歧（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
