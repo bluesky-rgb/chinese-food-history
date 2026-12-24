@@ -76,7 +76,7 @@
 
 出处：[澎湃新闻（2025）：面向粮食安全的耕地数量、质量、生态“三位一体”保护](https://www.thepaper.cn/newsDetail_forward_31170422)；[国家发展改革委：“十一五”规划详解——加快发展现代农业](https://www.ndrc.gov.cn/xwdt/gdzt/ghjd/15jsxnc/200603/t20060324_1201580.html)；[新浪财经（2006）：国务院驳回土地规划纲要](https://finance.sina.com.cn/20060922/1027941899.shtml)；[环球网（新华网）：18亿亩耕地红线面临挑战](https://china.huanqiu.com/article/9CaKrnJl72z)；[中国政府网：《中华人民共和国粮食安全保障法》全文](https://www.gov.cn/yaowen/liebiao/202312/content_6923387.htm)；[人民日报（2024）：粮食安全保障法六月起正式施行](https://paper.people.com.cn/rmrb/html/2024-06/04/nw.D110000renmrb_20240604_1-11.htm)；[人民论坛（2024）：用法治力量护航粮食安全（十一章七十四条）](https://paper.people.com.cn/rmlt/html/2024-07/08/content_26080756.htm)；[中国社会科学网（2024）：以法治方式牢牢把住粮食安全主动权](https://www.cssn.cn/skgz/bwyc/202408/t20240823_5773472.shtml)
 
-### 转基因作物：从抗虫棉到玉米大豆产业化
+### 转基因作物：从安全证书到玉米大豆产业化
 
 *2009年转基因水稻、玉米获生产应用安全证书；2021年起玉米大豆产业化试点；2023年12月首批种子生产经营许可证 · 本土 · 地点：北京（农业农村部）；试点在河北、内蒙古、吉林、四川、云南*
 

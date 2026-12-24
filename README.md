@@ -319,6 +319,7 @@ scripts/review85.py  第八十五次复查：正德禁猪补充史料性质说�
 scripts/expand146.py  第一百四十六次扩充：九转大肠（备查）
 scripts/expand147.py  第一百四十七次扩充：食品卫生与安全立法、冷链物流（备查）
 scripts/expand148.py  第一百四十八次扩充：地膜覆盖、转基因作物产业化（备查）
+scripts/review86.py  第八十六次复查：转基因条目改名（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
