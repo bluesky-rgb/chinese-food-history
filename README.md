@@ -356,6 +356,7 @@ scripts/expand170.py  第一百七十次扩充：烤全羊、新疆拌面（拉�
 scripts/expand171.py  第一百七十一次扩充：新疆烤包子（萨木萨）、biángbiáng面（油泼扯面）（备查）
 scripts/expand172.py  第一百七十二次扩充：糖炒栗子与“李和儿”、南京盐水鸭与板鸭、扬州炒饭（备查）
 scripts/expand173.py  第一百七十三次扩充：阳春面、排骨年糕、鸭血粉丝汤（备查）
+scripts/review98.py  第九十八次复查：参见名称全库校验（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
