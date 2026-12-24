@@ -24,7 +24,7 @@
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：34 条
 - [宋](docs/eras/06-song.md)（960—1279年）：50 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：55 条
-- [清](docs/eras/08-qing.md)（1644—1912年）：93 条
+- [清](docs/eras/08-qing.md)（1644—1912年）：94 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：32 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：28 条
 - [改革开放以来](docs/eras/11-reform.md)（1978年至今）：61 条
@@ -33,7 +33,7 @@
 
 - [主食](docs/categories/staples.md)：79 条
 - [肉食与水产](docs/categories/meat.md)：48 条
-- [蔬菜](docs/categories/vegetables.md)：39 条
+- [蔬菜](docs/categories/vegetables.md)：40 条
 - [水果与坚果](docs/categories/fruits.md)：36 条
 - [调味](docs/categories/seasonings.md)：38 条
 - [饮品](docs/categories/drinks.md)：51 条
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 481 条按年代排列
+- [总时间线](docs/timeline.md)：全部 482 条按年代排列
 - [外来食物一览](docs/imports.md)：94 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -314,6 +314,7 @@ scripts/expand141.py  第一百四十一次扩充：白切鸡与清平鸡、东�
 scripts/expand142.py  第一百四十二次扩充：菰与茭白、柚、绿豆（备查）
 scripts/expand143.py  第一百四十三次扩充：山楂、无花果（备查）
 scripts/expand144.py  第一百四十四次扩充：四季豆（菜豆）（备查）
+scripts/expand145.py  第一百四十五次扩充：芥菜与涪陵榨菜（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
