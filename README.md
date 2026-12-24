@@ -23,7 +23,7 @@
 - [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：26 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：33 条
 - [宋](docs/eras/06-song.md)（960—1279年）：48 条
-- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：51 条
+- [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：54 条
 - [清](docs/eras/08-qing.md)（1644—1912年）：85 条
 - [民国](docs/eras/09-republic.md)（1912—1949年）：29 条
 - [计划经济时期](docs/eras/10-planned.md)（1949—1978年）：27 条
@@ -31,11 +31,11 @@
 
 **按类别**
 
-- [主食](docs/categories/staples.md)：71 条
+- [主食](docs/categories/staples.md)：73 条
 - [肉食与水产](docs/categories/meat.md)：48 条
 - [蔬菜](docs/categories/vegetables.md)：34 条
 - [水果与坚果](docs/categories/fruits.md)：28 条
-- [调味](docs/categories/seasonings.md)：37 条
+- [调味](docs/categories/seasonings.md)：38 条
 - [饮品](docs/categories/drinks.md)：51 条
 - [器具与习惯](docs/categories/customs.md)：91 条
 - [名菜与小吃](docs/categories/dishes.md)：89 条
@@ -63,7 +63,7 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 449 条按年代排列
+- [总时间线](docs/timeline.md)：全部 452 条按年代排列
 - [外来食物一览](docs/imports.md)：88 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
@@ -298,6 +298,7 @@ scripts/expand128.py  第一百二十八次扩充：伊尹与本味、酒诰与�
 scripts/expand129.py  第一百二十九次扩充：海昏侯墓的饮食遗存、郑国渠与关中为沃野（备查）
 scripts/expand130.py  第一百三十次扩充：营养学的引入、自留地与农村集市贸易、农业学大寨（备查）
 scripts/review82.py  第八十二次复查：炸牛奶与普洱茶补充来源、炸牛奶诞生年代分歧（备查）
+scripts/expand131.py  第一百三十一次扩充：苏湖熟到湖广熟、元代海运漕粮、明代开中法（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
