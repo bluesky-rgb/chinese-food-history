@@ -17,10 +17,10 @@
 
 **按时期**
 
-- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：23 条
+- [史前](docs/eras/01-prehistory.md)（约2万年前—前21世纪）：24 条
 - [先秦](docs/eras/02-pre-qin.md)（夏商周）：33 条
 - [秦汉](docs/eras/03-qin-han.md)（前221—220年）：30 条
-- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：25 条
+- [魏晋南北朝](docs/eras/04-wei-jin.md)（220—581年）：26 条
 - [隋唐](docs/eras/05-sui-tang.md)（581—960年）：33 条
 - [宋](docs/eras/06-song.md)（960—1279年）：48 条
 - [元明](docs/eras/07-yuan-ming.md)（1279—1644年）：51 条
@@ -32,11 +32,11 @@
 **按类别**
 
 - [主食](docs/categories/staples.md)：69 条
-- [肉食与水产](docs/categories/meat.md)：47 条
+- [肉食与水产](docs/categories/meat.md)：48 条
 - [蔬菜](docs/categories/vegetables.md)：33 条
 - [水果与坚果](docs/categories/fruits.md)：28 条
 - [调味](docs/categories/seasonings.md)：37 条
-- [饮品](docs/categories/drinks.md)：49 条
+- [饮品](docs/categories/drinks.md)：50 条
 - [器具与习惯](docs/categories/customs.md)：87 条
 - [名菜与小吃](docs/categories/dishes.md)：89 条
 
@@ -63,8 +63,8 @@
 
 **专题**
 
-- [总时间线](docs/timeline.md)：全部 439 条按年代排列
-- [外来食物一览](docs/imports.md)：86 条
+- [总时间线](docs/timeline.md)：全部 441 条按年代排列
+- [外来食物一览](docs/imports.md)：87 条
 - [当代餐桌数据](docs/stats.md)：粮食、肉类、水产产量
 - [地方菜系](docs/cuisines.md)：8 个
 - [考古遗址](docs/sites.md)：15 处
@@ -292,6 +292,7 @@ scripts/expand124.py  第一百二十四次扩充：开国第一宴与四菜一�
 scripts/expand125.py  第一百二十五次扩充：唐代榷盐（第五琦与刘晏）、唐代茶税的开征（备查）
 scripts/review80.py  第八十次复查：唐代榷盐条目时间表述（备查）
 scripts/expand126.py  第一百二十六次扩充：《岭表录异》里的岭南食物、唐代茶叶入吐蕃（备查）
+scripts/expand127.py  第一百二十七次扩充：榆林农牧交错带的牛羊与石峁、刘白堕的鹤觞（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
