@@ -56,7 +56,7 @@
 - [鹿](docs/husbandry/deer.md)：7 个节点，3 项技术
 - [水牛](docs/husbandry/buffalo.md)：7 个节点，3 项技术
 - [鸽](docs/husbandry/pigeon.md)：8 个节点，3 项技术
-- [驯鹿](docs/husbandry/reindeer.md)：6 个节点，3 项技术
+- [驯鹿](docs/husbandry/reindeer.md)：8 个节点，3 项技术
 - [牦牛](docs/husbandry/yak.md)：7 个节点，3 项技术
 - [狗](docs/husbandry/dog.md)：7 个节点，3 项技术
 - [猫](docs/husbandry/cat.md)：7 个节点，3 项技术
@@ -363,6 +363,7 @@ scripts/expand175.py  第一百七十五次扩充：香港围村盆菜、滷肉�
 scripts/review100.py  第一百次复查：潮汕卤鹅补来源（备查）
 scripts/review101.py  第一百零一次复查：灯影牛肉补两地说法（备查）
 scripts/expand176.py  第一百七十六次扩充：哈尼族长街宴与红河梯田、土家族社饭合渣与油茶汤（备查）
+scripts/review102.py  第一百零二次复查：畜牧驯鹿补节点（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
