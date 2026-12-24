@@ -48,7 +48,7 @@
 - [马](docs/husbandry/horse.md)：12 个节点，5 项技术
 - [家禽](docs/husbandry/poultry.md)：11 个节点，4 项技术
 - [鱼与水产](docs/husbandry/fish.md)：14 个节点，5 项技术
-- [蜜蜂](docs/husbandry/bee.md)：5 个节点，4 项技术
+- [蜜蜂](docs/husbandry/bee.md)：6 个节点，4 项技术
 - [驴](docs/husbandry/donkey.md)：6 个节点，3 项技术
 - [骆驼](docs/husbandry/camel.md)：7 个节点，3 项技术
 - [蚕](docs/husbandry/silkworm.md)：7 个节点，3 项技术
@@ -325,6 +325,7 @@ scripts/expand150.py  第一百五十次扩充：杭州36道名菜与叫化童�
 scripts/review87.py  第八十七次复查：畜牧“羊”专题补卜式牧羊（备查）
 scripts/review88.py  第八十八次复查：畜牧“牛”专题补明律禁宰耕牛（备查）
 scripts/review89.py  第八十九次复查：畜牧“马”专题补上驷院与口外牧厂（备查）
+scripts/review90.py  第九十次复查：畜牧“蜜蜂”专题补宋元养蜂记载（备查）
 scripts/check_links.py  检查全部出处链接，生成 docs/link-report.md
 scripts/sites.py       考古遗址图层数据（备查）
 scripts/festivals.py  节令食俗分组（按岁时顺序，供条目库筛选）
